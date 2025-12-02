@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# Executables
+*.exe
+*.msi
+
+# Test files (as requested)
+*test*
+test_*
+
+# Backup files
+*.backup
+*.bak
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Environment files
+.env
+.venv/
+
+# OS generated files
+Thumbs.db
+.DS_Store
