@@ -1,0 +1,1831 @@
+[2025-11-12 14:46:22] Program started
+[2025-11-12 14:46:22] Successfully found file: D:\Qoder\city\原始表格.xlsx
+[2025-11-12 14:46:23] Total rows read: 454 (merged all worksheets)
+[2025-11-12 14:46:23] Unique address count: 235
+[2025-11-12 14:46:23] Starting geocoding query...
+[2025-11-12 14:46:23] [1/235] Processing: 黑龙江省伊春市黑龙江省伊春市丰林县新青镇民生路7号
+[2025-11-12 14:46:23] Querying location: 黑龙江省伊春市黑龙江省伊春市丰林县新青镇民生路7号
+[2025-11-12 14:46:23] Querying Gaode API for location: 黑龙江省伊春市黑龙江省伊春市丰林县新青镇民生路7号
+[2025-11-12 14:46:23]   Using district extracted from address (standard): 丰林县 (API: 丰林县)
+[2025-11-12 14:46:23] Querying Baidu API for location: 黑龙江省伊春市黑龙江省伊春市丰林县新青镇民生路7号
+[2025-11-12 14:46:23]   Baidu API returned city info: 
+[2025-11-12 14:46:23]   District extracted from address: 丰林县
+[2025-11-12 14:46:23]   Baidu API returned empty, using Gaode API result: 丰林县
+[2025-11-12 14:46:23] [2/235] Processing: 江苏省苏州市江苏省苏州市苏州高新区观山路9号苏州可米可酷食品有限公司
+[2025-11-12 14:46:23] Querying location: 江苏省苏州市江苏省苏州市苏州高新区观山路9号苏州可米可酷食品有限公司
+[2025-11-12 14:46:23] Querying Gaode API for location: 江苏省苏州市江苏省苏州市苏州高新区观山路9号苏州可米可酷食品有限公司
+[2025-11-12 14:46:24]   Using district extracted from address (standard): 苏州高新区 (API: 虎丘区)
+[2025-11-12 14:46:24] Querying Baidu API for location: 江苏省苏州市江苏省苏州市苏州高新区观山路9号苏州可米可酷食品有限公司
+[2025-11-12 14:46:24]   Baidu API returned city info: 
+[2025-11-12 14:46:24]   District extracted from address: 苏州高新区
+[2025-11-12 14:46:24]   Baidu API returned empty, using Gaode API result: 苏州高新区
+[2025-11-12 14:46:24] [3/235] Processing: 湖北省武汉市湖北省武汉市湖北武汉东西湖区高桥五路十八号山绿工业园内
+[2025-11-12 14:46:24] Querying location: 湖北省武汉市湖北省武汉市湖北武汉东西湖区高桥五路十八号山绿工业园内
+[2025-11-12 14:46:24] Querying Gaode API for location: 湖北省武汉市湖北省武汉市湖北武汉东西湖区高桥五路十八号山绿工业园内
+[2025-11-12 14:46:24]   Using district extracted from address (standard): 湖北武汉东西湖区 (API: 东西湖区)
+[2025-11-12 14:46:24] Querying Baidu API for location: 湖北省武汉市湖北省武汉市湖北武汉东西湖区高桥五路十八号山绿工业园内
+[2025-11-12 14:46:25]   Baidu API returned city info: 
+[2025-11-12 14:46:25]   District extracted from address: 湖北武汉东西湖区
+[2025-11-12 14:46:25]   Baidu API returned empty, using Gaode API result: 湖北武汉东西湖区
+[2025-11-12 14:46:25] [4/235] Processing: 湖北省咸宁市湖北省咸宁市咸安区经济开发区金桂大道2015号元气森林（黄鹤楼酒业旁边）
+[2025-11-12 14:46:25] Querying location: 湖北省咸宁市湖北省咸宁市咸安区经济开发区金桂大道2015号元气森林（黄鹤楼酒业旁边）
+[2025-11-12 14:46:25] Querying Gaode API for location: 湖北省咸宁市湖北省咸宁市咸安区经济开发区金桂大道2015号元气森林（黄鹤楼酒业旁边）
+[2025-11-12 14:46:25]   Using district extracted from address (standard): 咸安区 (API: 咸安区)
+[2025-11-12 14:46:25] Querying Baidu API for location: 湖北省咸宁市湖北省咸宁市咸安区经济开发区金桂大道2015号元气森林（黄鹤楼酒业旁边）
+[2025-11-12 14:46:25]   Baidu API returned city info: 
+[2025-11-12 14:46:25]   District extracted from address: 咸安区
+[2025-11-12 14:46:25]   Baidu API returned empty, using Gaode API result: 咸安区
+[2025-11-12 14:46:26] [5/235] Processing: 内蒙古自治区呼和浩特市内蒙古自治区呼和浩特市和林格尔县盛乐经济园区蒙牛六期
+[2025-11-12 14:46:26] Querying location: 内蒙古自治区呼和浩特市内蒙古自治区呼和浩特市和林格尔县盛乐经济园区蒙牛六期
+[2025-11-12 14:46:26] Querying Gaode API for location: 内蒙古自治区呼和浩特市内蒙古自治区呼和浩特市和林格尔县盛乐经济园区蒙牛六期
+[2025-11-12 14:46:26]   Using district extracted from address (standard): 和林格尔县 (API: 和林格尔县)
+[2025-11-12 14:46:26] Querying Baidu API for location: 内蒙古自治区呼和浩特市内蒙古自治区呼和浩特市和林格尔县盛乐经济园区蒙牛六期
+[2025-11-12 14:46:26]   Baidu API returned city info: 
+[2025-11-12 14:46:26]   District extracted from address: 和林格尔县
+[2025-11-12 14:46:26]   Baidu API returned empty, using Gaode API result: 和林格尔县
+[2025-11-12 14:46:26] [6/235] Processing: 江苏省常州市ZhengluTown,WujinDistrict
+[2025-11-12 14:46:26] Querying location: 江苏省常州市ZhengluTown,WujinDistrict
+[2025-11-12 14:46:26] Querying Gaode API for location: 江苏省常州市ZhengluTown,WujinDistrict
+[2025-11-12 14:46:27]   No district from API or address, using city info: 常州市
+[2025-11-12 14:46:27] Querying Baidu API for location: 江苏省常州市ZhengluTown,WujinDistrict
+[2025-11-12 14:46:27]   Baidu API returned city info: 
+[2025-11-12 14:46:27]   Baidu API returned empty, using Gaode API result: 常州市
+[2025-11-12 14:46:27] [7/235] Processing: 上海市上海市闵行区文井路251号
+[2025-11-12 14:46:27] Querying location: 上海市上海市闵行区文井路251号
+[2025-11-12 14:46:27] Querying Gaode API for location: 上海市上海市闵行区文井路251号
+[2025-11-12 14:46:27]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:46:27] Querying Baidu API for location: 上海市上海市闵行区文井路251号
+[2025-11-12 14:46:28]   Baidu API returned city info: 
+[2025-11-12 14:46:28]   District extracted from address: 闵行区
+[2025-11-12 14:46:28]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:46:28] [8/235] Processing: 江苏省苏州市常熟市高新技术产业开发区东南大道1号 常熟昆承湖凯悦酒店
+[2025-11-12 14:46:28] Querying location: 江苏省苏州市常熟市高新技术产业开发区东南大道1号 常熟昆承湖凯悦酒店
+[2025-11-12 14:46:28] Querying Gaode API for location: 江苏省苏州市常熟市高新技术产业开发区东南大道1号 常熟昆承湖凯悦酒店
+[2025-11-12 14:46:28]   Using API returned district (standard): 常熟市
+[2025-11-12 14:46:28] Querying Baidu API for location: 江苏省苏州市常熟市高新技术产业开发区东南大道1号 常熟昆承湖凯悦酒店
+[2025-11-12 14:46:28]   Baidu API returned city info: 
+[2025-11-12 14:46:28]   Baidu API returned empty, using Gaode API result: 常熟市
+[2025-11-12 14:46:29] [9/235] Processing: 内蒙古自治区呼伦贝尔市海拉尔区建设办合作村156号
+[2025-11-12 14:46:29] Querying location: 内蒙古自治区呼伦贝尔市海拉尔区建设办合作村156号
+[2025-11-12 14:46:29] Querying Gaode API for location: 内蒙古自治区呼伦贝尔市海拉尔区建设办合作村156号
+[2025-11-12 14:46:29]   Using district extracted from address (standard): 海拉尔区 (API: 海拉尔区)
+[2025-11-12 14:46:29] Querying Baidu API for location: 内蒙古自治区呼伦贝尔市海拉尔区建设办合作村156号
+[2025-11-12 14:46:29]   Baidu API returned city info: 
+[2025-11-12 14:46:29]   District extracted from address: 海拉尔区
+[2025-11-12 14:46:29]   Baidu API returned empty, using Gaode API result: 海拉尔区
+[2025-11-12 14:46:29] [10/235] Processing: 上海市上海市青浦区华丹路315号A1栋102
+[2025-11-12 14:46:29] Querying location: 上海市上海市青浦区华丹路315号A1栋102
+[2025-11-12 14:46:29] Querying Gaode API for location: 上海市上海市青浦区华丹路315号A1栋102
+[2025-11-12 14:46:30]   Using district extracted from address (standard): 青浦区 (API: 青浦区)
+[2025-11-12 14:46:30] Querying Baidu API for location: 上海市上海市青浦区华丹路315号A1栋102
+[2025-11-12 14:46:30]   Baidu API returned city info: 
+[2025-11-12 14:46:30]   District extracted from address: 青浦区
+[2025-11-12 14:46:30]   Baidu API returned empty, using Gaode API result: 青浦区
+[2025-11-12 14:46:30] [11/235] Processing: 甘肃省天水市合作市环西路32号
+[2025-11-12 14:46:30] Querying location: 甘肃省天水市合作市环西路32号
+[2025-11-12 14:46:30] Querying Gaode API for location: 甘肃省天水市合作市环西路32号
+[2025-11-12 14:46:30]   No district from API or address, using city info: 天水市
+[2025-11-12 14:46:30] Querying Baidu API for location: 甘肃省天水市合作市环西路32号
+[2025-11-12 14:46:30]   Baidu API returned city info: 
+[2025-11-12 14:46:30]   Baidu API returned empty, using Gaode API result: 天水市
+[2025-11-12 14:46:31] [12/235] Processing: 上海市上海市青浦工业园区北盈路2058号五金仓库
+[2025-11-12 14:46:31] Querying location: 上海市上海市青浦工业园区北盈路2058号五金仓库
+[2025-11-12 14:46:31] Querying Gaode API for location: 上海市上海市青浦工业园区北盈路2058号五金仓库
+[2025-11-12 14:46:31]   Using API returned district (standard): 青浦区
+[2025-11-12 14:46:31] Querying Baidu API for location: 上海市上海市青浦工业园区北盈路2058号五金仓库
+[2025-11-12 14:46:31]   Baidu API returned city info: 
+[2025-11-12 14:46:31]   Baidu API returned empty, using Gaode API result: 青浦区
+[2025-11-12 14:46:32] [13/235] Processing: 湖北省武汉市东西湖区高桥五路山绿物流园武汉山绿02仓 TIMS
+[2025-11-12 14:46:32] Querying location: 湖北省武汉市东西湖区高桥五路山绿物流园武汉山绿02仓 TIMS
+[2025-11-12 14:46:32] Querying Gaode API for location: 湖北省武汉市东西湖区高桥五路山绿物流园武汉山绿02仓 TIMS
+[2025-11-12 14:46:32]   Using district extracted from address (standard): 东西湖区 (API: 东西湖区)
+[2025-11-12 14:46:32] Querying Baidu API for location: 湖北省武汉市东西湖区高桥五路山绿物流园武汉山绿02仓 TIMS
+[2025-11-12 14:46:32]   Baidu API returned city info: 
+[2025-11-12 14:46:32]   District extracted from address: 东西湖区
+[2025-11-12 14:46:32]   Baidu API returned empty, using Gaode API result: 东西湖区
+[2025-11-12 14:46:32] [14/235] Processing: 湖北省武汉市东西湖区东吴大道汇东实业有限公司（进入园区后从盘道上二楼）从山绿老仓沿东西湖大道往孝感方向前行4公里可到达新仓万纬
+[2025-11-12 14:46:32] Querying location: 湖北省武汉市东西湖区东吴大道汇东实业有限公司（进入园区后从盘道上二楼）从山绿老仓沿东西湖大道往孝感方向前行4公里可到达新仓万纬
+[2025-11-12 14:46:32] Querying Gaode API for location: 湖北省武汉市东西湖区东吴大道汇东实业有限公司（进入园区后从盘道上二楼）从山绿老仓沿东西湖大道往孝感方向前行4公里可到达新仓万纬
+[2025-11-12 14:46:33]   API error, using district extracted from address: 东西湖区 (API error: ENGINE_RESPONSE_DATA_ERROR)
+[2025-11-12 14:46:33] Querying Baidu API for location: 湖北省武汉市东西湖区东吴大道汇东实业有限公司（进入园区后从盘道上二楼）从山绿老仓沿东西湖大道往孝感方向前行4公里可到达新仓万纬
+[2025-11-12 14:46:33]   Baidu API returned city info: 
+[2025-11-12 14:46:33]   District extracted from address: 东西湖区
+[2025-11-12 14:46:33]   Baidu API returned empty, using Gaode API result: 东西湖区
+[2025-11-12 14:46:33] [15/235] Processing: 浙江省温州市车站大道292号
+[2025-11-12 14:46:33] Querying location: 浙江省温州市车站大道292号
+[2025-11-12 14:46:33] Querying Gaode API for location: 浙江省温州市车站大道292号
+[2025-11-12 14:46:33]   Using API returned district (standard): 鹿城区
+[2025-11-12 14:46:33] Querying Baidu API for location: 浙江省温州市车站大道292号
+[2025-11-12 14:46:33]   Baidu API returned city info: 
+[2025-11-12 14:46:33]   Baidu API returned empty, using Gaode API result: 鹿城区
+[2025-11-12 14:46:34] [16/235] Processing: 浙江省杭州市余杭区东湖街道临平大道9号(杭州易商大东南园区)
+[2025-11-12 14:46:34] Querying location: 浙江省杭州市余杭区东湖街道临平大道9号(杭州易商大东南园区)
+[2025-11-12 14:46:34] Querying Gaode API for location: 浙江省杭州市余杭区东湖街道临平大道9号(杭州易商大东南园区)
+[2025-11-12 14:46:34]   Using district extracted from address (standard): 余杭区 (API: 临平区)
+[2025-11-12 14:46:34] Querying Baidu API for location: 浙江省杭州市余杭区东湖街道临平大道9号(杭州易商大东南园区)
+[2025-11-12 14:46:34]   Baidu API returned city info: 
+[2025-11-12 14:46:34]   District extracted from address: 余杭区
+[2025-11-12 14:46:34]   Baidu API returned empty, using Gaode API result: 余杭区
+[2025-11-12 14:46:35] [17/235] Processing: 山西省临汾市经济开发区长兴中街万达广场4层4021号
+[2025-11-12 14:46:35] Querying location: 山西省临汾市经济开发区长兴中街万达广场4层4021号
+[2025-11-12 14:46:35] Querying Gaode API for location: 山西省临汾市经济开发区长兴中街万达广场4层4021号
+[2025-11-12 14:46:35]   Using API returned district (standard): 尧都区
+[2025-11-12 14:46:35] Querying Baidu API for location: 山西省临汾市经济开发区长兴中街万达广场4层4021号
+[2025-11-12 14:46:35]   Baidu API returned city info: 
+[2025-11-12 14:46:35]   Baidu API returned empty, using Gaode API result: 尧都区
+[2025-11-12 14:46:35] [18/235] Processing: 宁夏回族自治区银川市金凤区北京中路166号JW万豪酒店收货平台
+[2025-11-12 14:46:35] Querying location: 宁夏回族自治区银川市金凤区北京中路166号JW万豪酒店收货平台
+[2025-11-12 14:46:35] Querying Gaode API for location: 宁夏回族自治区银川市金凤区北京中路166号JW万豪酒店收货平台
+[2025-11-12 14:46:36]   Using district extracted from address (standard): 金凤区 (API: 金凤区)
+[2025-11-12 14:46:36] Querying Baidu API for location: 宁夏回族自治区银川市金凤区北京中路166号JW万豪酒店收货平台
+[2025-11-12 14:46:36]   Baidu API returned city info: 
+[2025-11-12 14:46:36]   District extracted from address: 金凤区
+[2025-11-12 14:46:36]   Baidu API returned empty, using Gaode API result: 金凤区
+[2025-11-12 14:46:36] [19/235] Processing: 上海市上海市宝山区城银路121号相宜本草
+[2025-11-12 14:46:36] Querying location: 上海市上海市宝山区城银路121号相宜本草
+[2025-11-12 14:46:36] Querying Gaode API for location: 上海市上海市宝山区城银路121号相宜本草
+[2025-11-12 14:46:36]   Using district extracted from address (standard): 宝山区 (API: 宝山区)
+[2025-11-12 14:46:36] Querying Baidu API for location: 上海市上海市宝山区城银路121号相宜本草
+[2025-11-12 14:46:36]   Baidu API returned city info: 
+[2025-11-12 14:46:36]   District extracted from address: 宝山区
+[2025-11-12 14:46:36]   Baidu API returned empty, using Gaode API result: 宝山区
+[2025-11-12 14:46:37] [20/235] Processing: 浙江省杭州市建德市新安江街道梅坪村(二期)
+[2025-11-12 14:46:37] Querying location: 浙江省杭州市建德市新安江街道梅坪村(二期)
+[2025-11-12 14:46:37] Querying Gaode API for location: 浙江省杭州市建德市新安江街道梅坪村(二期)
+[2025-11-12 14:46:37]   Using API returned district (standard): 建德市
+[2025-11-12 14:46:37] Querying Baidu API for location: 浙江省杭州市建德市新安江街道梅坪村(二期)
+[2025-11-12 14:46:37]   Baidu API returned city info: 
+[2025-11-12 14:46:37]   Baidu API returned empty, using Gaode API result: 建德市
+[2025-11-12 14:46:38] [21/235] Processing: 上海市上海市常德路1号（近延安路）
+[2025-11-12 14:46:38] Querying location: 上海市上海市常德路1号（近延安路）
+[2025-11-12 14:46:38] Querying Gaode API for location: 上海市上海市常德路1号（近延安路）
+[2025-11-12 14:46:38]   Using API returned district (standard): 静安区
+[2025-11-12 14:46:38] Querying Baidu API for location: 上海市上海市常德路1号（近延安路）
+[2025-11-12 14:46:38]   Baidu API returned city info: 
+[2025-11-12 14:46:38]   Baidu API returned empty, using Gaode API result: 静安区
+[2025-11-12 14:46:38] [22/235] Processing: 上海市上海市闵行区春申路2326号
+[2025-11-12 14:46:38] Querying location: 上海市上海市闵行区春申路2326号
+[2025-11-12 14:46:38] Querying Gaode API for location: 上海市上海市闵行区春申路2326号
+[2025-11-12 14:46:39]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:46:39] Querying Baidu API for location: 上海市上海市闵行区春申路2326号
+[2025-11-12 14:46:39]   Baidu API returned city info: 
+[2025-11-12 14:46:39]   District extracted from address: 闵行区
+[2025-11-12 14:46:39]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:46:39] [23/235] Processing: 浙江省杭州市淳安县千岛湖镇经济开发区春蚕路59号
+[2025-11-12 14:46:39] Querying location: 浙江省杭州市淳安县千岛湖镇经济开发区春蚕路59号
+[2025-11-12 14:46:39] Querying Gaode API for location: 浙江省杭州市淳安县千岛湖镇经济开发区春蚕路59号
+[2025-11-12 14:46:39]   Using district extracted from address (standard): 淳安县 (API: 淳安县)
+[2025-11-12 14:46:39] Querying Baidu API for location: 浙江省杭州市淳安县千岛湖镇经济开发区春蚕路59号
+[2025-11-12 14:46:39]   Baidu API returned city info: 
+[2025-11-12 14:46:39]   District extracted from address: 淳安县
+[2025-11-12 14:46:39]   Baidu API returned empty, using Gaode API result: 淳安县
+[2025-11-12 14:46:40] [24/235] Processing: 上海市上海市静安区广中西路355号
+[2025-11-12 14:46:40] Querying location: 上海市上海市静安区广中西路355号
+[2025-11-12 14:46:40] Querying Gaode API for location: 上海市上海市静安区广中西路355号
+[2025-11-12 14:46:40]   Using district extracted from address (standard): 静安区 (API: 静安区)
+[2025-11-12 14:46:40] Querying Baidu API for location: 上海市上海市静安区广中西路355号
+[2025-11-12 14:46:40]   Baidu API returned city info: 
+[2025-11-12 14:46:40]   District extracted from address: 静安区
+[2025-11-12 14:46:40]   Baidu API returned empty, using Gaode API result: 静安区
+[2025-11-12 14:46:40] [25/235] Processing: 江苏省盐城市世纪大道金融城12号楼盐城希尔顿酒店负一楼收货平台&采购办公室
+[2025-11-12 14:46:40] Querying location: 江苏省盐城市世纪大道金融城12号楼盐城希尔顿酒店负一楼收货平台&采购办公室
+[2025-11-12 14:46:40] Querying Gaode API for location: 江苏省盐城市世纪大道金融城12号楼盐城希尔顿酒店负一楼收货平台&采购办公室
+[2025-11-12 14:46:41]   Using API returned district (standard): 盐都区
+[2025-11-12 14:46:41] Querying Baidu API for location: 江苏省盐城市世纪大道金融城12号楼盐城希尔顿酒店负一楼收货平台&采购办公室
+[2025-11-12 14:46:41]   Baidu API returned city info: 
+[2025-11-12 14:46:41]   Baidu API returned empty, using Gaode API result: 盐都区
+[2025-11-12 14:46:41] [26/235] Processing: 上海市上海市浦东新区远航路958号
+[2025-11-12 14:46:41] Querying location: 上海市上海市浦东新区远航路958号
+[2025-11-12 14:46:41] Querying Gaode API for location: 上海市上海市浦东新区远航路958号
+[2025-11-12 14:46:42]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:46:42] Querying Baidu API for location: 上海市上海市浦东新区远航路958号
+[2025-11-12 14:46:42]   Baidu API returned city info: 
+[2025-11-12 14:46:42]   District extracted from address: 浦东新区
+[2025-11-12 14:46:42]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:46:42] [27/235] Processing: 上海市上海市嘉定区横仓公路608号
+[2025-11-12 14:46:42] Querying location: 上海市上海市嘉定区横仓公路608号
+[2025-11-12 14:46:42] Querying Gaode API for location: 上海市上海市嘉定区横仓公路608号
+[2025-11-12 14:46:42]   Using district extracted from address (standard): 嘉定区 (API: 嘉定区)
+[2025-11-12 14:46:42] Querying Baidu API for location: 上海市上海市嘉定区横仓公路608号
+[2025-11-12 14:46:42]   Baidu API returned city info: 
+[2025-11-12 14:46:42]   District extracted from address: 嘉定区
+[2025-11-12 14:46:42]   Baidu API returned empty, using Gaode API result: 嘉定区
+[2025-11-12 14:46:43] [28/235] Processing: 山西省太原市小店区体育南路196号北美N1新奥莱斯-1楼B017
+[2025-11-12 14:46:43] Querying location: 山西省太原市小店区体育南路196号北美N1新奥莱斯-1楼B017
+[2025-11-12 14:46:43] Querying Gaode API for location: 山西省太原市小店区体育南路196号北美N1新奥莱斯-1楼B017
+[2025-11-12 14:46:43]   Using district extracted from address (standard): 小店区 (API: 小店区)
+[2025-11-12 14:46:43] Querying Baidu API for location: 山西省太原市小店区体育南路196号北美N1新奥莱斯-1楼B017
+[2025-11-12 14:46:43]   Baidu API returned city info: 
+[2025-11-12 14:46:43]   District extracted from address: 小店区
+[2025-11-12 14:46:43]   Baidu API returned empty, using Gaode API result: 小店区
+[2025-11-12 14:46:43] [29/235] Processing: 四川省成都市新都区新繁镇泡菜（食品）产业园汇香路129号
+[2025-11-12 14:46:43] Querying location: 四川省成都市新都区新繁镇泡菜（食品）产业园汇香路129号
+[2025-11-12 14:46:43] Querying Gaode API for location: 四川省成都市新都区新繁镇泡菜（食品）产业园汇香路129号
+[2025-11-12 14:46:44]   Using district extracted from address (standard): 新都区 (API: 新都区)
+[2025-11-12 14:46:44] Querying Baidu API for location: 四川省成都市新都区新繁镇泡菜（食品）产业园汇香路129号
+[2025-11-12 14:46:44]   Baidu API returned city info: 
+[2025-11-12 14:46:44]   District extracted from address: 新都区
+[2025-11-12 14:46:44]   Baidu API returned empty, using Gaode API result: 新都区
+[2025-11-12 14:46:44] [30/235] Processing: 陕西省西安市鄠邑区沣京工业园沣三东路旺大纺织产业园
+[2025-11-12 14:46:44] Querying location: 陕西省西安市鄠邑区沣京工业园沣三东路旺大纺织产业园
+[2025-11-12 14:46:44] Querying Gaode API for location: 陕西省西安市鄠邑区沣京工业园沣三东路旺大纺织产业园
+[2025-11-12 14:46:45]   Using district extracted from address (standard): 鄠邑区 (API: 鄠邑区)
+[2025-11-12 14:46:45] Querying Baidu API for location: 陕西省西安市鄠邑区沣京工业园沣三东路旺大纺织产业园
+[2025-11-12 14:46:45]   Baidu API returned city info: 
+[2025-11-12 14:46:45]   District extracted from address: 鄠邑区
+[2025-11-12 14:46:45]   Baidu API returned empty, using Gaode API result: 鄠邑区
+[2025-11-12 14:46:45] [31/235] Processing: 四川省成都市龙泉驿区大面街道翠柳街万科金色城市1期4栋
+[2025-11-12 14:46:45] Querying location: 四川省成都市龙泉驿区大面街道翠柳街万科金色城市1期4栋
+[2025-11-12 14:46:45] Querying Gaode API for location: 四川省成都市龙泉驿区大面街道翠柳街万科金色城市1期4栋
+[2025-11-12 14:46:45]   Using district extracted from address (standard): 龙泉驿区 (API: 龙泉驿区)
+[2025-11-12 14:46:45] Querying Baidu API for location: 四川省成都市龙泉驿区大面街道翠柳街万科金色城市1期4栋
+[2025-11-12 14:46:45]   Baidu API returned city info: 
+[2025-11-12 14:46:45]   District extracted from address: 龙泉驿区
+[2025-11-12 14:46:45]   Baidu API returned empty, using Gaode API result: 龙泉驿区
+[2025-11-12 14:46:46] [32/235] Processing: 湖北省孝感市孝南区千芝雅大道与创新二路交叉处夏晖物流
+[2025-11-12 14:46:46] Querying location: 湖北省孝感市孝南区千芝雅大道与创新二路交叉处夏晖物流
+[2025-11-12 14:46:46] Querying Gaode API for location: 湖北省孝感市孝南区千芝雅大道与创新二路交叉处夏晖物流
+[2025-11-12 14:46:46]   Using district extracted from address (standard): 孝南区 (API: 孝南区)
+[2025-11-12 14:46:46] Querying Baidu API for location: 湖北省孝感市孝南区千芝雅大道与创新二路交叉处夏晖物流
+[2025-11-12 14:46:46]   Baidu API returned city info: 
+[2025-11-12 14:46:46]   District extracted from address: 孝南区
+[2025-11-12 14:46:46]   Baidu API returned empty, using Gaode API result: 孝南区
+[2025-11-12 14:46:46] [33/235] Processing: 浙江省嘉兴市平湖市钟埭街道兴平一路2699号
+[2025-11-12 14:46:46] Querying location: 浙江省嘉兴市平湖市钟埭街道兴平一路2699号
+[2025-11-12 14:46:46] Querying Gaode API for location: 浙江省嘉兴市平湖市钟埭街道兴平一路2699号
+[2025-11-12 14:46:47]   Using API returned district (standard): 平湖市
+[2025-11-12 14:46:47] Querying Baidu API for location: 浙江省嘉兴市平湖市钟埭街道兴平一路2699号
+[2025-11-12 14:46:47]   Baidu API returned city info: 
+[2025-11-12 14:46:47]   Baidu API returned empty, using Gaode API result: 平湖市
+[2025-11-12 14:46:47] [34/235] Processing: 陕西省咸阳市陕西杨凌示范区迎宾路9号
+[2025-11-12 14:46:47] Querying location: 陕西省咸阳市陕西杨凌示范区迎宾路9号
+[2025-11-12 14:46:47] Querying Gaode API for location: 陕西省咸阳市陕西杨凌示范区迎宾路9号
+[2025-11-12 14:46:47]   Using API returned district (standard): 杨陵区
+[2025-11-12 14:46:47] Querying Baidu API for location: 陕西省咸阳市陕西杨凌示范区迎宾路9号
+[2025-11-12 14:46:48]   Baidu API returned city info: 
+[2025-11-12 14:46:48]   Baidu API returned empty, using Gaode API result: 杨陵区
+[2025-11-12 14:46:48] [35/235] Processing: 上海市上海市浦东新区东育路500弄1-9号SL401号商铺
+[2025-11-12 14:46:48] Querying location: 上海市上海市浦东新区东育路500弄1-9号SL401号商铺
+[2025-11-12 14:46:48] Querying Gaode API for location: 上海市上海市浦东新区东育路500弄1-9号SL401号商铺
+[2025-11-12 14:46:48]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:46:48] Querying Baidu API for location: 上海市上海市浦东新区东育路500弄1-9号SL401号商铺
+[2025-11-12 14:46:48]   Baidu API returned city info: 
+[2025-11-12 14:46:48]   District extracted from address: 浦东新区
+[2025-11-12 14:46:48]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:46:49] [36/235] Processing: 江西省九江市共青城市高尔夫大道与富华大道交汇处，共青天虹商场
+[2025-11-12 14:46:49] Querying location: 江西省九江市共青城市高尔夫大道与富华大道交汇处，共青天虹商场
+[2025-11-12 14:46:49] Querying Gaode API for location: 江西省九江市共青城市高尔夫大道与富华大道交汇处，共青天虹商场
+[2025-11-12 14:46:49]   Using API returned district (standard): 共青城市
+[2025-11-12 14:46:49] Querying Baidu API for location: 江西省九江市共青城市高尔夫大道与富华大道交汇处，共青天虹商场
+[2025-11-12 14:46:49]   Baidu API returned city info: 
+[2025-11-12 14:46:49]   Baidu API returned empty, using Gaode API result: 共青城市
+[2025-11-12 14:46:49] [37/235] Processing: 江苏省苏州市昆山市玉山镇前进西路1266号昆山万象汇商业中心L4层L402号
+[2025-11-12 14:46:49] Querying location: 江苏省苏州市昆山市玉山镇前进西路1266号昆山万象汇商业中心L4层L402号
+[2025-11-12 14:46:49] Querying Gaode API for location: 江苏省苏州市昆山市玉山镇前进西路1266号昆山万象汇商业中心L4层L402号
+[2025-11-12 14:46:50]   Using API returned district (standard): 昆山市
+[2025-11-12 14:46:50] Querying Baidu API for location: 江苏省苏州市昆山市玉山镇前进西路1266号昆山万象汇商业中心L4层L402号
+[2025-11-12 14:46:50]   Baidu API returned city info: 
+[2025-11-12 14:46:50]   Baidu API returned empty, using Gaode API result: 昆山市
+[2025-11-12 14:46:50] [38/235] Processing: 黑龙江省哈尔滨市平房区哈皮路五号恒伟冷链-进入园区左侧常温库，常温15号、16、17、18、19号（收货口）
+[2025-11-12 14:46:50] Querying location: 黑龙江省哈尔滨市平房区哈皮路五号恒伟冷链-进入园区左侧常温库，常温15号、16、17、18、19号（收货口）
+[2025-11-12 14:46:50] Querying Gaode API for location: 黑龙江省哈尔滨市平房区哈皮路五号恒伟冷链-进入园区左侧常温库，常温15号、16、17、18、19号（收货口）
+[2025-11-12 14:46:50]   API error, using district extracted from address: 平房区 (API error: ENGINE_RESPONSE_DATA_ERROR)
+[2025-11-12 14:46:50] Querying Baidu API for location: 黑龙江省哈尔滨市平房区哈皮路五号恒伟冷链-进入园区左侧常温库，常温15号、16、17、18、19号（收货口）
+[2025-11-12 14:46:51]   Baidu API returned city info: 
+[2025-11-12 14:46:51]   District extracted from address: 平房区
+[2025-11-12 14:46:51]   Baidu API returned empty, using Gaode API result: 平房区
+[2025-11-12 14:46:51] [39/235] Processing: 江苏省南京市江宁区双龙大道1101号金轮万怡酒店
+[2025-11-12 14:46:51] Querying location: 江苏省南京市江宁区双龙大道1101号金轮万怡酒店
+[2025-11-12 14:46:51] Querying Gaode API for location: 江苏省南京市江宁区双龙大道1101号金轮万怡酒店
+[2025-11-12 14:46:51]   Using district extracted from address (standard): 江宁区 (API: 江宁区)
+[2025-11-12 14:46:51] Querying Baidu API for location: 江苏省南京市江宁区双龙大道1101号金轮万怡酒店
+[2025-11-12 14:46:51]   Baidu API returned city info: 
+[2025-11-12 14:46:51]   District extracted from address: 江宁区
+[2025-11-12 14:46:51]   Baidu API returned empty, using Gaode API result: 江宁区
+[2025-11-12 14:46:52] [40/235] Processing: 上海市上海市静安区北京西路1008号
+[2025-11-12 14:46:52] Querying location: 上海市上海市静安区北京西路1008号
+[2025-11-12 14:46:52] Querying Gaode API for location: 上海市上海市静安区北京西路1008号
+[2025-11-12 14:46:52]   Using district extracted from address (standard): 静安区 (API: 静安区)
+[2025-11-12 14:46:52] Querying Baidu API for location: 上海市上海市静安区北京西路1008号
+[2025-11-12 14:46:52]   Baidu API returned city info: 
+[2025-11-12 14:46:52]   District extracted from address: 静安区
+[2025-11-12 14:46:52]   Baidu API returned empty, using Gaode API result: 静安区
+[2025-11-12 14:46:52] [41/235] Processing: 上海市上海市金山区金山嘴工业区亭卫路1068号
+[2025-11-12 14:46:52] Querying location: 上海市上海市金山区金山嘴工业区亭卫路1068号
+[2025-11-12 14:46:52] Querying Gaode API for location: 上海市上海市金山区金山嘴工业区亭卫路1068号
+[2025-11-12 14:46:53]   Using district extracted from address (standard): 金山区 (API: 金山区)
+[2025-11-12 14:46:53] Querying Baidu API for location: 上海市上海市金山区金山嘴工业区亭卫路1068号
+[2025-11-12 14:46:53]   Baidu API returned city info: 
+[2025-11-12 14:46:53]   District extracted from address: 金山区
+[2025-11-12 14:46:53]   Baidu API returned empty, using Gaode API result: 金山区
+[2025-11-12 14:46:53] [42/235] Processing: 江苏省苏州市常熟市香园路78号正创新零售产业基地W1库2F
+[2025-11-12 14:46:53] Querying location: 江苏省苏州市常熟市香园路78号正创新零售产业基地W1库2F
+[2025-11-12 14:46:53] Querying Gaode API for location: 江苏省苏州市常熟市香园路78号正创新零售产业基地W1库2F
+[2025-11-12 14:46:53]   Using API returned district (standard): 常熟市
+[2025-11-12 14:46:53] Querying Baidu API for location: 江苏省苏州市常熟市香园路78号正创新零售产业基地W1库2F
+[2025-11-12 14:46:53]   Baidu API returned city info: 
+[2025-11-12 14:46:53]   Baidu API returned empty, using Gaode API result: 常熟市
+[2025-11-12 14:46:54] [43/235] Processing: 河南省安阳市殷都区文峰大道与钢花路交叉口西南角安阳龙安万达四层半天妖烤鱼
+[2025-11-12 14:46:54] Querying location: 河南省安阳市殷都区文峰大道与钢花路交叉口西南角安阳龙安万达四层半天妖烤鱼
+[2025-11-12 14:46:54] Querying Gaode API for location: 河南省安阳市殷都区文峰大道与钢花路交叉口西南角安阳龙安万达四层半天妖烤鱼
+[2025-11-12 14:46:54]   Using district extracted from address (standard): 殷都区 (API: 文峰区)
+[2025-11-12 14:46:54] Querying Baidu API for location: 河南省安阳市殷都区文峰大道与钢花路交叉口西南角安阳龙安万达四层半天妖烤鱼
+[2025-11-12 14:46:54]   Baidu API returned city info: 
+[2025-11-12 14:46:54]   District extracted from address: 殷都区
+[2025-11-12 14:46:54]   Baidu API returned empty, using Gaode API result: 殷都区
+[2025-11-12 14:46:55] [44/235] Processing: 河南省新乡市原阳县原兴街道米庄(原阳县人民路春和街交叉口向北600米两栋楼带黄杠)河南仲福顺食品有限公司
+[2025-11-12 14:46:55] Querying location: 河南省新乡市原阳县原兴街道米庄(原阳县人民路春和街交叉口向北600米两栋楼带黄杠)河南仲福顺食品有限公司
+[2025-11-12 14:46:55] Querying Gaode API for location: 河南省新乡市原阳县原兴街道米庄(原阳县人民路春和街交叉口向北600米两栋楼带黄杠)河南仲福顺食品有限公司
+[2025-11-12 14:46:55]   Using API returned district (standard): 原阳县
+[2025-11-12 14:46:55] Querying Baidu API for location: 河南省新乡市原阳县原兴街道米庄(原阳县人民路春和街交叉口向北600米两栋楼带黄杠)河南仲福顺食品有限公司
+[2025-11-12 14:46:55]   Baidu API returned city info: 
+[2025-11-12 14:46:55]   Baidu API returned empty, using Gaode API result: 原阳县
+[2025-11-12 14:46:55] [45/235] Processing: 内蒙古自治区包头市内蒙古包头稀土高新区秋实路1号
+[2025-11-12 14:46:55] Querying location: 内蒙古自治区包头市内蒙古包头稀土高新区秋实路1号
+[2025-11-12 14:46:55] Querying Gaode API for location: 内蒙古自治区包头市内蒙古包头稀土高新区秋实路1号
+[2025-11-12 14:46:56]   Using district extracted from address (standard): 内蒙古包头稀土高新区 (API: 九原区)
+[2025-11-12 14:46:56] Querying Baidu API for location: 内蒙古自治区包头市内蒙古包头稀土高新区秋实路1号
+[2025-11-12 14:46:56]   Baidu API returned city info: 
+[2025-11-12 14:46:56]   District extracted from address: 内蒙古包头稀土高新区
+[2025-11-12 14:46:56]   Baidu API returned empty, using Gaode API result: 内蒙古包头稀土高新区
+[2025-11-12 14:46:56] [46/235] Processing: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区3号库(6-12号月台）
+[2025-11-12 14:46:56] Querying location: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区3号库(6-12号月台）
+[2025-11-12 14:46:56] Querying Gaode API for location: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区3号库(6-12号月台）
+[2025-11-12 14:46:56]   Using district extracted from address (standard): 普陀区 (API: 普陀区)
+[2025-11-12 14:46:56] Querying Baidu API for location: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区3号库(6-12号月台）
+[2025-11-12 14:46:56]   Baidu API returned city info: 
+[2025-11-12 14:46:56]   District extracted from address: 普陀区
+[2025-11-12 14:46:56]   Baidu API returned empty, using Gaode API result: 普陀区
+[2025-11-12 14:46:57] [47/235] Processing: 江西省南昌市青山湖区民强路99号南昌统一企业有限公司(无菌课)
+[2025-11-12 14:46:57] Querying location: 江西省南昌市青山湖区民强路99号南昌统一企业有限公司(无菌课)
+[2025-11-12 14:46:57] Querying Gaode API for location: 江西省南昌市青山湖区民强路99号南昌统一企业有限公司(无菌课)
+[2025-11-12 14:46:57]   Using district extracted from address (standard): 青山湖区 (API: 青山湖区)
+[2025-11-12 14:46:57] Querying Baidu API for location: 江西省南昌市青山湖区民强路99号南昌统一企业有限公司(无菌课)
+[2025-11-12 14:46:57]   Baidu API returned city info: 
+[2025-11-12 14:46:57]   District extracted from address: 青山湖区
+[2025-11-12 14:46:57]   Baidu API returned empty, using Gaode API result: 青山湖区
+[2025-11-12 14:46:57] [48/235] Processing: 四川省成都市郫都区德源镇东林村11组306号
+[2025-11-12 14:46:57] Querying location: 四川省成都市郫都区德源镇东林村11组306号
+[2025-11-12 14:46:57] Querying Gaode API for location: 四川省成都市郫都区德源镇东林村11组306号
+[2025-11-12 14:46:58]   Using district extracted from address (standard): 郫都区 (API: 郫都区)
+[2025-11-12 14:46:58] Querying Baidu API for location: 四川省成都市郫都区德源镇东林村11组306号
+[2025-11-12 14:46:58]   Baidu API returned city info: 
+[2025-11-12 14:46:58]   District extracted from address: 郫都区
+[2025-11-12 14:46:58]   Baidu API returned empty, using Gaode API result: 郫都区
+[2025-11-12 14:46:58] [49/235] Processing: 河南省郑州市金水区金水东路与农业南路交叉口东南角尚座中心4层呷哺
+[2025-11-12 14:46:58] Querying location: 河南省郑州市金水区金水东路与农业南路交叉口东南角尚座中心4层呷哺
+[2025-11-12 14:46:58] Querying Gaode API for location: 河南省郑州市金水区金水东路与农业南路交叉口东南角尚座中心4层呷哺
+[2025-11-12 14:46:59]   Using district extracted from address (standard): 金水区 (API: 金水区)
+[2025-11-12 14:46:59] Querying Baidu API for location: 河南省郑州市金水区金水东路与农业南路交叉口东南角尚座中心4层呷哺
+[2025-11-12 14:46:59]   Baidu API returned city info: 
+[2025-11-12 14:46:59]   District extracted from address: 金水区
+[2025-11-12 14:46:59]   Baidu API returned empty, using Gaode API result: 金水区
+[2025-11-12 14:46:59] [50/235] Processing: 上海市上海市徐汇区古美路1648号,徐汇乐业天地A幢105室
+[2025-11-12 14:46:59] Querying location: 上海市上海市徐汇区古美路1648号,徐汇乐业天地A幢105室
+[2025-11-12 14:46:59] Querying Gaode API for location: 上海市上海市徐汇区古美路1648号,徐汇乐业天地A幢105室
+[2025-11-12 14:46:59]   Using district extracted from address (standard): 徐汇区 (API: 徐汇区)
+[2025-11-12 14:46:59] Querying Baidu API for location: 上海市上海市徐汇区古美路1648号,徐汇乐业天地A幢105室
+[2025-11-12 14:46:59]   Baidu API returned city info: 
+[2025-11-12 14:46:59]   District extracted from address: 徐汇区
+[2025-11-12 14:46:59]   Baidu API returned empty, using Gaode API result: 徐汇区
+[2025-11-12 14:47:00] [51/235] Processing: 江苏省南通市经济技术开发区新东路101号
+[2025-11-12 14:47:00] Querying location: 江苏省南通市经济技术开发区新东路101号
+[2025-11-12 14:47:00] Querying Gaode API for location: 江苏省南通市经济技术开发区新东路101号
+[2025-11-12 14:47:00]   Using API returned district (standard): 崇川区
+[2025-11-12 14:47:00] Querying Baidu API for location: 江苏省南通市经济技术开发区新东路101号
+[2025-11-12 14:47:00]   Baidu API returned city info: 
+[2025-11-12 14:47:00]   Baidu API returned empty, using Gaode API result: 崇川区
+[2025-11-12 14:47:00] [52/235] Processing: 四川省成都市成都经济技术开发区（龙泉驿区）合络路701号万纬物流星巴克
+[2025-11-12 14:47:00] Querying location: 四川省成都市成都经济技术开发区（龙泉驿区）合络路701号万纬物流星巴克
+[2025-11-12 14:47:00] Querying Gaode API for location: 四川省成都市成都经济技术开发区（龙泉驿区）合络路701号万纬物流星巴克
+[2025-11-12 14:47:01]   Using district extracted from address (standard): （龙泉驿区 (API: 龙泉驿区)
+[2025-11-12 14:47:01] Querying Baidu API for location: 四川省成都市成都经济技术开发区（龙泉驿区）合络路701号万纬物流星巴克
+[2025-11-12 14:47:01]   Baidu API returned city info: 
+[2025-11-12 14:47:01]   District extracted from address: （龙泉驿区
+[2025-11-12 14:47:01]   Baidu API returned empty, using Gaode API result: （龙泉驿区
+[2025-11-12 14:47:01] [53/235] Processing: 浙江省杭州市经济技术开发区银海街555号3幢
+[2025-11-12 14:47:01] Querying location: 浙江省杭州市经济技术开发区银海街555号3幢
+[2025-11-12 14:47:01] Querying Gaode API for location: 浙江省杭州市经济技术开发区银海街555号3幢
+[2025-11-12 14:47:02]   Using API returned district (standard): 钱塘区
+[2025-11-12 14:47:02] Querying Baidu API for location: 浙江省杭州市经济技术开发区银海街555号3幢
+[2025-11-12 14:47:02]   Baidu API returned city info: 
+[2025-11-12 14:47:02]   Baidu API returned empty, using Gaode API result: 钱塘区
+[2025-11-12 14:47:02] [54/235] Processing: 安徽省淮南市田家庵区洞山东路吾悦)场305、3037、3038
+[2025-11-12 14:47:02] Querying location: 安徽省淮南市田家庵区洞山东路吾悦)场305、3037、3038
+[2025-11-12 14:47:02] Querying Gaode API for location: 安徽省淮南市田家庵区洞山东路吾悦)场305、3037、3038
+[2025-11-12 14:47:02]   Using district extracted from address (standard): 田家庵区 (API: 田家庵区)
+[2025-11-12 14:47:02] Querying Baidu API for location: 安徽省淮南市田家庵区洞山东路吾悦)场305、3037、3038
+[2025-11-12 14:47:02]   Baidu API returned city info: 
+[2025-11-12 14:47:02]   District extracted from address: 田家庵区
+[2025-11-12 14:47:02]   Baidu API returned empty, using Gaode API result: 田家庵区
+[2025-11-12 14:47:03] [55/235] Processing: 江苏省盐城市盐都区盐南高新区解放南路278号中南盐城大有境商场Ａ馆六层胖哥倆肉蟹煲餐厅
+[2025-11-12 14:47:03] Querying location: 江苏省盐城市盐都区盐南高新区解放南路278号中南盐城大有境商场Ａ馆六层胖哥倆肉蟹煲餐厅
+[2025-11-12 14:47:03] Querying Gaode API for location: 江苏省盐城市盐都区盐南高新区解放南路278号中南盐城大有境商场Ａ馆六层胖哥倆肉蟹煲餐厅
+[2025-11-12 14:47:03]   Using district extracted from address (standard): 盐都区 (API: 盐都区)
+[2025-11-12 14:47:03] Querying Baidu API for location: 江苏省盐城市盐都区盐南高新区解放南路278号中南盐城大有境商场Ａ馆六层胖哥倆肉蟹煲餐厅
+[2025-11-12 14:47:03]   Baidu API returned city info: 
+[2025-11-12 14:47:03]   District extracted from address: 盐都区
+[2025-11-12 14:47:03]   Baidu API returned empty, using Gaode API result: 盐都区
+[2025-11-12 14:47:03] [56/235] Processing: 江苏省南通市海安县开发区（城东镇）姚池中路199号
+[2025-11-12 14:47:03] Querying location: 江苏省南通市海安县开发区（城东镇）姚池中路199号
+[2025-11-12 14:47:03] Querying Gaode API for location: 江苏省南通市海安县开发区（城东镇）姚池中路199号
+[2025-11-12 14:47:04]   Using district extracted from address (standard): 海安县 (API: 海安市)
+[2025-11-12 14:47:04] Querying Baidu API for location: 江苏省南通市海安县开发区（城东镇）姚池中路199号
+[2025-11-12 14:47:04]   Baidu API returned city info: 
+[2025-11-12 14:47:04]   District extracted from address: 海安县
+[2025-11-12 14:47:04]   Baidu API returned empty, using Gaode API result: 海安县
+[2025-11-12 14:47:04] [57/235] Processing: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区4号库
+[2025-11-12 14:47:04] Querying location: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区4号库
+[2025-11-12 14:47:04] Querying Gaode API for location: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区4号库
+[2025-11-12 14:47:05]   Using district extracted from address (standard): 普陀区 (API: 普陀区)
+[2025-11-12 14:47:05] Querying Baidu API for location: 上海市上海市普陀区金迎路52号菜鸟网络上海普陀盒马园区4号库
+[2025-11-12 14:47:05]   Baidu API returned city info: 
+[2025-11-12 14:47:05]   District extracted from address: 普陀区
+[2025-11-12 14:47:05]   Baidu API returned empty, using Gaode API result: 普陀区
+[2025-11-12 14:47:05] [58/235] Processing: 江苏省苏州市常熟市苏东路3号熙麦长三角时尚供应链枢纽A2栋A2-1F-S020
+[2025-11-12 14:47:05] Querying location: 江苏省苏州市常熟市苏东路3号熙麦长三角时尚供应链枢纽A2栋A2-1F-S020
+[2025-11-12 14:47:05] Querying Gaode API for location: 江苏省苏州市常熟市苏东路3号熙麦长三角时尚供应链枢纽A2栋A2-1F-S020
+[2025-11-12 14:47:05]   Using API returned district (standard): 常熟市
+[2025-11-12 14:47:05] Querying Baidu API for location: 江苏省苏州市常熟市苏东路3号熙麦长三角时尚供应链枢纽A2栋A2-1F-S020
+[2025-11-12 14:47:05]   Baidu API returned city info: 
+[2025-11-12 14:47:05]   Baidu API returned empty, using Gaode API result: 常熟市
+[2025-11-12 14:47:06] [59/235] Processing: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741
+[2025-11-12 14:47:06] Querying location: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741
+[2025-11-12 14:47:06] Querying Gaode API for location: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741
+[2025-11-12 14:47:06]   API error, using district extracted from address: 榆中县 (API error: INVALID_USER_KEY)
+[2025-11-12 14:47:06] Querying Baidu API for location: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741
+[2025-11-12 14:47:06]   Baidu API returned city info: 
+[2025-11-12 14:47:06]   District extracted from address: 榆中县
+[2025-11-12 14:47:06]   Baidu API returned empty, using Gaode API result: 榆中县
+[2025-11-12 14:47:06] [60/235] Processing: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741#
+[2025-11-12 14:47:06] Querying location: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741#
+[2025-11-12 14:47:06] Querying Gaode API for location: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741#
+[2025-11-12 14:47:07]   API error, using district extracted from address: 榆中县 (API error: INVALID_USER_KEY)
+[2025-11-12 14:47:07] Querying Baidu API for location: 甘肃省兰州市榆中县和平镇规划区内南临S768#西临741#
+[2025-11-12 14:47:07]   Baidu API returned city info: 
+[2025-11-12 14:47:07]   District extracted from address: 榆中县
+[2025-11-12 14:47:07]   Baidu API returned empty, using Gaode API result: 榆中县
+[2025-11-12 14:47:07] [61/235] Processing: 浙江省宁波市镇海区澥浦镇海天中路1801号EO/EA工厂
+[2025-11-12 14:47:07] Querying location: 浙江省宁波市镇海区澥浦镇海天中路1801号EO/EA工厂
+[2025-11-12 14:47:07] Querying Gaode API for location: 浙江省宁波市镇海区澥浦镇海天中路1801号EO/EA工厂
+[2025-11-12 14:47:07]   Warning: API returned non-standard district, no standard district found in address: 镇海区
+[2025-11-12 14:47:07] Querying Baidu API for location: 浙江省宁波市镇海区澥浦镇海天中路1801号EO/EA工厂
+[2025-11-12 14:47:08]   Baidu API returned city info: 
+[2025-11-12 14:47:08]   Baidu API returned empty, using Gaode API result: 镇海区
+[2025-11-12 14:47:08] [62/235] Processing: 福建省福州市晋安区新店镇北三环路1088号福储益凤物流产业中心
+[2025-11-12 14:47:08] Querying location: 福建省福州市晋安区新店镇北三环路1088号福储益凤物流产业中心
+[2025-11-12 14:47:08] Querying Gaode API for location: 福建省福州市晋安区新店镇北三环路1088号福储益凤物流产业中心
+[2025-11-12 14:47:08]   Using district extracted from address (standard): 晋安区 (API: 晋安区)
+[2025-11-12 14:47:08] Querying Baidu API for location: 福建省福州市晋安区新店镇北三环路1088号福储益凤物流产业中心
+[2025-11-12 14:47:08]   Baidu API returned city info: 
+[2025-11-12 14:47:08]   District extracted from address: 晋安区
+[2025-11-12 14:47:08]   Baidu API returned empty, using Gaode API result: 晋安区
+[2025-11-12 14:47:09] [63/235] Processing: 福建省泉州市晋江市钱塘街1-1号山姆会员店收货部
+[2025-11-12 14:47:09] Querying location: 福建省泉州市晋江市钱塘街1-1号山姆会员店收货部
+[2025-11-12 14:47:09] Querying Gaode API for location: 福建省泉州市晋江市钱塘街1-1号山姆会员店收货部
+[2025-11-12 14:47:09]   Using district extracted from address (standard): 晋江市 (API: 南安市)
+[2025-11-12 14:47:09]   Using district extracted from address (API returned city-level info): 晋江市 (API: 晋江市)
+[2025-11-12 14:47:09] Querying Baidu API for location: 福建省泉州市晋江市钱塘街1-1号山姆会员店收货部
+[2025-11-12 14:47:09]   Baidu API returned city info: 
+[2025-11-12 14:47:09]   District extracted from address: 晋江市
+[2025-11-12 14:47:09]   Baidu API returned empty, using Gaode API result: 晋江市
+[2025-11-12 14:47:09] [64/235] Processing: 江苏省苏州市姑苏区金阊街道广济南路369号三乐湾商务广场17幢苏州万象天地S163N号商铺
+[2025-11-12 14:47:09] Querying location: 江苏省苏州市姑苏区金阊街道广济南路369号三乐湾商务广场17幢苏州万象天地S163N号商铺
+[2025-11-12 14:47:09] Querying Gaode API for location: 江苏省苏州市姑苏区金阊街道广济南路369号三乐湾商务广场17幢苏州万象天地S163N号商铺
+[2025-11-12 14:47:10]   Using district extracted from address (standard): 姑苏区 (API: 姑苏区)
+[2025-11-12 14:47:10] Querying Baidu API for location: 江苏省苏州市姑苏区金阊街道广济南路369号三乐湾商务广场17幢苏州万象天地S163N号商铺
+[2025-11-12 14:47:10]   Baidu API returned city info: 
+[2025-11-12 14:47:10]   District extracted from address: 姑苏区
+[2025-11-12 14:47:10]   Baidu API returned empty, using Gaode API result: 姑苏区
+[2025-11-12 14:47:10] [65/235] Processing: 四川省成都市青白江区智慧大道1669号3号库1楼常温B2B
+[2025-11-12 14:47:10] Querying location: 四川省成都市青白江区智慧大道1669号3号库1楼常温B2B
+[2025-11-12 14:47:10] Querying Gaode API for location: 四川省成都市青白江区智慧大道1669号3号库1楼常温B2B
+[2025-11-12 14:47:10]   Using district extracted from address (standard): 青白江区 (API: 青白江区)
+[2025-11-12 14:47:10] Querying Baidu API for location: 四川省成都市青白江区智慧大道1669号3号库1楼常温B2B
+[2025-11-12 14:47:11]   Baidu API returned city info: 
+[2025-11-12 14:47:11]   District extracted from address: 青白江区
+[2025-11-12 14:47:11]   Baidu API returned empty, using Gaode API result: 青白江区
+[2025-11-12 14:47:11] [66/235] Processing: 广西壮族自治区柳州市柳南区18号金绿洲商业项目35号楼地上地一层和地下一层
+[2025-11-12 14:47:11] Querying location: 广西壮族自治区柳州市柳南区18号金绿洲商业项目35号楼地上地一层和地下一层
+[2025-11-12 14:47:11] Querying Gaode API for location: 广西壮族自治区柳州市柳南区18号金绿洲商业项目35号楼地上地一层和地下一层
+[2025-11-12 14:47:11]   API error, using district extracted from address: 柳南区 (API error: ENGINE_RESPONSE_DATA_ERROR)
+[2025-11-12 14:47:11] Querying Baidu API for location: 广西壮族自治区柳州市柳南区18号金绿洲商业项目35号楼地上地一层和地下一层
+[2025-11-12 14:47:11]   Baidu API returned city info: 
+[2025-11-12 14:47:11]   District extracted from address: 柳南区
+[2025-11-12 14:47:11]   Baidu API returned empty, using Gaode API result: 柳南区
+[2025-11-12 14:47:12] [67/235] Processing: 上海市上海市闵行区吴泾镇塘泾北苑60栋902室
+[2025-11-12 14:47:12] Querying location: 上海市上海市闵行区吴泾镇塘泾北苑60栋902室
+[2025-11-12 14:47:12] Querying Gaode API for location: 上海市上海市闵行区吴泾镇塘泾北苑60栋902室
+[2025-11-12 14:47:12]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:47:12] Querying Baidu API for location: 上海市上海市闵行区吴泾镇塘泾北苑60栋902室
+[2025-11-12 14:47:12]   Baidu API returned city info: 
+[2025-11-12 14:47:12]   District extracted from address: 闵行区
+[2025-11-12 14:47:12]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:47:12] [68/235] Processing: 湖北省武汉市黄陂区万纬汉口北物流园1号库--2、3单元禄马物流
+[2025-11-12 14:47:12] Querying location: 湖北省武汉市黄陂区万纬汉口北物流园1号库--2、3单元禄马物流
+[2025-11-12 14:47:12] Querying Gaode API for location: 湖北省武汉市黄陂区万纬汉口北物流园1号库--2、3单元禄马物流
+[2025-11-12 14:47:13]   Using district extracted from address (standard): 黄陂区 (API: 黄陂区)
+[2025-11-12 14:47:13] Querying Baidu API for location: 湖北省武汉市黄陂区万纬汉口北物流园1号库--2、3单元禄马物流
+[2025-11-12 14:47:13]   Baidu API returned city info: 
+[2025-11-12 14:47:13]   District extracted from address: 黄陂区
+[2025-11-12 14:47:13]   Baidu API returned empty, using Gaode API result: 黄陂区
+[2025-11-12 14:47:13] [69/235] Processing: 上海市上海市浦东新区罗山路2255弄1号1层D室
+[2025-11-12 14:47:13] Querying location: 上海市上海市浦东新区罗山路2255弄1号1层D室
+[2025-11-12 14:47:13] Querying Gaode API for location: 上海市上海市浦东新区罗山路2255弄1号1层D室
+[2025-11-12 14:47:13]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:47:13] Querying Baidu API for location: 上海市上海市浦东新区罗山路2255弄1号1层D室
+[2025-11-12 14:47:13]   Baidu API returned city info: 
+[2025-11-12 14:47:13]   District extracted from address: 浦东新区
+[2025-11-12 14:47:13]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:47:14] [70/235] Processing: 湖北省武汉市江岸区丹水池街办事处立丰物流4号仓库06门
+[2025-11-12 14:47:14] Querying location: 湖北省武汉市江岸区丹水池街办事处立丰物流4号仓库06门
+[2025-11-12 14:47:14] Querying Gaode API for location: 湖北省武汉市江岸区丹水池街办事处立丰物流4号仓库06门
+[2025-11-12 14:47:14]   Using district extracted from address (standard): 江岸区 (API: 江岸区)
+[2025-11-12 14:47:14] Querying Baidu API for location: 湖北省武汉市江岸区丹水池街办事处立丰物流4号仓库06门
+[2025-11-12 14:47:14]   Baidu API returned city info: 
+[2025-11-12 14:47:14]   District extracted from address: 江岸区
+[2025-11-12 14:47:14]   Baidu API returned empty, using Gaode API result: 江岸区
+[2025-11-12 14:47:15] [71/235] Processing: 广西壮族自治区南宁市兴宁区青云街18号万达商业广场
+[2025-11-12 14:47:15] Querying location: 广西壮族自治区南宁市兴宁区青云街18号万达商业广场
+[2025-11-12 14:47:15] Querying Gaode API for location: 广西壮族自治区南宁市兴宁区青云街18号万达商业广场
+[2025-11-12 14:47:15]   Using district extracted from address (standard): 兴宁区 (API: 兴宁区)
+[2025-11-12 14:47:15] Querying Baidu API for location: 广西壮族自治区南宁市兴宁区青云街18号万达商业广场
+[2025-11-12 14:47:15]   Baidu API returned city info: 
+[2025-11-12 14:47:15]   District extracted from address: 兴宁区
+[2025-11-12 14:47:15]   Baidu API returned empty, using Gaode API result: 兴宁区
+[2025-11-12 14:47:15] [72/235] Processing: 四川省成都市青白江区祥鑫东路379号（中外运物流园）1号门
+[2025-11-12 14:47:15] Querying location: 四川省成都市青白江区祥鑫东路379号（中外运物流园）1号门
+[2025-11-12 14:47:15] Querying Gaode API for location: 四川省成都市青白江区祥鑫东路379号（中外运物流园）1号门
+[2025-11-12 14:47:16]   Using district extracted from address (standard): 青白江区 (API: 青白江区)
+[2025-11-12 14:47:16] Querying Baidu API for location: 四川省成都市青白江区祥鑫东路379号（中外运物流园）1号门
+[2025-11-12 14:47:16]   Baidu API returned city info: 
+[2025-11-12 14:47:16]   District extracted from address: 青白江区
+[2025-11-12 14:47:16]   Baidu API returned empty, using Gaode API result: 青白江区
+[2025-11-12 14:47:16] [73/235] Processing: 浙江省杭州市拱墅区密渡桥路15号
+[2025-11-12 14:47:16] Querying location: 浙江省杭州市拱墅区密渡桥路15号
+[2025-11-12 14:47:16] Querying Gaode API for location: 浙江省杭州市拱墅区密渡桥路15号
+[2025-11-12 14:47:17]   Using district extracted from address (standard): 拱墅区 (API: 拱墅区)
+[2025-11-12 14:47:17] Querying Baidu API for location: 浙江省杭州市拱墅区密渡桥路15号
+[2025-11-12 14:47:17]   Baidu API returned city info: 
+[2025-11-12 14:47:17]   District extracted from address: 拱墅区
+[2025-11-12 14:47:17]   Baidu API returned empty, using Gaode API result: 拱墅区
+[2025-11-12 14:47:17] [74/235] Processing: 江苏省南京市江苏省南京市鼓楼区宁海路街道北京西路78号
+[2025-11-12 14:47:17] Querying location: 江苏省南京市江苏省南京市鼓楼区宁海路街道北京西路78号
+[2025-11-12 14:47:17] Querying Gaode API for location: 江苏省南京市江苏省南京市鼓楼区宁海路街道北京西路78号
+[2025-11-12 14:47:17]   Using district extracted from address (standard): 鼓楼区 (API: 鼓楼区)
+[2025-11-12 14:47:17] Querying Baidu API for location: 江苏省南京市江苏省南京市鼓楼区宁海路街道北京西路78号
+[2025-11-12 14:47:17]   Baidu API returned city info: 
+[2025-11-12 14:47:17]   District extracted from address: 鼓楼区
+[2025-11-12 14:47:17]   Baidu API returned empty, using Gaode API result: 鼓楼区
+[2025-11-12 14:47:18] [75/235] Processing: 江苏省无锡市锡山区鹅湖镇普洛斯物流园C4幸运咖
+[2025-11-12 14:47:18] Querying location: 江苏省无锡市锡山区鹅湖镇普洛斯物流园C4幸运咖
+[2025-11-12 14:47:18] Querying Gaode API for location: 江苏省无锡市锡山区鹅湖镇普洛斯物流园C4幸运咖
+[2025-11-12 14:47:18]   Using district extracted from address (standard): 锡山区 (API: 锡山区)
+[2025-11-12 14:47:18] Querying Baidu API for location: 江苏省无锡市锡山区鹅湖镇普洛斯物流园C4幸运咖
+[2025-11-12 14:47:18]   Baidu API returned city info: 
+[2025-11-12 14:47:18]   District extracted from address: 锡山区
+[2025-11-12 14:47:18]   Baidu API returned empty, using Gaode API result: 锡山区
+[2025-11-12 14:47:18] [76/235] Processing: 江苏省南京市江宁区凌霄路9号园区内进门直行150米左右见“中国供销冷链”字样下方为具体位置
+[2025-11-12 14:47:18] Querying location: 江苏省南京市江宁区凌霄路9号园区内进门直行150米左右见“中国供销冷链”字样下方为具体位置
+[2025-11-12 14:47:18] Querying Gaode API for location: 江苏省南京市江宁区凌霄路9号园区内进门直行150米左右见“中国供销冷链”字样下方为具体位置
+[2025-11-12 14:47:19]   Using district extracted from address (standard): 江宁区 (API: 江宁区)
+[2025-11-12 14:47:19] Querying Baidu API for location: 江苏省南京市江宁区凌霄路9号园区内进门直行150米左右见“中国供销冷链”字样下方为具体位置
+[2025-11-12 14:47:19]   Baidu API returned city info: 
+[2025-11-12 14:47:19]   District extracted from address: 江宁区
+[2025-11-12 14:47:19]   Baidu API returned empty, using Gaode API result: 江宁区
+[2025-11-12 14:47:19] [77/235] Processing: 上海市上海市闵行区虹桥镇吴中路1599号一层蔚来汽车
+[2025-11-12 14:47:19] Querying location: 上海市上海市闵行区虹桥镇吴中路1599号一层蔚来汽车
+[2025-11-12 14:47:19] Querying Gaode API for location: 上海市上海市闵行区虹桥镇吴中路1599号一层蔚来汽车
+[2025-11-12 14:47:20]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:47:20] Querying Baidu API for location: 上海市上海市闵行区虹桥镇吴中路1599号一层蔚来汽车
+[2025-11-12 14:47:20]   Baidu API returned city info: 
+[2025-11-12 14:47:20]   District extracted from address: 闵行区
+[2025-11-12 14:47:20]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:47:20] [78/235] Processing: 江苏省徐州市江苏省徐州市沛县汉街东街328号
+[2025-11-12 14:47:20] Querying location: 江苏省徐州市江苏省徐州市沛县汉街东街328号
+[2025-11-12 14:47:20] Querying Gaode API for location: 江苏省徐州市江苏省徐州市沛县汉街东街328号
+[2025-11-12 14:47:20]   Using API returned district (standard): 沛县
+[2025-11-12 14:47:20] Querying Baidu API for location: 江苏省徐州市江苏省徐州市沛县汉街东街328号
+[2025-11-12 14:47:20]   Baidu API returned city info: 
+[2025-11-12 14:47:20]   Baidu API returned empty, using Gaode API result: 沛县
+[2025-11-12 14:47:21] [79/235] Processing: 上海市上海市长宁区延安西路488号
+[2025-11-12 14:47:21] Querying location: 上海市上海市长宁区延安西路488号
+[2025-11-12 14:47:21] Querying Gaode API for location: 上海市上海市长宁区延安西路488号
+[2025-11-12 14:47:21]   Using district extracted from address (standard): 长宁区 (API: 长宁区)
+[2025-11-12 14:47:21] Querying Baidu API for location: 上海市上海市长宁区延安西路488号
+[2025-11-12 14:47:21]   Baidu API returned city info: 
+[2025-11-12 14:47:21]   District extracted from address: 长宁区
+[2025-11-12 14:47:21]   Baidu API returned empty, using Gaode API result: 长宁区
+[2025-11-12 14:47:21] [80/235] Processing: 辽宁省沈阳市于洪区陆港大街6号普洛斯于洪西物流园A-3库
+[2025-11-12 14:47:21] Querying location: 辽宁省沈阳市于洪区陆港大街6号普洛斯于洪西物流园A-3库
+[2025-11-12 14:47:21] Querying Gaode API for location: 辽宁省沈阳市于洪区陆港大街6号普洛斯于洪西物流园A-3库
+[2025-11-12 14:47:22]   Using district extracted from address (standard): 于洪区 (API: 于洪区)
+[2025-11-12 14:47:22] Querying Baidu API for location: 辽宁省沈阳市于洪区陆港大街6号普洛斯于洪西物流园A-3库
+[2025-11-12 14:47:22]   Baidu API returned city info: 
+[2025-11-12 14:47:22]   District extracted from address: 于洪区
+[2025-11-12 14:47:22]   Baidu API returned empty, using Gaode API result: 于洪区
+[2025-11-12 14:47:22] [81/235] Processing: 黑龙江省哈尔滨市香坊区华茂大道9号综合保税区4号库蜜雪冰城幸运咖
+[2025-11-12 14:47:22] Querying location: 黑龙江省哈尔滨市香坊区华茂大道9号综合保税区4号库蜜雪冰城幸运咖
+[2025-11-12 14:47:22] Querying Gaode API for location: 黑龙江省哈尔滨市香坊区华茂大道9号综合保税区4号库蜜雪冰城幸运咖
+[2025-11-12 14:47:22]   Using district extracted from address (standard): 香坊区 (API: 香坊区)
+[2025-11-12 14:47:22] Querying Baidu API for location: 黑龙江省哈尔滨市香坊区华茂大道9号综合保税区4号库蜜雪冰城幸运咖
+[2025-11-12 14:47:23]   Baidu API returned city info: 
+[2025-11-12 14:47:23]   District extracted from address: 香坊区
+[2025-11-12 14:47:23]   Baidu API returned empty, using Gaode API result: 香坊区
+[2025-11-12 14:47:23] [82/235] Processing: 江苏省无锡市环湖路1号
+[2025-11-12 14:47:23] Querying location: 江苏省无锡市环湖路1号
+[2025-11-12 14:47:23] Querying Gaode API for location: 江苏省无锡市环湖路1号
+[2025-11-12 14:47:23]   Using API returned district (standard): 滨湖区
+[2025-11-12 14:47:23] Querying Baidu API for location: 江苏省无锡市环湖路1号
+[2025-11-12 14:47:23]   Baidu API returned city info: 
+[2025-11-12 14:47:23]   Baidu API returned empty, using Gaode API result: 滨湖区
+[2025-11-12 14:47:24] [83/235] Processing: 浙江省杭州市滨江区东信大道868号
+[2025-11-12 14:47:24] Querying location: 浙江省杭州市滨江区东信大道868号
+[2025-11-12 14:47:24] Querying Gaode API for location: 浙江省杭州市滨江区东信大道868号
+[2025-11-12 14:47:24]   Using district extracted from address (standard): 滨江区 (API: 滨江区)
+[2025-11-12 14:47:24] Querying Baidu API for location: 浙江省杭州市滨江区东信大道868号
+[2025-11-12 14:47:24]   Baidu API returned city info: 
+[2025-11-12 14:47:24]   District extracted from address: 滨江区
+[2025-11-12 14:47:24]   Baidu API returned empty, using Gaode API result: 滨江区
+[2025-11-12 14:47:24] [84/235] Processing: 浙江省嘉兴市海宁市钱江西路218号海宁华邑酒店负一楼收货平台
+[2025-11-12 14:47:24] Querying location: 浙江省嘉兴市海宁市钱江西路218号海宁华邑酒店负一楼收货平台
+[2025-11-12 14:47:24] Querying Gaode API for location: 浙江省嘉兴市海宁市钱江西路218号海宁华邑酒店负一楼收货平台
+[2025-11-12 14:47:25]   Using API returned district (standard): 海宁市
+[2025-11-12 14:47:25] Querying Baidu API for location: 浙江省嘉兴市海宁市钱江西路218号海宁华邑酒店负一楼收货平台
+[2025-11-12 14:47:25]   Baidu API returned city info: 
+[2025-11-12 14:47:25]   Baidu API returned empty, using Gaode API result: 海宁市
+[2025-11-12 14:47:25] [85/235] Processing: 上海市上海市杨浦区大学路110号A单元
+[2025-11-12 14:47:25] Querying location: 上海市上海市杨浦区大学路110号A单元
+[2025-11-12 14:47:25] Querying Gaode API for location: 上海市上海市杨浦区大学路110号A单元
+[2025-11-12 14:47:25]   Using district extracted from address (standard): 杨浦区 (API: 杨浦区)
+[2025-11-12 14:47:25] Querying Baidu API for location: 上海市上海市杨浦区大学路110号A单元
+[2025-11-12 14:47:25]   Baidu API returned city info: 
+[2025-11-12 14:47:25]   District extracted from address: 杨浦区
+[2025-11-12 14:47:25]   Baidu API returned empty, using Gaode API result: 杨浦区
+[2025-11-12 14:47:26] [86/235] Processing: 安徽省蚌埠市五河县朱顶镇现代牧业园区
+[2025-11-12 14:47:26] Querying location: 安徽省蚌埠市五河县朱顶镇现代牧业园区
+[2025-11-12 14:47:26] Querying Gaode API for location: 安徽省蚌埠市五河县朱顶镇现代牧业园区
+[2025-11-12 14:47:26]   Using district extracted from address (standard): 五河县 (API: 五河县)
+[2025-11-12 14:47:26] Querying Baidu API for location: 安徽省蚌埠市五河县朱顶镇现代牧业园区
+[2025-11-12 14:47:26]   Baidu API returned city info: 
+[2025-11-12 14:47:26]   District extracted from address: 五河县
+[2025-11-12 14:47:26]   Baidu API returned empty, using Gaode API result: 五河县
+[2025-11-12 14:47:26] [87/235] Processing: 上海市上海市金山工业区金舸路1133号2幢
+[2025-11-12 14:47:26] Querying location: 上海市上海市金山工业区金舸路1133号2幢
+[2025-11-12 14:47:26] Querying Gaode API for location: 上海市上海市金山工业区金舸路1133号2幢
+[2025-11-12 14:47:27]   Using API returned district (standard): 金山区
+[2025-11-12 14:47:27] Querying Baidu API for location: 上海市上海市金山工业区金舸路1133号2幢
+[2025-11-12 14:47:27]   Baidu API returned city info: 
+[2025-11-12 14:47:27]   Baidu API returned empty, using Gaode API result: 金山区
+[2025-11-12 14:47:27] [88/235] Processing: 江苏省徐州市鼓楼区九里街道，徐矿城商A1-0
+[2025-11-12 14:47:27] Querying location: 江苏省徐州市鼓楼区九里街道，徐矿城商A1-0
+[2025-11-12 14:47:27] Querying Gaode API for location: 江苏省徐州市鼓楼区九里街道，徐矿城商A1-0
+[2025-11-12 14:47:28]   Using district extracted from address (standard): 鼓楼区 (API: 鼓楼区)
+[2025-11-12 14:47:28] Querying Baidu API for location: 江苏省徐州市鼓楼区九里街道，徐矿城商A1-0
+[2025-11-12 14:47:28]   Baidu API returned city info: 
+[2025-11-12 14:47:28]   District extracted from address: 鼓楼区
+[2025-11-12 14:47:28]   Baidu API returned empty, using Gaode API result: 鼓楼区
+[2025-11-12 14:47:28] [89/235] Processing: 河南省郑州市郑州二七路丹尼斯广场7号门地下一楼
+[2025-11-12 14:47:28] Querying location: 河南省郑州市郑州二七路丹尼斯广场7号门地下一楼
+[2025-11-12 14:47:28] Querying Gaode API for location: 河南省郑州市郑州二七路丹尼斯广场7号门地下一楼
+[2025-11-12 14:47:28]   Using API returned district (standard): 二七区
+[2025-11-12 14:47:28] Querying Baidu API for location: 河南省郑州市郑州二七路丹尼斯广场7号门地下一楼
+[2025-11-12 14:47:28]   Baidu API returned city info: 
+[2025-11-12 14:47:28]   Baidu API returned empty, using Gaode API result: 二七区
+[2025-11-12 14:47:29] [90/235] Processing: 安徽省合肥市安徽省合肥市长丰县吴山镇018县道江淮园艺
+[2025-11-12 14:47:29] Querying location: 安徽省合肥市安徽省合肥市长丰县吴山镇018县道江淮园艺
+[2025-11-12 14:47:29] Querying Gaode API for location: 安徽省合肥市安徽省合肥市长丰县吴山镇018县道江淮园艺
+[2025-11-12 14:47:29]   Using API returned district (standard): 长丰县
+[2025-11-12 14:47:29] Querying Baidu API for location: 安徽省合肥市安徽省合肥市长丰县吴山镇018县道江淮园艺
+[2025-11-12 14:47:29]   Baidu API returned city info: 
+[2025-11-12 14:47:29]   Baidu API returned empty, using Gaode API result: 长丰县
+[2025-11-12 14:47:29] [91/235] Processing: 宁夏回族自治区银川市宁夏银川经济技术开发区宝湖西路436号
+[2025-11-12 14:47:29] Querying location: 宁夏回族自治区银川市宁夏银川经济技术开发区宝湖西路436号
+[2025-11-12 14:47:29] Querying Gaode API for location: 宁夏回族自治区银川市宁夏银川经济技术开发区宝湖西路436号
+[2025-11-12 14:47:30]   Using API returned district (standard): 西夏区
+[2025-11-12 14:47:30] Querying Baidu API for location: 宁夏回族自治区银川市宁夏银川经济技术开发区宝湖西路436号
+[2025-11-12 14:47:30]   Baidu API returned city info: 
+[2025-11-12 14:47:30]   Baidu API returned empty, using Gaode API result: 西夏区
+[2025-11-12 14:47:30] [92/235] Processing: 四川省德阳市旌阳区嘉陵江西路上跨立交桥下方
+[2025-11-12 14:47:30] Querying location: 四川省德阳市旌阳区嘉陵江西路上跨立交桥下方
+[2025-11-12 14:47:30] Querying Gaode API for location: 四川省德阳市旌阳区嘉陵江西路上跨立交桥下方
+[2025-11-12 14:47:31]   Using district extracted from address (standard): 旌阳区 (API: 旌阳区)
+[2025-11-12 14:47:31] Querying Baidu API for location: 四川省德阳市旌阳区嘉陵江西路上跨立交桥下方
+[2025-11-12 14:47:31]   Baidu API returned city info: 
+[2025-11-12 14:47:31]   District extracted from address: 旌阳区
+[2025-11-12 14:47:31]   Baidu API returned empty, using Gaode API result: 旌阳区
+[2025-11-12 14:47:31] [93/235] Processing: 安徽省滁州市天长市汊涧镇天汊线北侧
+[2025-11-12 14:47:31] Querying location: 安徽省滁州市天长市汊涧镇天汊线北侧
+[2025-11-12 14:47:31] Querying Gaode API for location: 安徽省滁州市天长市汊涧镇天汊线北侧
+[2025-11-12 14:47:31]   Using API returned district (standard): 天长市
+[2025-11-12 14:47:31] Querying Baidu API for location: 安徽省滁州市天长市汊涧镇天汊线北侧
+[2025-11-12 14:47:31]   Baidu API returned city info: 
+[2025-11-12 14:47:31]   Baidu API returned empty, using Gaode API result: 天长市
+[2025-11-12 14:47:32] [94/235] Processing: 江苏省无锡市宜兴市丁蜀镇大凰川亦乐路1号
+[2025-11-12 14:47:32] Querying location: 江苏省无锡市宜兴市丁蜀镇大凰川亦乐路1号
+[2025-11-12 14:47:32] Querying Gaode API for location: 江苏省无锡市宜兴市丁蜀镇大凰川亦乐路1号
+[2025-11-12 14:47:32]   Using API returned district (standard): 宜兴市
+[2025-11-12 14:47:32] Querying Baidu API for location: 江苏省无锡市宜兴市丁蜀镇大凰川亦乐路1号
+[2025-11-12 14:47:32]   Baidu API returned city info: 
+[2025-11-12 14:47:32]   Baidu API returned empty, using Gaode API result: 宜兴市
+[2025-11-12 14:47:32] [95/235] Processing: 陕西省西安市曲江新区雁南一路15号希尔顿嘉悦里酒店收货部
+[2025-11-12 14:47:32] Querying location: 陕西省西安市曲江新区雁南一路15号希尔顿嘉悦里酒店收货部
+[2025-11-12 14:47:32] Querying Gaode API for location: 陕西省西安市曲江新区雁南一路15号希尔顿嘉悦里酒店收货部
+[2025-11-12 14:47:33]   Using district extracted from address (standard): 曲江新区 (API: 雁塔区)
+[2025-11-12 14:47:33] Querying Baidu API for location: 陕西省西安市曲江新区雁南一路15号希尔顿嘉悦里酒店收货部
+[2025-11-12 14:47:33]   Baidu API returned city info: 
+[2025-11-12 14:47:33]   District extracted from address: 曲江新区
+[2025-11-12 14:47:33]   Baidu API returned empty, using Gaode API result: 曲江新区
+[2025-11-12 14:47:33] [96/235] Processing: 宁夏回族自治区银川市金凤区后海路155号银川喜来登酒店收货部
+[2025-11-12 14:47:33] Querying location: 宁夏回族自治区银川市金凤区后海路155号银川喜来登酒店收货部
+[2025-11-12 14:47:33] Querying Gaode API for location: 宁夏回族自治区银川市金凤区后海路155号银川喜来登酒店收货部
+[2025-11-12 14:47:33]   Using district extracted from address (standard): 金凤区 (API: 金凤区)
+[2025-11-12 14:47:33] Querying Baidu API for location: 宁夏回族自治区银川市金凤区后海路155号银川喜来登酒店收货部
+[2025-11-12 14:47:33]   Baidu API returned city info: 
+[2025-11-12 14:47:33]   District extracted from address: 金凤区
+[2025-11-12 14:47:33]   Baidu API returned empty, using Gaode API result: 金凤区
+[2025-11-12 14:47:34] [97/235] Processing: 上海市上海市浦东新区申迪西路255弄715号
+[2025-11-12 14:47:34] Querying location: 上海市上海市浦东新区申迪西路255弄715号
+[2025-11-12 14:47:34] Querying Gaode API for location: 上海市上海市浦东新区申迪西路255弄715号
+[2025-11-12 14:47:34]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:47:34] Querying Baidu API for location: 上海市上海市浦东新区申迪西路255弄715号
+[2025-11-12 14:47:34]   Baidu API returned city info: 
+[2025-11-12 14:47:34]   District extracted from address: 浦东新区
+[2025-11-12 14:47:34]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:47:35] [98/235] Processing: 四川省成都市青白江区利民路900号6栋
+[2025-11-12 14:47:35] Querying location: 四川省成都市青白江区利民路900号6栋
+[2025-11-12 14:47:35] Querying Gaode API for location: 四川省成都市青白江区利民路900号6栋
+[2025-11-12 14:47:35]   Using district extracted from address (standard): 青白江区 (API: 青白江区)
+[2025-11-12 14:47:35] Querying Baidu API for location: 四川省成都市青白江区利民路900号6栋
+[2025-11-12 14:47:35]   Baidu API returned city info: 
+[2025-11-12 14:47:35]   District extracted from address: 青白江区
+[2025-11-12 14:47:35]   Baidu API returned empty, using Gaode API result: 青白江区
+[2025-11-12 14:47:35] [99/235] Processing: 陕西省咸阳市秦都区陕西省咸阳市秦都区咸户路宇培物流园26号收货口（原材料，酒水，用品类和冻货类）
+[2025-11-12 14:47:35] Querying location: 陕西省咸阳市秦都区陕西省咸阳市秦都区咸户路宇培物流园26号收货口（原材料，酒水，用品类和冻货类）
+[2025-11-12 14:47:35] Querying Gaode API for location: 陕西省咸阳市秦都区陕西省咸阳市秦都区咸户路宇培物流园26号收货口（原材料，酒水，用品类和冻货类）
+[2025-11-12 14:47:36]   API error, using district extracted from address: 秦都区 (API error: ENGINE_RESPONSE_DATA_ERROR)
+[2025-11-12 14:47:36] Querying Baidu API for location: 陕西省咸阳市秦都区陕西省咸阳市秦都区咸户路宇培物流园26号收货口（原材料，酒水，用品类和冻货类）
+[2025-11-12 14:47:36]   Baidu API returned city info: 
+[2025-11-12 14:47:36]   District extracted from address: 秦都区
+[2025-11-12 14:47:36]   Baidu API returned empty, using Gaode API result: 秦都区
+[2025-11-12 14:47:36] [100/235] Processing: 山西省太原市小店区亲贤北街79号茂业中心副楼太原JW万豪酒店收货平台
+[2025-11-12 14:47:36] Querying location: 山西省太原市小店区亲贤北街79号茂业中心副楼太原JW万豪酒店收货平台
+[2025-11-12 14:47:36] Querying Gaode API for location: 山西省太原市小店区亲贤北街79号茂业中心副楼太原JW万豪酒店收货平台
+[2025-11-12 14:47:36]   Using district extracted from address (standard): 小店区 (API: 小店区)
+[2025-11-12 14:47:36] Querying Baidu API for location: 山西省太原市小店区亲贤北街79号茂业中心副楼太原JW万豪酒店收货平台
+[2025-11-12 14:47:36]   Baidu API returned city info: 
+[2025-11-12 14:47:36]   District extracted from address: 小店区
+[2025-11-12 14:47:36]   Baidu API returned empty, using Gaode API result: 小店区
+[2025-11-12 14:47:37] [101/235] Processing: 江苏省苏州市昆山市花桥镇逢星路65号4号库
+[2025-11-12 14:47:37] Querying location: 江苏省苏州市昆山市花桥镇逢星路65号4号库
+[2025-11-12 14:47:37] Querying Gaode API for location: 江苏省苏州市昆山市花桥镇逢星路65号4号库
+[2025-11-12 14:47:37]   Using API returned district (standard): 昆山市
+[2025-11-12 14:47:37] Querying Baidu API for location: 江苏省苏州市昆山市花桥镇逢星路65号4号库
+[2025-11-12 14:47:37]   Baidu API returned city info: 
+[2025-11-12 14:47:37]   Baidu API returned empty, using Gaode API result: 昆山市
+[2025-11-12 14:47:37] [102/235] Processing: 江苏省苏州市吴江区松陵镇开平路2299号L2层L201号商铺捞王锅物料理
+[2025-11-12 14:47:37] Querying location: 江苏省苏州市吴江区松陵镇开平路2299号L2层L201号商铺捞王锅物料理
+[2025-11-12 14:47:37] Querying Gaode API for location: 江苏省苏州市吴江区松陵镇开平路2299号L2层L201号商铺捞王锅物料理
+[2025-11-12 14:47:38]   Using district extracted from address (standard): 吴江区 (API: 吴江区)
+[2025-11-12 14:47:38] Querying Baidu API for location: 江苏省苏州市吴江区松陵镇开平路2299号L2层L201号商铺捞王锅物料理
+[2025-11-12 14:47:38]   Baidu API returned city info: 
+[2025-11-12 14:47:38]   District extracted from address: 吴江区
+[2025-11-12 14:47:38]   Baidu API returned empty, using Gaode API result: 吴江区
+[2025-11-12 14:47:38] [103/235] Processing: 浙江省杭州市余杭区良渚街道杭行路1499号L504号商铺（捞王）
+[2025-11-12 14:47:38] Querying location: 浙江省杭州市余杭区良渚街道杭行路1499号L504号商铺（捞王）
+[2025-11-12 14:47:38] Querying Gaode API for location: 浙江省杭州市余杭区良渚街道杭行路1499号L504号商铺（捞王）
+[2025-11-12 14:47:39]   Using district extracted from address (standard): 余杭区 (API: 余杭区)
+[2025-11-12 14:47:39] Querying Baidu API for location: 浙江省杭州市余杭区良渚街道杭行路1499号L504号商铺（捞王）
+[2025-11-12 14:47:39]   Baidu API returned city info: 
+[2025-11-12 14:47:39]   District extracted from address: 余杭区
+[2025-11-12 14:47:39]   Baidu API returned empty, using Gaode API result: 余杭区
+[2025-11-12 14:47:39] [104/235] Processing: 浙江省嘉兴市平湖市经济技术开发区钟溪路1569号
+[2025-11-12 14:47:39] Querying location: 浙江省嘉兴市平湖市经济技术开发区钟溪路1569号
+[2025-11-12 14:47:39] Querying Gaode API for location: 浙江省嘉兴市平湖市经济技术开发区钟溪路1569号
+[2025-11-12 14:47:39]   Using API returned district (standard): 平湖市
+[2025-11-12 14:47:39] Querying Baidu API for location: 浙江省嘉兴市平湖市经济技术开发区钟溪路1569号
+[2025-11-12 14:47:39]   Baidu API returned city info: 
+[2025-11-12 14:47:39]   Baidu API returned empty, using Gaode API result: 平湖市
+[2025-11-12 14:47:40] [105/235] Processing: 上海市上海市黄浦区南京东路299号地上一层S-108、S-109、S-110A5GUYS
+[2025-11-12 14:47:40] Querying location: 上海市上海市黄浦区南京东路299号地上一层S-108、S-109、S-110A5GUYS
+[2025-11-12 14:47:40] Querying Gaode API for location: 上海市上海市黄浦区南京东路299号地上一层S-108、S-109、S-110A5GUYS
+[2025-11-12 14:47:40]   Using district extracted from address (standard): 黄浦区 (API: 黄浦区)
+[2025-11-12 14:47:40] Querying Baidu API for location: 上海市上海市黄浦区南京东路299号地上一层S-108、S-109、S-110A5GUYS
+[2025-11-12 14:47:40]   Baidu API returned city info: 
+[2025-11-12 14:47:40]   District extracted from address: 黄浦区
+[2025-11-12 14:47:40]   Baidu API returned empty, using Gaode API result: 黄浦区
+[2025-11-12 14:47:40] [106/235] Processing: 河南省郑州市上街区科学大普洛斯物流园蜀海供应链
+[2025-11-12 14:47:40] Querying location: 河南省郑州市上街区科学大普洛斯物流园蜀海供应链
+[2025-11-12 14:47:40] Querying Gaode API for location: 河南省郑州市上街区科学大普洛斯物流园蜀海供应链
+[2025-11-12 14:47:41]   Using district extracted from address (standard): 上街区 (API: 金水区)
+[2025-11-12 14:47:41] Querying Baidu API for location: 河南省郑州市上街区科学大普洛斯物流园蜀海供应链
+[2025-11-12 14:47:41]   Baidu API returned city info: 
+[2025-11-12 14:47:41]   District extracted from address: 上街区
+[2025-11-12 14:47:41]   Baidu API returned empty, using Gaode API result: 上街区
+[2025-11-12 14:47:41] [107/235] Processing: 上海市上海市闵行区金丰路258号上海美国学校
+[2025-11-12 14:47:41] Querying location: 上海市上海市闵行区金丰路258号上海美国学校
+[2025-11-12 14:47:41] Querying Gaode API for location: 上海市上海市闵行区金丰路258号上海美国学校
+[2025-11-12 14:47:42]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:47:42] Querying Baidu API for location: 上海市上海市闵行区金丰路258号上海美国学校
+[2025-11-12 14:47:42]   Baidu API returned city info: 
+[2025-11-12 14:47:42]   District extracted from address: 闵行区
+[2025-11-12 14:47:42]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:47:42] [108/235] Processing: 江西省赣州市安定大道安远养生堂基地果业有限公司
+[2025-11-12 14:47:42] Querying location: 江西省赣州市安定大道安远养生堂基地果业有限公司
+[2025-11-12 14:47:42] Querying Gaode API for location: 江西省赣州市安定大道安远养生堂基地果业有限公司
+[2025-11-12 14:47:42]   Using API returned district (standard): 安远县
+[2025-11-12 14:47:42] Querying Baidu API for location: 江西省赣州市安定大道安远养生堂基地果业有限公司
+[2025-11-12 14:47:42]   Baidu API returned city info: 
+[2025-11-12 14:47:42]   Baidu API returned empty, using Gaode API result: 安远县
+[2025-11-12 14:47:43] [109/235] Processing: 江苏省南京市江宁区江宁镇滨江经济开发区威狮路5号
+[2025-11-12 14:47:43] Querying location: 江苏省南京市江宁区江宁镇滨江经济开发区威狮路5号
+[2025-11-12 14:47:43] Querying Gaode API for location: 江苏省南京市江宁区江宁镇滨江经济开发区威狮路5号
+[2025-11-12 14:47:43]   Using district extracted from address (standard): 江宁区 (API: 江宁区)
+[2025-11-12 14:47:43] Querying Baidu API for location: 江苏省南京市江宁区江宁镇滨江经济开发区威狮路5号
+[2025-11-12 14:47:43]   Baidu API returned city info: 
+[2025-11-12 14:47:43]   District extracted from address: 江宁区
+[2025-11-12 14:47:43]   Baidu API returned empty, using Gaode API result: 江宁区
+[2025-11-12 14:47:43] [110/235] Processing: 安徽省芜湖市银湖中路1号
+[2025-11-12 14:47:43] Querying location: 安徽省芜湖市银湖中路1号
+[2025-11-12 14:47:43] Querying Gaode API for location: 安徽省芜湖市银湖中路1号
+[2025-11-12 14:47:44]   Using API returned district (standard): 镜湖区
+[2025-11-12 14:47:44] Querying Baidu API for location: 安徽省芜湖市银湖中路1号
+[2025-11-12 14:47:44]   Baidu API returned city info: 
+[2025-11-12 14:47:44]   Baidu API returned empty, using Gaode API result: 镜湖区
+[2025-11-12 14:47:44] [111/235] Processing: 江苏省无锡市惠山区盛岸西路与新兴路交汇处东南角
+[2025-11-12 14:47:44] Querying location: 江苏省无锡市惠山区盛岸西路与新兴路交汇处东南角
+[2025-11-12 14:47:44] Querying Gaode API for location: 江苏省无锡市惠山区盛岸西路与新兴路交汇处东南角
+[2025-11-12 14:47:44]   Using district extracted from address (standard): 惠山区 (API: 惠山区)
+[2025-11-12 14:47:44] Querying Baidu API for location: 江苏省无锡市惠山区盛岸西路与新兴路交汇处东南角
+[2025-11-12 14:47:45]   Baidu API returned city info: 
+[2025-11-12 14:47:45]   District extracted from address: 惠山区
+[2025-11-12 14:47:45]   Baidu API returned empty, using Gaode API result: 惠山区
+[2025-11-12 14:47:45] [112/235] Processing: 福建省福州市晋安区岳峰镇洋头尾路3号福州铂尔曼酒店负一楼采购部
+[2025-11-12 14:47:45] Querying location: 福建省福州市晋安区岳峰镇洋头尾路3号福州铂尔曼酒店负一楼采购部
+[2025-11-12 14:47:45] Querying Gaode API for location: 福建省福州市晋安区岳峰镇洋头尾路3号福州铂尔曼酒店负一楼采购部
+[2025-11-12 14:47:45]   Using district extracted from address (standard): 晋安区 (API: 晋安区)
+[2025-11-12 14:47:45] Querying Baidu API for location: 福建省福州市晋安区岳峰镇洋头尾路3号福州铂尔曼酒店负一楼采购部
+[2025-11-12 14:47:45]   Baidu API returned city info: 
+[2025-11-12 14:47:45]   District extracted from address: 晋安区
+[2025-11-12 14:47:45]   Baidu API returned empty, using Gaode API result: 晋安区
+[2025-11-12 14:47:46] [113/235] Processing: 江苏省盐城市滨海县人民中路62号
+[2025-11-12 14:47:46] Querying location: 江苏省盐城市滨海县人民中路62号
+[2025-11-12 14:47:46] Querying Gaode API for location: 江苏省盐城市滨海县人民中路62号
+[2025-11-12 14:47:46]   Using district extracted from address (standard): 滨海县 (API: 滨海县)
+[2025-11-12 14:47:46] Querying Baidu API for location: 江苏省盐城市滨海县人民中路62号
+[2025-11-12 14:47:46]   Baidu API returned city info: 
+[2025-11-12 14:47:46]   District extracted from address: 滨海县
+[2025-11-12 14:47:46]   Baidu API returned empty, using Gaode API result: 滨海县
+[2025-11-12 14:47:46] [114/235] Processing: 河南省郑州市金水区金水东路与东风南路交叉口西南侧金水东路67号万象城L633
+[2025-11-12 14:47:46] Querying location: 河南省郑州市金水区金水东路与东风南路交叉口西南侧金水东路67号万象城L633
+[2025-11-12 14:47:46] Querying Gaode API for location: 河南省郑州市金水区金水东路与东风南路交叉口西南侧金水东路67号万象城L633
+[2025-11-12 14:47:47]   Using district extracted from address (standard): 金水区 (API: 金水区)
+[2025-11-12 14:47:47] Querying Baidu API for location: 河南省郑州市金水区金水东路与东风南路交叉口西南侧金水东路67号万象城L633
+[2025-11-12 14:47:47]   Baidu API returned city info: 
+[2025-11-12 14:47:47]   District extracted from address: 金水区
+[2025-11-12 14:47:47]   Baidu API returned empty, using Gaode API result: 金水区
+[2025-11-12 14:47:47] [115/235] Processing: 浙江省杭州市临平区塘栖镇智启街1号5号楼1楼
+[2025-11-12 14:47:47] Querying location: 浙江省杭州市临平区塘栖镇智启街1号5号楼1楼
+[2025-11-12 14:47:47] Querying Gaode API for location: 浙江省杭州市临平区塘栖镇智启街1号5号楼1楼
+[2025-11-12 14:47:47]   Using district extracted from address (standard): 临平区 (API: 临平区)
+[2025-11-12 14:47:47] Querying Baidu API for location: 浙江省杭州市临平区塘栖镇智启街1号5号楼1楼
+[2025-11-12 14:47:48]   Baidu API returned city info: 
+[2025-11-12 14:47:48]   District extracted from address: 临平区
+[2025-11-12 14:47:48]   Baidu API returned empty, using Gaode API result: 临平区
+[2025-11-12 14:47:48] [116/235] Processing: 浙江省衢州市衢江区中关村大道东港七路均瑶食品(衢州)有限公司
+[2025-11-12 14:47:48] Querying location: 浙江省衢州市衢江区中关村大道东港七路均瑶食品(衢州)有限公司
+[2025-11-12 14:47:48] Querying Gaode API for location: 浙江省衢州市衢江区中关村大道东港七路均瑶食品(衢州)有限公司
+[2025-11-12 14:47:48]   Using district extracted from address (standard): 衢江区 (API: 衢江区)
+[2025-11-12 14:47:48] Querying Baidu API for location: 浙江省衢州市衢江区中关村大道东港七路均瑶食品(衢州)有限公司
+[2025-11-12 14:47:48]   Baidu API returned city info: 
+[2025-11-12 14:47:48]   District extracted from address: 衢江区
+[2025-11-12 14:47:48]   Baidu API returned empty, using Gaode API result: 衢江区
+[2025-11-12 14:47:49] [117/235] Processing: 浙江省宁波市奉化区萧王庙街道江拨公路边
+[2025-11-12 14:47:49] Querying location: 浙江省宁波市奉化区萧王庙街道江拨公路边
+[2025-11-12 14:47:49] Querying Gaode API for location: 浙江省宁波市奉化区萧王庙街道江拨公路边
+[2025-11-12 14:47:49]   Using district extracted from address (standard): 奉化区 (API: 奉化区)
+[2025-11-12 14:47:49] Querying Baidu API for location: 浙江省宁波市奉化区萧王庙街道江拨公路边
+[2025-11-12 14:47:49]   Baidu API returned city info: 
+[2025-11-12 14:47:49]   District extracted from address: 奉化区
+[2025-11-12 14:47:49]   Baidu API returned empty, using Gaode API result: 奉化区
+[2025-11-12 14:47:49] [118/235] Processing: 浙江省嘉兴市海宁市经济开发区施带路32号(浙江麦王食品)
+[2025-11-12 14:47:49] Querying location: 浙江省嘉兴市海宁市经济开发区施带路32号(浙江麦王食品)
+[2025-11-12 14:47:49] Querying Gaode API for location: 浙江省嘉兴市海宁市经济开发区施带路32号(浙江麦王食品)
+[2025-11-12 14:47:50]   Using API returned district (standard): 海宁市
+[2025-11-12 14:47:50] Querying Baidu API for location: 浙江省嘉兴市海宁市经济开发区施带路32号(浙江麦王食品)
+[2025-11-12 14:47:50]   Baidu API returned city info: 
+[2025-11-12 14:47:50]   Baidu API returned empty, using Gaode API result: 海宁市
+[2025-11-12 14:47:50] [119/235] Processing: 上海市上海市上海市浦东区桂桥路255弄B栋4楼
+[2025-11-12 14:47:50] Querying location: 上海市上海市上海市浦东区桂桥路255弄B栋4楼
+[2025-11-12 14:47:50] Querying Gaode API for location: 上海市上海市上海市浦东区桂桥路255弄B栋4楼
+[2025-11-12 14:47:50]   Using district extracted from address (standard): 浦东区 (API: 浦东新区)
+[2025-11-12 14:47:50] Querying Baidu API for location: 上海市上海市上海市浦东区桂桥路255弄B栋4楼
+[2025-11-12 14:47:51]   Baidu API returned city info: 
+[2025-11-12 14:47:51]   District extracted from address: 浦东区
+[2025-11-12 14:47:51]   Baidu API returned empty, using Gaode API result: 浦东区
+[2025-11-12 14:47:51] [120/235] Processing: 河南省新乡市河南省新乡市卫滨区新乡新美仓储物流商贸有限公司(午阳路北)
+[2025-11-12 14:47:51] Querying location: 河南省新乡市河南省新乡市卫滨区新乡新美仓储物流商贸有限公司(午阳路北)
+[2025-11-12 14:47:51] Querying Gaode API for location: 河南省新乡市河南省新乡市卫滨区新乡新美仓储物流商贸有限公司(午阳路北)
+[2025-11-12 14:47:51]   Using district extracted from address (standard): 卫滨区 (API: 卫滨区)
+[2025-11-12 14:47:51] Querying Baidu API for location: 河南省新乡市河南省新乡市卫滨区新乡新美仓储物流商贸有限公司(午阳路北)
+[2025-11-12 14:47:51]   Baidu API returned city info: 
+[2025-11-12 14:47:51]   District extracted from address: 卫滨区
+[2025-11-12 14:47:51]   Baidu API returned empty, using Gaode API result: 卫滨区
+[2025-11-12 14:47:52] [121/235] Processing: 广西壮族自治区柳州市鱼峰区文昌路17号
+[2025-11-12 14:47:52] Querying location: 广西壮族自治区柳州市鱼峰区文昌路17号
+[2025-11-12 14:47:52] Querying Gaode API for location: 广西壮族自治区柳州市鱼峰区文昌路17号
+[2025-11-12 14:47:52]   Using district extracted from address (standard): 鱼峰区 (API: 鱼峰区)
+[2025-11-12 14:47:52] Querying Baidu API for location: 广西壮族自治区柳州市鱼峰区文昌路17号
+[2025-11-12 14:47:52]   Baidu API returned city info: 
+[2025-11-12 14:47:52]   District extracted from address: 鱼峰区
+[2025-11-12 14:47:52]   Baidu API returned empty, using Gaode API result: 鱼峰区
+[2025-11-12 14:47:52] [122/235] Processing: 浙江省温州市鹿城区南郊街道过境路222号山姆会员店收货部
+[2025-11-12 14:47:52] Querying location: 浙江省温州市鹿城区南郊街道过境路222号山姆会员店收货部
+[2025-11-12 14:47:52] Querying Gaode API for location: 浙江省温州市鹿城区南郊街道过境路222号山姆会员店收货部
+[2025-11-12 14:47:53]   Using district extracted from address (standard): 鹿城区 (API: 鹿城区)
+[2025-11-12 14:47:53] Querying Baidu API for location: 浙江省温州市鹿城区南郊街道过境路222号山姆会员店收货部
+[2025-11-12 14:47:53]   Baidu API returned city info: 
+[2025-11-12 14:47:53]   District extracted from address: 鹿城区
+[2025-11-12 14:47:53]   Baidu API returned empty, using Gaode API result: 鹿城区
+[2025-11-12 14:47:53] [123/235] Processing: 辽宁省沈阳市沈抚新区中兴西二街百利威电子商务产业园百利威1#库1-2仓间夏晖物流
+[2025-11-12 14:47:53] Querying location: 辽宁省沈阳市沈抚新区中兴西二街百利威电子商务产业园百利威1#库1-2仓间夏晖物流
+[2025-11-12 14:47:53] Querying Gaode API for location: 辽宁省沈阳市沈抚新区中兴西二街百利威电子商务产业园百利威1#库1-2仓间夏晖物流
+[2025-11-12 14:47:53]   API error, using district extracted from address: 沈抚新区 (API error: INVALID_USER_KEY)
+[2025-11-12 14:47:53] Querying Baidu API for location: 辽宁省沈阳市沈抚新区中兴西二街百利威电子商务产业园百利威1#库1-2仓间夏晖物流
+[2025-11-12 14:47:53]   Baidu API returned city info: 
+[2025-11-12 14:47:53]   District extracted from address: 沈抚新区
+[2025-11-12 14:47:53]   Baidu API returned empty, using Gaode API result: 沈抚新区
+[2025-11-12 14:47:54] [124/235] Processing: 四川省成都市青白江区祥鑫西路1688号美库食品冷链产业园顺新晖
+[2025-11-12 14:47:54] Querying location: 四川省成都市青白江区祥鑫西路1688号美库食品冷链产业园顺新晖
+[2025-11-12 14:47:54] Querying Gaode API for location: 四川省成都市青白江区祥鑫西路1688号美库食品冷链产业园顺新晖
+[2025-11-12 14:47:54]   Using district extracted from address (standard): 青白江区 (API: 简阳市)
+[2025-11-12 14:47:54] Querying Baidu API for location: 四川省成都市青白江区祥鑫西路1688号美库食品冷链产业园顺新晖
+[2025-11-12 14:47:54]   Baidu API returned city info: 
+[2025-11-12 14:47:54]   District extracted from address: 青白江区
+[2025-11-12 14:47:54]   Baidu API returned empty, using Gaode API result: 青白江区
+[2025-11-12 14:47:55] [125/235] Processing: 浙江省湖州市长兴县水口乡水口村
+[2025-11-12 14:47:55] Querying location: 浙江省湖州市长兴县水口乡水口村
+[2025-11-12 14:47:55] Querying Gaode API for location: 浙江省湖州市长兴县水口乡水口村
+[2025-11-12 14:47:55]   Using district extracted from address (standard): 长兴县 (API: 长兴县)
+[2025-11-12 14:47:55] Querying Baidu API for location: 浙江省湖州市长兴县水口乡水口村
+[2025-11-12 14:47:55]   Baidu API returned city info: 
+[2025-11-12 14:47:55]   District extracted from address: 长兴县
+[2025-11-12 14:47:55]   Baidu API returned empty, using Gaode API result: 长兴县
+[2025-11-12 14:47:55] [126/235] Processing: 河南省新乡市红旗区雅园路胖东来三胖店
+[2025-11-12 14:47:55] Querying location: 河南省新乡市红旗区雅园路胖东来三胖店
+[2025-11-12 14:47:55] Querying Gaode API for location: 河南省新乡市红旗区雅园路胖东来三胖店
+[2025-11-12 14:47:56]   Using district extracted from address (standard): 红旗区 (API: 红旗区)
+[2025-11-12 14:47:56] Querying Baidu API for location: 河南省新乡市红旗区雅园路胖东来三胖店
+[2025-11-12 14:47:56]   Baidu API returned city info: 
+[2025-11-12 14:47:56]   District extracted from address: 红旗区
+[2025-11-12 14:47:56]   Baidu API returned empty, using Gaode API result: 红旗区
+[2025-11-12 14:47:56] [127/235] Processing: 江苏省无锡市鸿山镇鸿祥路42号圣迪工业园F楼巴奴毛肚火锅中央厨房
+[2025-11-12 14:47:56] Querying location: 江苏省无锡市鸿山镇鸿祥路42号圣迪工业园F楼巴奴毛肚火锅中央厨房
+[2025-11-12 14:47:56] Querying Gaode API for location: 江苏省无锡市鸿山镇鸿祥路42号圣迪工业园F楼巴奴毛肚火锅中央厨房
+[2025-11-12 14:47:56]   Using API returned district (standard): 新吴区
+[2025-11-12 14:47:56] Querying Baidu API for location: 江苏省无锡市鸿山镇鸿祥路42号圣迪工业园F楼巴奴毛肚火锅中央厨房
+[2025-11-12 14:47:56]   Baidu API returned city info: 
+[2025-11-12 14:47:56]   Baidu API returned empty, using Gaode API result: 新吴区
+[2025-11-12 14:47:57] [128/235] Processing: 湖北省武汉市东西湖区走马岭街道高桥二路67号武汉汇东实业有限公司二楼
+[2025-11-12 14:47:57] Querying location: 湖北省武汉市东西湖区走马岭街道高桥二路67号武汉汇东实业有限公司二楼
+[2025-11-12 14:47:57] Querying Gaode API for location: 湖北省武汉市东西湖区走马岭街道高桥二路67号武汉汇东实业有限公司二楼
+[2025-11-12 14:47:57]   Using district extracted from address (standard): 东西湖区 (API: 东西湖区)
+[2025-11-12 14:47:57] Querying Baidu API for location: 湖北省武汉市东西湖区走马岭街道高桥二路67号武汉汇东实业有限公司二楼
+[2025-11-12 14:47:57]   Baidu API returned city info: 
+[2025-11-12 14:47:57]   District extracted from address: 东西湖区
+[2025-11-12 14:47:57]   Baidu API returned empty, using Gaode API result: 东西湖区
+[2025-11-12 14:47:58] [129/235] Processing: 江苏省淮安市淮阴区长江东路519号百胜
+[2025-11-12 14:47:58] Querying location: 江苏省淮安市淮阴区长江东路519号百胜
+[2025-11-12 14:47:58] Querying Gaode API for location: 江苏省淮安市淮阴区长江东路519号百胜
+[2025-11-12 14:47:58]   Using district extracted from address (standard): 淮阴区 (API: 淮阴区)
+[2025-11-12 14:47:58] Querying Baidu API for location: 江苏省淮安市淮阴区长江东路519号百胜
+[2025-11-12 14:47:58]   Baidu API returned city info: 
+[2025-11-12 14:47:58]   District extracted from address: 淮阴区
+[2025-11-12 14:47:58]   Baidu API returned empty, using Gaode API result: 淮阴区
+[2025-11-12 14:47:58] [130/235] Processing: 浙江省宁波市鄞州区鄞县大道西段2588号
+[2025-11-12 14:47:58] Querying location: 浙江省宁波市鄞州区鄞县大道西段2588号
+[2025-11-12 14:47:58] Querying Gaode API for location: 浙江省宁波市鄞州区鄞县大道西段2588号
+[2025-11-12 14:47:59]   Using district extracted from address (standard): 鄞州区 (API: 鄞州区)
+[2025-11-12 14:47:59] Querying Baidu API for location: 浙江省宁波市鄞州区鄞县大道西段2588号
+[2025-11-12 14:47:59]   Baidu API returned city info: 
+[2025-11-12 14:47:59]   District extracted from address: 鄞州区
+[2025-11-12 14:47:59]   Baidu API returned empty, using Gaode API result: 鄞州区
+[2025-11-12 14:47:59] [131/235] Processing: 江苏省淮安市淮安区汪庭珍路70—1号宏华供应链管理有限公司
+[2025-11-12 14:47:59] Querying location: 江苏省淮安市淮安区汪庭珍路70—1号宏华供应链管理有限公司
+[2025-11-12 14:47:59] Querying Gaode API for location: 江苏省淮安市淮安区汪庭珍路70—1号宏华供应链管理有限公司
+[2025-11-12 14:47:59]   Using district extracted from address (standard): 淮安区 (API: 淮安区)
+[2025-11-12 14:47:59] Querying Baidu API for location: 江苏省淮安市淮安区汪庭珍路70—1号宏华供应链管理有限公司
+[2025-11-12 14:47:59]   Baidu API returned city info: 
+[2025-11-12 14:47:59]   District extracted from address: 淮安区
+[2025-11-12 14:47:59]   Baidu API returned empty, using Gaode API result: 淮安区
+[2025-11-12 14:48:00] [132/235] Processing: 陕西省西安市高新区唐延路15号天一国际A座
+[2025-11-12 14:48:00] Querying location: 陕西省西安市高新区唐延路15号天一国际A座
+[2025-11-12 14:48:00] Querying Gaode API for location: 陕西省西安市高新区唐延路15号天一国际A座
+[2025-11-12 14:48:00]   Using district extracted from address (standard): 高新区 (API: 雁塔区)
+[2025-11-12 14:48:00] Querying Baidu API for location: 陕西省西安市高新区唐延路15号天一国际A座
+[2025-11-12 14:48:00]   Baidu API returned city info: 
+[2025-11-12 14:48:00]   District extracted from address: 高新区
+[2025-11-12 14:48:00]   Baidu API returned empty, using Gaode API result: 高新区
+[2025-11-12 14:48:00] [133/235] Processing: 上海市上海市黄浦区旧校场路69号YB1-104商铺（悦宾楼）
+[2025-11-12 14:48:00] Querying location: 上海市上海市黄浦区旧校场路69号YB1-104商铺（悦宾楼）
+[2025-11-12 14:48:00] Querying Gaode API for location: 上海市上海市黄浦区旧校场路69号YB1-104商铺（悦宾楼）
+[2025-11-12 14:48:01]   Using district extracted from address (standard): 黄浦区 (API: 黄浦区)
+[2025-11-12 14:48:01] Querying Baidu API for location: 上海市上海市黄浦区旧校场路69号YB1-104商铺（悦宾楼）
+[2025-11-12 14:48:01]   Baidu API returned city info: 
+[2025-11-12 14:48:01]   District extracted from address: 黄浦区
+[2025-11-12 14:48:01]   Baidu API returned empty, using Gaode API result: 黄浦区
+[2025-11-12 14:48:01] [134/235] Processing: 湖北省武汉市东西湖区东流港工业园张柏路2号
+[2025-11-12 14:48:01] Querying location: 湖北省武汉市东西湖区东流港工业园张柏路2号
+[2025-11-12 14:48:01] Querying Gaode API for location: 湖北省武汉市东西湖区东流港工业园张柏路2号
+[2025-11-12 14:48:02]   Using district extracted from address (standard): 东西湖区 (API: 东西湖区)
+[2025-11-12 14:48:02] Querying Baidu API for location: 湖北省武汉市东西湖区东流港工业园张柏路2号
+[2025-11-12 14:48:02]   Baidu API returned city info: 
+[2025-11-12 14:48:02]   District extracted from address: 东西湖区
+[2025-11-12 14:48:02]   Baidu API returned empty, using Gaode API result: 东西湖区
+[2025-11-12 14:48:02] [135/235] Processing: 福建省福州市长乐区文赶路蜜雪冰城G228店
+[2025-11-12 14:48:02] Querying location: 福建省福州市长乐区文赶路蜜雪冰城G228店
+[2025-11-12 14:48:02] Querying Gaode API for location: 福建省福州市长乐区文赶路蜜雪冰城G228店
+[2025-11-12 14:48:02]   Using district extracted from address (standard): 长乐区 (API: 长乐区)
+[2025-11-12 14:48:02] Querying Baidu API for location: 福建省福州市长乐区文赶路蜜雪冰城G228店
+[2025-11-12 14:48:02]   Baidu API returned city info: 
+[2025-11-12 14:48:02]   District extracted from address: 长乐区
+[2025-11-12 14:48:02]   Baidu API returned empty, using Gaode API result: 长乐区
+[2025-11-12 14:48:03] [136/235] Processing: 江西省赣州市章贡区经济技术开发去金龙路28号菲尔雪总部工
+[2025-11-12 14:48:03] Querying location: 江西省赣州市章贡区经济技术开发去金龙路28号菲尔雪总部工
+[2025-11-12 14:48:03] Querying Gaode API for location: 江西省赣州市章贡区经济技术开发去金龙路28号菲尔雪总部工
+[2025-11-12 14:48:03]   Using district extracted from address (standard): 章贡区 (API: 章贡区)
+[2025-11-12 14:48:03] Querying Baidu API for location: 江西省赣州市章贡区经济技术开发去金龙路28号菲尔雪总部工
+[2025-11-12 14:48:03]   Baidu API returned city info: 
+[2025-11-12 14:48:03]   District extracted from address: 章贡区
+[2025-11-12 14:48:03]   Baidu API returned empty, using Gaode API result: 章贡区
+[2025-11-12 14:48:03] [137/235] Processing: 安徽省淮北市安徽省淮北市濉溪县淮北市曦强生态奶牛养殖有限公司
+[2025-11-12 14:48:03] Querying location: 安徽省淮北市安徽省淮北市濉溪县淮北市曦强生态奶牛养殖有限公司
+[2025-11-12 14:48:03] Querying Gaode API for location: 安徽省淮北市安徽省淮北市濉溪县淮北市曦强生态奶牛养殖有限公司
+[2025-11-12 14:48:04]   Using district extracted from address (standard): 濉溪县 (API: 濉溪县)
+[2025-11-12 14:48:04] Querying Baidu API for location: 安徽省淮北市安徽省淮北市濉溪县淮北市曦强生态奶牛养殖有限公司
+[2025-11-12 14:48:04]   Baidu API returned city info: 
+[2025-11-12 14:48:04]   District extracted from address: 濉溪县
+[2025-11-12 14:48:04]   Baidu API returned empty, using Gaode API result: 濉溪县
+[2025-11-12 14:48:04] [138/235] Processing: 江西省上饶市高铁新区文博园5号楼
+[2025-11-12 14:48:04] Querying location: 江西省上饶市高铁新区文博园5号楼
+[2025-11-12 14:48:04] Querying Gaode API for location: 江西省上饶市高铁新区文博园5号楼
+[2025-11-12 14:48:05]   Using district extracted from address (standard): 高铁新区 (API: 信州区)
+[2025-11-12 14:48:05] Querying Baidu API for location: 江西省上饶市高铁新区文博园5号楼
+[2025-11-12 14:48:05]   Baidu API returned city info: 
+[2025-11-12 14:48:05]   District extracted from address: 高铁新区
+[2025-11-12 14:48:05]   Baidu API returned empty, using Gaode API result: 高铁新区
+[2025-11-12 14:48:05] [139/235] Processing: 江苏省苏州市虎丘區城际路9號开市客
+[2025-11-12 14:48:05] Querying location: 江苏省苏州市虎丘區城际路9號开市客
+[2025-11-12 14:48:05] Querying Gaode API for location: 江苏省苏州市虎丘區城际路9號开市客
+[2025-11-12 14:48:05]   Using API returned district (standard): 虎丘区
+[2025-11-12 14:48:05] Querying Baidu API for location: 江苏省苏州市虎丘區城际路9號开市客
+[2025-11-12 14:48:05]   Baidu API returned city info: 
+[2025-11-12 14:48:05]   Baidu API returned empty, using Gaode API result: 虎丘区
+[2025-11-12 14:48:06] [140/235] Processing: 福建省福州市晋安区新店镇坂中路6号泰禾城市广场（三期）6#楼5层506-1
+[2025-11-12 14:48:06] Querying location: 福建省福州市晋安区新店镇坂中路6号泰禾城市广场（三期）6#楼5层506-1
+[2025-11-12 14:48:06] Querying Gaode API for location: 福建省福州市晋安区新店镇坂中路6号泰禾城市广场（三期）6#楼5层506-1
+[2025-11-12 14:48:06]   API error, using district extracted from address: 晋安区 (API error: INVALID_USER_KEY)
+[2025-11-12 14:48:06] Querying Baidu API for location: 福建省福州市晋安区新店镇坂中路6号泰禾城市广场（三期）6#楼5层506-1
+[2025-11-12 14:48:06]   Baidu API returned city info: 
+[2025-11-12 14:48:06]   District extracted from address: 晋安区
+[2025-11-12 14:48:06]   Baidu API returned empty, using Gaode API result: 晋安区
+[2025-11-12 14:48:06] [141/235] Processing: 江苏省苏州市昆山市淀山湖镇双永路999号
+[2025-11-12 14:48:06] Querying location: 江苏省苏州市昆山市淀山湖镇双永路999号
+[2025-11-12 14:48:06] Querying Gaode API for location: 江苏省苏州市昆山市淀山湖镇双永路999号
+[2025-11-12 14:48:07]   Using API returned district (standard): 昆山市
+[2025-11-12 14:48:07] Querying Baidu API for location: 江苏省苏州市昆山市淀山湖镇双永路999号
+[2025-11-12 14:48:07]   Baidu API returned city info: 
+[2025-11-12 14:48:07]   Baidu API returned empty, using Gaode API result: 昆山市
+[2025-11-12 14:48:07] [142/235] Processing: 江苏省南通市开发区苏通科技产业园恒山路2号
+[2025-11-12 14:48:07] Querying location: 江苏省南通市开发区苏通科技产业园恒山路2号
+[2025-11-12 14:48:07] Querying Gaode API for location: 江苏省南通市开发区苏通科技产业园恒山路2号
+[2025-11-12 14:48:08]   Using API returned district (standard): 崇川区
+[2025-11-12 14:48:08] Querying Baidu API for location: 江苏省南通市开发区苏通科技产业园恒山路2号
+[2025-11-12 14:48:08]   Baidu API returned city info: 
+[2025-11-12 14:48:08]   Baidu API returned empty, using Gaode API result: 崇川区
+[2025-11-12 14:48:08] [143/235] Processing: 湖北省武汉市东西湖区惠安大道697号飞鸟物流园玖冷供应链
+[2025-11-12 14:48:08] Querying location: 湖北省武汉市东西湖区惠安大道697号飞鸟物流园玖冷供应链
+[2025-11-12 14:48:08] Querying Gaode API for location: 湖北省武汉市东西湖区惠安大道697号飞鸟物流园玖冷供应链
+[2025-11-12 14:48:08]   Using district extracted from address (standard): 东西湖区 (API: 东西湖区)
+[2025-11-12 14:48:08] Querying Baidu API for location: 湖北省武汉市东西湖区惠安大道697号飞鸟物流园玖冷供应链
+[2025-11-12 14:48:08]   Baidu API returned city info: 
+[2025-11-12 14:48:08]   District extracted from address: 东西湖区
+[2025-11-12 14:48:08]   Baidu API returned empty, using Gaode API result: 东西湖区
+[2025-11-12 14:48:09] [144/235] Processing: 湖北省武汉市东西湖区东吴大道汇东实业有限公司单证室万纬二号库三楼2-301月台旁边办公室
+[2025-11-12 14:48:09] Querying location: 湖北省武汉市东西湖区东吴大道汇东实业有限公司单证室万纬二号库三楼2-301月台旁边办公室
+[2025-11-12 14:48:09] Querying Gaode API for location: 湖北省武汉市东西湖区东吴大道汇东实业有限公司单证室万纬二号库三楼2-301月台旁边办公室
+[2025-11-12 14:48:09]   Using district extracted from address (standard): 东西湖区 (API: 东西湖区)
+[2025-11-12 14:48:09] Querying Baidu API for location: 湖北省武汉市东西湖区东吴大道汇东实业有限公司单证室万纬二号库三楼2-301月台旁边办公室
+[2025-11-12 14:48:09]   Baidu API returned city info: 
+[2025-11-12 14:48:09]   District extracted from address: 东西湖区
+[2025-11-12 14:48:09]   Baidu API returned empty, using Gaode API result: 东西湖区
+[2025-11-12 14:48:09] [145/235] Processing: 湖北省黄冈市黄州区禹王街道办事处万福社区伊利新工厂
+[2025-11-12 14:48:09] Querying location: 湖北省黄冈市黄州区禹王街道办事处万福社区伊利新工厂
+[2025-11-12 14:48:09] Querying Gaode API for location: 湖北省黄冈市黄州区禹王街道办事处万福社区伊利新工厂
+[2025-11-12 14:48:10]   Using district extracted from address (standard): 黄州区 (API: 黄州区)
+[2025-11-12 14:48:10] Querying Baidu API for location: 湖北省黄冈市黄州区禹王街道办事处万福社区伊利新工厂
+[2025-11-12 14:48:10]   Baidu API returned city info: 
+[2025-11-12 14:48:10]   District extracted from address: 黄州区
+[2025-11-12 14:48:10]   Baidu API returned empty, using Gaode API result: 黄州区
+[2025-11-12 14:48:10] [146/235] Processing: 河南省郑州市中牟县白沙镇韩庄村招商物流园区
+[2025-11-12 14:48:10] Querying location: 河南省郑州市中牟县白沙镇韩庄村招商物流园区
+[2025-11-12 14:48:10] Querying Gaode API for location: 河南省郑州市中牟县白沙镇韩庄村招商物流园区
+[2025-11-12 14:48:10]   Using district extracted from address (standard): 中牟县 (API: 中牟县)
+[2025-11-12 14:48:10] Querying Baidu API for location: 河南省郑州市中牟县白沙镇韩庄村招商物流园区
+[2025-11-12 14:48:11]   Baidu API returned city info: 
+[2025-11-12 14:48:11]   District extracted from address: 中牟县
+[2025-11-12 14:48:11]   Baidu API returned empty, using Gaode API result: 中牟县
+[2025-11-12 14:48:11] [147/235] Processing: 湖北省十堰市丹江口市胡家岭1号
+[2025-11-12 14:48:11] Querying location: 湖北省十堰市丹江口市胡家岭1号
+[2025-11-12 14:48:11] Querying Gaode API for location: 湖北省十堰市丹江口市胡家岭1号
+[2025-11-12 14:48:11]   Using API returned district (standard): 丹江口市
+[2025-11-12 14:48:11] Querying Baidu API for location: 湖北省十堰市丹江口市胡家岭1号
+[2025-11-12 14:48:11]   Baidu API returned city info: 
+[2025-11-12 14:48:11]   Baidu API returned empty, using Gaode API result: 丹江口市
+[2025-11-12 14:48:12] [148/235] Processing: 河南省郑州市中原区陇海西路探十里购物中心三楼胖哥俩肉蟹煲
+[2025-11-12 14:48:12] Querying location: 河南省郑州市中原区陇海西路探十里购物中心三楼胖哥俩肉蟹煲
+[2025-11-12 14:48:12] Querying Gaode API for location: 河南省郑州市中原区陇海西路探十里购物中心三楼胖哥俩肉蟹煲
+[2025-11-12 14:48:12]   Using district extracted from address (standard): 中原区 (API: 中原区)
+[2025-11-12 14:48:12] Querying Baidu API for location: 河南省郑州市中原区陇海西路探十里购物中心三楼胖哥俩肉蟹煲
+[2025-11-12 14:48:12]   Baidu API returned city info: 
+[2025-11-12 14:48:12]   District extracted from address: 中原区
+[2025-11-12 14:48:12]   Baidu API returned empty, using Gaode API result: 中原区
+[2025-11-12 14:48:12] [149/235] Processing: 四川省成都市龙泉驿区车城东五路230号禄马物流皮氏项目
+[2025-11-12 14:48:12] Querying location: 四川省成都市龙泉驿区车城东五路230号禄马物流皮氏项目
+[2025-11-12 14:48:12] Querying Gaode API for location: 四川省成都市龙泉驿区车城东五路230号禄马物流皮氏项目
+[2025-11-12 14:48:13]   Using district extracted from address (standard): 龙泉驿区 (API: 龙泉驿区)
+[2025-11-12 14:48:13] Querying Baidu API for location: 四川省成都市龙泉驿区车城东五路230号禄马物流皮氏项目
+[2025-11-12 14:48:13]   Baidu API returned city info: 
+[2025-11-12 14:48:13]   District extracted from address: 龙泉驿区
+[2025-11-12 14:48:13]   Baidu API returned empty, using Gaode API result: 龙泉驿区
+[2025-11-12 14:48:13] [150/235] Processing: 上海市上海市嘉定区江桥镇解放岛东环路228号
+[2025-11-12 14:48:13] Querying location: 上海市上海市嘉定区江桥镇解放岛东环路228号
+[2025-11-12 14:48:13] Querying Gaode API for location: 上海市上海市嘉定区江桥镇解放岛东环路228号
+[2025-11-12 14:48:13]   Using district extracted from address (standard): 嘉定区 (API: 嘉定区)
+[2025-11-12 14:48:13] Querying Baidu API for location: 上海市上海市嘉定区江桥镇解放岛东环路228号
+[2025-11-12 14:48:14]   Baidu API returned city info: 
+[2025-11-12 14:48:14]   District extracted from address: 嘉定区
+[2025-11-12 14:48:14]   Baidu API returned empty, using Gaode API result: 嘉定区
+[2025-11-12 14:48:14] [151/235] Processing: 江苏省镇江市句容市华阳镇杜家山
+[2025-11-12 14:48:14] Querying location: 江苏省镇江市句容市华阳镇杜家山
+[2025-11-12 14:48:14] Querying Gaode API for location: 江苏省镇江市句容市华阳镇杜家山
+[2025-11-12 14:48:14]   Using API returned district (standard): 句容市
+[2025-11-12 14:48:14] Querying Baidu API for location: 江苏省镇江市句容市华阳镇杜家山
+[2025-11-12 14:48:14]   Baidu API returned city info: 
+[2025-11-12 14:48:14]   Baidu API returned empty, using Gaode API result: 句容市
+[2025-11-12 14:48:15] [152/235] Processing: 上海市上海市浦东新区顾唐路99号地上四层L4024商铺
+[2025-11-12 14:48:15] Querying location: 上海市上海市浦东新区顾唐路99号地上四层L4024商铺
+[2025-11-12 14:48:15] Querying Gaode API for location: 上海市上海市浦东新区顾唐路99号地上四层L4024商铺
+[2025-11-12 14:48:15]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:48:15] Querying Baidu API for location: 上海市上海市浦东新区顾唐路99号地上四层L4024商铺
+[2025-11-12 14:48:15]   Baidu API returned city info: 
+[2025-11-12 14:48:15]   District extracted from address: 浦东新区
+[2025-11-12 14:48:15]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:48:15] [153/235] Processing: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城T3余杭万豪行政公寓采购部
+[2025-11-12 14:48:15] Querying location: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城T3余杭万豪行政公寓采购部
+[2025-11-12 14:48:15] Querying Gaode API for location: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城T3余杭万豪行政公寓采购部
+[2025-11-12 14:48:16]   Using district extracted from address (standard): 余杭区 (API: 余杭区)
+[2025-11-12 14:48:16] Querying Baidu API for location: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城T3余杭万豪行政公寓采购部
+[2025-11-12 14:48:16]   Baidu API returned city info: 
+[2025-11-12 14:48:16]   District extracted from address: 余杭区
+[2025-11-12 14:48:16]   Baidu API returned empty, using Gaode API result: 余杭区
+[2025-11-12 14:48:16] [154/235] Processing: 上海市上海市闵行区莘庄工业区金都路3679弄25号
+[2025-11-12 14:48:16] Querying location: 上海市上海市闵行区莘庄工业区金都路3679弄25号
+[2025-11-12 14:48:16] Querying Gaode API for location: 上海市上海市闵行区莘庄工业区金都路3679弄25号
+[2025-11-12 14:48:16]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:48:16] Querying Baidu API for location: 上海市上海市闵行区莘庄工业区金都路3679弄25号
+[2025-11-12 14:48:16]   Baidu API returned city info: 
+[2025-11-12 14:48:16]   District extracted from address: 闵行区
+[2025-11-12 14:48:16]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:48:17] [155/235] Processing: 江苏省苏州市苏州工业园区四季路88号苏州四季酒店
+[2025-11-12 14:48:17] Querying location: 江苏省苏州市苏州工业园区四季路88号苏州四季酒店
+[2025-11-12 14:48:17] Querying Gaode API for location: 江苏省苏州市苏州工业园区四季路88号苏州四季酒店
+[2025-11-12 14:48:17]   Using API returned district (standard): 吴中区
+[2025-11-12 14:48:17] Querying Baidu API for location: 江苏省苏州市苏州工业园区四季路88号苏州四季酒店
+[2025-11-12 14:48:17]   Baidu API returned city info: 
+[2025-11-12 14:48:17]   Baidu API returned empty, using Gaode API result: 吴中区
+[2025-11-12 14:48:17] [156/235] Processing: 辽宁省沈阳市浑南新区沈营路71号沈阳市冷藏公司院内
+[2025-11-12 14:48:17] Querying location: 辽宁省沈阳市浑南新区沈营路71号沈阳市冷藏公司院内
+[2025-11-12 14:48:17] Querying Gaode API for location: 辽宁省沈阳市浑南新区沈营路71号沈阳市冷藏公司院内
+[2025-11-12 14:48:18]   Using district extracted from address (standard): 浑南新区 (API: 浑南区)
+[2025-11-12 14:48:18] Querying Baidu API for location: 辽宁省沈阳市浑南新区沈营路71号沈阳市冷藏公司院内
+[2025-11-12 14:48:18]   Baidu API returned city info: 
+[2025-11-12 14:48:18]   District extracted from address: 浑南新区
+[2025-11-12 14:48:18]   Baidu API returned empty, using Gaode API result: 浑南新区
+[2025-11-12 14:48:18] [157/235] Processing: 上海市上海市浦东新区海阳西路100号
+[2025-11-12 14:48:18] Querying location: 上海市上海市浦东新区海阳西路100号
+[2025-11-12 14:48:18] Querying Gaode API for location: 上海市上海市浦东新区海阳西路100号
+[2025-11-12 14:48:19]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:48:19] Querying Baidu API for location: 上海市上海市浦东新区海阳西路100号
+[2025-11-12 14:48:19]   Baidu API returned city info: 
+[2025-11-12 14:48:19]   District extracted from address: 浦东新区
+[2025-11-12 14:48:19]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:48:19] [158/235] Processing: 湖北省武汉市蔡甸区蔡甸街古井路222号301普洛斯物流园A2号库2分区
+[2025-11-12 14:48:19] Querying location: 湖北省武汉市蔡甸区蔡甸街古井路222号301普洛斯物流园A2号库2分区
+[2025-11-12 14:48:19] Querying Gaode API for location: 湖北省武汉市蔡甸区蔡甸街古井路222号301普洛斯物流园A2号库2分区
+[2025-11-12 14:48:19]   Using district extracted from address (standard): 蔡甸区 (API: 蔡甸区)
+[2025-11-12 14:48:19] Querying Baidu API for location: 湖北省武汉市蔡甸区蔡甸街古井路222号301普洛斯物流园A2号库2分区
+[2025-11-12 14:48:19]   Baidu API returned city info: 
+[2025-11-12 14:48:19]   District extracted from address: 蔡甸区
+[2025-11-12 14:48:19]   Baidu API returned empty, using Gaode API result: 蔡甸区
+[2025-11-12 14:48:20] [159/235] Processing: 江苏省苏州市昆山市青阳南路301号
+[2025-11-12 14:48:20] Querying location: 江苏省苏州市昆山市青阳南路301号
+[2025-11-12 14:48:20] Querying Gaode API for location: 江苏省苏州市昆山市青阳南路301号
+[2025-11-12 14:48:20]   Using API returned district (standard): 昆山市
+[2025-11-12 14:48:20] Querying Baidu API for location: 江苏省苏州市昆山市青阳南路301号
+[2025-11-12 14:48:20]   Baidu API returned city info: 
+[2025-11-12 14:48:20]   Baidu API returned empty, using Gaode API result: 昆山市
+[2025-11-12 14:48:20] [160/235] Processing: 浙江省杭州市杭州经济技术开发区银海街555号
+[2025-11-12 14:48:20] Querying location: 浙江省杭州市杭州经济技术开发区银海街555号
+[2025-11-12 14:48:20] Querying Gaode API for location: 浙江省杭州市杭州经济技术开发区银海街555号
+[2025-11-12 14:48:21]   Using API returned district (standard): 钱塘区
+[2025-11-12 14:48:21] Querying Baidu API for location: 浙江省杭州市杭州经济技术开发区银海街555号
+[2025-11-12 14:48:21]   Baidu API returned city info: 
+[2025-11-12 14:48:21]   Baidu API returned empty, using Gaode API result: 钱塘区
+[2025-11-12 14:48:21] [161/235] Processing: 上海市上海市浦东新区潍坊新村街道九六广场1层156AGEER嗝装修中（中庭上海手表右边）
+[2025-11-12 14:48:21] Querying location: 上海市上海市浦东新区潍坊新村街道九六广场1层156AGEER嗝装修中（中庭上海手表右边）
+[2025-11-12 14:48:21] Querying Gaode API for location: 上海市上海市浦东新区潍坊新村街道九六广场1层156AGEER嗝装修中（中庭上海手表右边）
+[2025-11-12 14:48:22]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:48:22] Querying Baidu API for location: 上海市上海市浦东新区潍坊新村街道九六广场1层156AGEER嗝装修中（中庭上海手表右边）
+[2025-11-12 14:48:22]   Baidu API returned city info: 
+[2025-11-12 14:48:22]   District extracted from address: 浦东新区
+[2025-11-12 14:48:22]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:48:22] [162/235] Processing: 陕西省宝鸡市高新技术开发区八鱼镇淡家村蒙牛工业园
+[2025-11-12 14:48:22] Querying location: 陕西省宝鸡市高新技术开发区八鱼镇淡家村蒙牛工业园
+[2025-11-12 14:48:22] Querying Gaode API for location: 陕西省宝鸡市高新技术开发区八鱼镇淡家村蒙牛工业园
+[2025-11-12 14:48:22]   Using API returned district (standard): 渭滨区
+[2025-11-12 14:48:22] Querying Baidu API for location: 陕西省宝鸡市高新技术开发区八鱼镇淡家村蒙牛工业园
+[2025-11-12 14:48:22]   Baidu API returned city info: 
+[2025-11-12 14:48:22]   Baidu API returned empty, using Gaode API result: 渭滨区
+[2025-11-12 14:48:23] [163/235] Processing: 浙江省丽水市莲都区南明山街道处州大道928号瓯粤壹丽
+[2025-11-12 14:48:23] Querying location: 浙江省丽水市莲都区南明山街道处州大道928号瓯粤壹丽
+[2025-11-12 14:48:23] Querying Gaode API for location: 浙江省丽水市莲都区南明山街道处州大道928号瓯粤壹丽
+[2025-11-12 14:48:23]   Using district extracted from address (standard): 莲都区 (API: 莲都区)
+[2025-11-12 14:48:23] Querying Baidu API for location: 浙江省丽水市莲都区南明山街道处州大道928号瓯粤壹丽
+[2025-11-12 14:48:23]   Baidu API returned city info: 
+[2025-11-12 14:48:23]   District extracted from address: 莲都区
+[2025-11-12 14:48:23]   Baidu API returned empty, using Gaode API result: 莲都区
+[2025-11-12 14:48:23] [164/235] Processing: 河南省郑州市二七区马寨镇学院路郑州顶益制面工厂第二大门
+[2025-11-12 14:48:23] Querying location: 河南省郑州市二七区马寨镇学院路郑州顶益制面工厂第二大门
+[2025-11-12 14:48:23] Querying Gaode API for location: 河南省郑州市二七区马寨镇学院路郑州顶益制面工厂第二大门
+[2025-11-12 14:48:24]   Using district extracted from address (standard): 二七区 (API: 二七区)
+[2025-11-12 14:48:24] Querying Baidu API for location: 河南省郑州市二七区马寨镇学院路郑州顶益制面工厂第二大门
+[2025-11-12 14:48:24]   Baidu API returned city info: 
+[2025-11-12 14:48:24]   District extracted from address: 二七区
+[2025-11-12 14:48:24]   Baidu API returned empty, using Gaode API result: 二七区
+[2025-11-12 14:48:24] [165/235] Processing: 黑龙江省哈尔滨市平房区哈啤路5号予智物流园
+[2025-11-12 14:48:24] Querying location: 黑龙江省哈尔滨市平房区哈啤路5号予智物流园
+[2025-11-12 14:48:24] Querying Gaode API for location: 黑龙江省哈尔滨市平房区哈啤路5号予智物流园
+[2025-11-12 14:48:24]   Using district extracted from address (standard): 平房区 (API: 平房区)
+[2025-11-12 14:48:24] Querying Baidu API for location: 黑龙江省哈尔滨市平房区哈啤路5号予智物流园
+[2025-11-12 14:48:25]   Baidu API returned city info: 
+[2025-11-12 14:48:25]   District extracted from address: 平房区
+[2025-11-12 14:48:25]   Baidu API returned empty, using Gaode API result: 平房区
+[2025-11-12 14:48:25] [166/235] Processing: 江苏省苏州市常熟市苏东路3号B4三楼5号门入，三楼S469—S464门收货
+[2025-11-12 14:48:25] Querying location: 江苏省苏州市常熟市苏东路3号B4三楼5号门入，三楼S469—S464门收货
+[2025-11-12 14:48:25] Querying Gaode API for location: 江苏省苏州市常熟市苏东路3号B4三楼5号门入，三楼S469—S464门收货
+[2025-11-12 14:48:25]   Using API returned district (standard): 常熟市
+[2025-11-12 14:48:25] Querying Baidu API for location: 江苏省苏州市常熟市苏东路3号B4三楼5号门入，三楼S469—S464门收货
+[2025-11-12 14:48:25]   Baidu API returned city info: 
+[2025-11-12 14:48:25]   Baidu API returned empty, using Gaode API result: 常熟市
+[2025-11-12 14:48:26] [167/235] Processing: 安徽省淮北市安徽省淮北市相山区相山路与南黎路交口大润发购物中心一楼卡旺卡
+[2025-11-12 14:48:26] Querying location: 安徽省淮北市安徽省淮北市相山区相山路与南黎路交口大润发购物中心一楼卡旺卡
+[2025-11-12 14:48:26] Querying Gaode API for location: 安徽省淮北市安徽省淮北市相山区相山路与南黎路交口大润发购物中心一楼卡旺卡
+[2025-11-12 14:48:26]   Using district extracted from address (standard): 相山区 (API: 相山区)
+[2025-11-12 14:48:26] Querying Baidu API for location: 安徽省淮北市安徽省淮北市相山区相山路与南黎路交口大润发购物中心一楼卡旺卡
+[2025-11-12 14:48:26]   Baidu API returned city info: 
+[2025-11-12 14:48:26]   District extracted from address: 相山区
+[2025-11-12 14:48:26]   Baidu API returned empty, using Gaode API result: 相山区
+[2025-11-12 14:48:26] [168/235] Processing: 安徽省蚌埠市固镇县连战经济开发区纬三路与经二路交叉口，大成熟食厂
+[2025-11-12 14:48:26] Querying location: 安徽省蚌埠市固镇县连战经济开发区纬三路与经二路交叉口，大成熟食厂
+[2025-11-12 14:48:26] Querying Gaode API for location: 安徽省蚌埠市固镇县连战经济开发区纬三路与经二路交叉口，大成熟食厂
+[2025-11-12 14:48:27]   Warning: API returned non-standard district, no standard district found in address: 固镇县
+[2025-11-12 14:48:27] Querying Baidu API for location: 安徽省蚌埠市固镇县连战经济开发区纬三路与经二路交叉口，大成熟食厂
+[2025-11-12 14:48:27]   Baidu API returned city info: 
+[2025-11-12 14:48:27]   Baidu API returned empty, using Gaode API result: 固镇县
+[2025-11-12 14:48:27] [169/235] Processing: 上海市上海市朱建路235号开市客熟食部
+[2025-11-12 14:48:27] Querying location: 上海市上海市朱建路235号开市客熟食部
+[2025-11-12 14:48:27] Querying Gaode API for location: 上海市上海市朱建路235号开市客熟食部
+[2025-11-12 14:48:27]   Using API returned district (standard): 闵行区
+[2025-11-12 14:48:27] Querying Baidu API for location: 上海市上海市朱建路235号开市客熟食部
+[2025-11-12 14:48:27]   Baidu API returned city info: 
+[2025-11-12 14:48:27]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:48:28] [170/235] Processing: 江苏省无锡市江苏省无锡市惠山区华惠路绿地三期137号
+[2025-11-12 14:48:28] Querying location: 江苏省无锡市江苏省无锡市惠山区华惠路绿地三期137号
+[2025-11-12 14:48:28] Querying Gaode API for location: 江苏省无锡市江苏省无锡市惠山区华惠路绿地三期137号
+[2025-11-12 14:48:28]   Using district extracted from address (standard): 惠山区 (API: 惠山区)
+[2025-11-12 14:48:28] Querying Baidu API for location: 江苏省无锡市江苏省无锡市惠山区华惠路绿地三期137号
+[2025-11-12 14:48:28]   Baidu API returned city info: 
+[2025-11-12 14:48:28]   District extracted from address: 惠山区
+[2025-11-12 14:48:28]   Baidu API returned empty, using Gaode API result: 惠山区
+[2025-11-12 14:48:29] [171/235] Processing: 吉林省白山市抚松县露水河镇河北街
+[2025-11-12 14:48:29] Querying location: 吉林省白山市抚松县露水河镇河北街
+[2025-11-12 14:48:29] Querying Gaode API for location: 吉林省白山市抚松县露水河镇河北街
+[2025-11-12 14:48:29]   Using district extracted from address (standard): 抚松县 (API: 抚松县)
+[2025-11-12 14:48:29] Querying Baidu API for location: 吉林省白山市抚松县露水河镇河北街
+[2025-11-12 14:48:29]   Baidu API returned city info: 
+[2025-11-12 14:48:29]   District extracted from address: 抚松县
+[2025-11-12 14:48:29]   Baidu API returned empty, using Gaode API result: 抚松县
+[2025-11-12 14:48:29] [172/235] Processing: 河南省信阳市浉河区鲍氏街B区商业中心
+[2025-11-12 14:48:29] Querying location: 河南省信阳市浉河区鲍氏街B区商业中心
+[2025-11-12 14:48:29] Querying Gaode API for location: 河南省信阳市浉河区鲍氏街B区商业中心
+[2025-11-12 14:48:30]   Using district extracted from address (standard): 浉河区 (API: 浉河区)
+[2025-11-12 14:48:30] Querying Baidu API for location: 河南省信阳市浉河区鲍氏街B区商业中心
+[2025-11-12 14:48:30]   Baidu API returned city info: 
+[2025-11-12 14:48:30]   District extracted from address: 浉河区
+[2025-11-12 14:48:30]   Baidu API returned empty, using Gaode API result: 浉河区
+[2025-11-12 14:48:30] [173/235] Processing: 上海市上海市上海市浦东新区施镇路256弄1号沃尔玛
+[2025-11-12 14:48:30] Querying location: 上海市上海市上海市浦东新区施镇路256弄1号沃尔玛
+[2025-11-12 14:48:30] Querying Gaode API for location: 上海市上海市上海市浦东新区施镇路256弄1号沃尔玛
+[2025-11-12 14:48:30]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:48:30] Querying Baidu API for location: 上海市上海市上海市浦东新区施镇路256弄1号沃尔玛
+[2025-11-12 14:48:30]   Baidu API returned city info: 
+[2025-11-12 14:48:30]   District extracted from address: 浦东新区
+[2025-11-12 14:48:30]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:48:31] [174/235] Processing: 江苏省常州市永宁北路18号
+[2025-11-12 14:48:31] Querying location: 江苏省常州市永宁北路18号
+[2025-11-12 14:48:31] Querying Gaode API for location: 江苏省常州市永宁北路18号
+[2025-11-12 14:48:31]   Using API returned district (standard): 天宁区
+[2025-11-12 14:48:31] Querying Baidu API for location: 江苏省常州市永宁北路18号
+[2025-11-12 14:48:31]   Baidu API returned city info: 
+[2025-11-12 14:48:31]   Baidu API returned empty, using Gaode API result: 天宁区
+[2025-11-12 14:48:31] [175/235] Processing: 四川省成都市天府新区隆祥东街上和领誉（西门）
+[2025-11-12 14:48:31] Querying location: 四川省成都市天府新区隆祥东街上和领誉（西门）
+[2025-11-12 14:48:31] Querying Gaode API for location: 四川省成都市天府新区隆祥东街上和领誉（西门）
+[2025-11-12 14:48:32]   Using district extracted from address (standard): 天府新区 (API: 双流区)
+[2025-11-12 14:48:32] Querying Baidu API for location: 四川省成都市天府新区隆祥东街上和领誉（西门）
+[2025-11-12 14:48:32]   Baidu API returned city info: 
+[2025-11-12 14:48:32]   District extracted from address: 天府新区
+[2025-11-12 14:48:32]   Baidu API returned empty, using Gaode API result: 天府新区
+[2025-11-12 14:48:32] [176/235] Processing: 四川省成都市青白江区凤凰西一路26号
+[2025-11-12 14:48:32] Querying location: 四川省成都市青白江区凤凰西一路26号
+[2025-11-12 14:48:32] Querying Gaode API for location: 四川省成都市青白江区凤凰西一路26号
+[2025-11-12 14:48:33]   Using district extracted from address (standard): 青白江区 (API: 青白江区)
+[2025-11-12 14:48:33] Querying Baidu API for location: 四川省成都市青白江区凤凰西一路26号
+[2025-11-12 14:48:33]   Baidu API returned city info: 
+[2025-11-12 14:48:33]   District extracted from address: 青白江区
+[2025-11-12 14:48:33]   Baidu API returned empty, using Gaode API result: 青白江区
+[2025-11-12 14:48:33] [177/235] Processing: 广西壮族自治区梧州市长洲区新兴二路130号
+[2025-11-12 14:48:33] Querying location: 广西壮族自治区梧州市长洲区新兴二路130号
+[2025-11-12 14:48:33] Querying Gaode API for location: 广西壮族自治区梧州市长洲区新兴二路130号
+[2025-11-12 14:48:33]   Using district extracted from address (standard): 长洲区 (API: 长洲区)
+[2025-11-12 14:48:33] Querying Baidu API for location: 广西壮族自治区梧州市长洲区新兴二路130号
+[2025-11-12 14:48:33]   Baidu API returned city info: 
+[2025-11-12 14:48:33]   District extracted from address: 长洲区
+[2025-11-12 14:48:33]   Baidu API returned empty, using Gaode API result: 长洲区
+[2025-11-12 14:48:34] [178/235] Processing: 陕西省西安市碑林区太乙路1号华龙太乙城MOXY酒店收货部姚经理(行政管家)
+[2025-11-12 14:48:34] Querying location: 陕西省西安市碑林区太乙路1号华龙太乙城MOXY酒店收货部姚经理(行政管家)
+[2025-11-12 14:48:34] Querying Gaode API for location: 陕西省西安市碑林区太乙路1号华龙太乙城MOXY酒店收货部姚经理(行政管家)
+[2025-11-12 14:48:34]   Using district extracted from address (standard): 碑林区 (API: 碑林区)
+[2025-11-12 14:48:34] Querying Baidu API for location: 陕西省西安市碑林区太乙路1号华龙太乙城MOXY酒店收货部姚经理(行政管家)
+[2025-11-12 14:48:34]   Baidu API returned city info: 
+[2025-11-12 14:48:34]   District extracted from address: 碑林区
+[2025-11-12 14:48:34]   Baidu API returned empty, using Gaode API result: 碑林区
+[2025-11-12 14:48:34] [179/235] Processing: 浙江省金华市金东区广渠街1号菜鸟网络1期9库2单元蜜雪冰城
+[2025-11-12 14:48:34] Querying location: 浙江省金华市金东区广渠街1号菜鸟网络1期9库2单元蜜雪冰城
+[2025-11-12 14:48:34] Querying Gaode API for location: 浙江省金华市金东区广渠街1号菜鸟网络1期9库2单元蜜雪冰城
+[2025-11-12 14:48:35]   Using district extracted from address (standard): 金东区 (API: 金东区)
+[2025-11-12 14:48:35] Querying Baidu API for location: 浙江省金华市金东区广渠街1号菜鸟网络1期9库2单元蜜雪冰城
+[2025-11-12 14:48:35]   Baidu API returned city info: 
+[2025-11-12 14:48:35]   District extracted from address: 金东区
+[2025-11-12 14:48:35]   Baidu API returned empty, using Gaode API result: 金东区
+[2025-11-12 14:48:35] [180/235] Processing: 辽宁省沈阳市于洪区沙岭路114号(万纬沈阳于洪冷链园区)进园左侧1#仓库
+[2025-11-12 14:48:35] Querying location: 辽宁省沈阳市于洪区沙岭路114号(万纬沈阳于洪冷链园区)进园左侧1#仓库
+[2025-11-12 14:48:35] Querying Gaode API for location: 辽宁省沈阳市于洪区沙岭路114号(万纬沈阳于洪冷链园区)进园左侧1#仓库
+[2025-11-12 14:48:36]   API error, using district extracted from address: 于洪区 (API error: INVALID_USER_KEY)
+[2025-11-12 14:48:36] Querying Baidu API for location: 辽宁省沈阳市于洪区沙岭路114号(万纬沈阳于洪冷链园区)进园左侧1#仓库
+[2025-11-12 14:48:36]   Baidu API returned city info: 
+[2025-11-12 14:48:36]   District extracted from address: 于洪区
+[2025-11-12 14:48:36]   Baidu API returned empty, using Gaode API result: 于洪区
+[2025-11-12 14:48:36] [181/235] Processing: 江苏省南京市栖霞区龙潭物流基地金港路1号TIMS项目
+[2025-11-12 14:48:36] Querying location: 江苏省南京市栖霞区龙潭物流基地金港路1号TIMS项目
+[2025-11-12 14:48:36] Querying Gaode API for location: 江苏省南京市栖霞区龙潭物流基地金港路1号TIMS项目
+[2025-11-12 14:48:36]   Using district extracted from address (standard): 栖霞区 (API: 栖霞区)
+[2025-11-12 14:48:36] Querying Baidu API for location: 江苏省南京市栖霞区龙潭物流基地金港路1号TIMS项目
+[2025-11-12 14:48:36]   Baidu API returned city info: 
+[2025-11-12 14:48:36]   District extracted from address: 栖霞区
+[2025-11-12 14:48:36]   Baidu API returned empty, using Gaode API result: 栖霞区
+[2025-11-12 14:48:37] [182/235] Processing: 安徽省合肥市肥西县柿树岗乡中洋路口蜀王优柿供应链
+[2025-11-12 14:48:37] Querying location: 安徽省合肥市肥西县柿树岗乡中洋路口蜀王优柿供应链
+[2025-11-12 14:48:37] Querying Gaode API for location: 安徽省合肥市肥西县柿树岗乡中洋路口蜀王优柿供应链
+[2025-11-12 14:48:37]   Using district extracted from address (standard): 肥西县 (API: 肥西县)
+[2025-11-12 14:48:37] Querying Baidu API for location: 安徽省合肥市肥西县柿树岗乡中洋路口蜀王优柿供应链
+[2025-11-12 14:48:37]   Baidu API returned city info: 
+[2025-11-12 14:48:37]   District extracted from address: 肥西县
+[2025-11-12 14:48:37]   Baidu API returned empty, using Gaode API result: 肥西县
+[2025-11-12 14:48:37] [183/235] Processing: 河南省开封市一大街9号大宏喜来登酒店收货平台
+[2025-11-12 14:48:37] Querying location: 河南省开封市一大街9号大宏喜来登酒店收货平台
+[2025-11-12 14:48:37] Querying Gaode API for location: 河南省开封市一大街9号大宏喜来登酒店收货平台
+[2025-11-12 14:48:38]   Using API returned district (standard): 龙亭区
+[2025-11-12 14:48:38] Querying Baidu API for location: 河南省开封市一大街9号大宏喜来登酒店收货平台
+[2025-11-12 14:48:38]   Baidu API returned city info: 
+[2025-11-12 14:48:38]   Baidu API returned empty, using Gaode API result: 龙亭区
+[2025-11-12 14:48:38] [184/235] Processing: 江苏省南京市江宁区润麒路68号亿联食品仓库
+[2025-11-12 14:48:38] Querying location: 江苏省南京市江宁区润麒路68号亿联食品仓库
+[2025-11-12 14:48:38] Querying Gaode API for location: 江苏省南京市江宁区润麒路68号亿联食品仓库
+[2025-11-12 14:48:38]   Using district extracted from address (standard): 江宁区 (API: 江宁区)
+[2025-11-12 14:48:38] Querying Baidu API for location: 江苏省南京市江宁区润麒路68号亿联食品仓库
+[2025-11-12 14:48:39]   Baidu API returned city info: 
+[2025-11-12 14:48:39]   District extracted from address: 江宁区
+[2025-11-12 14:48:39]   Baidu API returned empty, using Gaode API result: 江宁区
+[2025-11-12 14:48:39] [185/235] Processing: 陕西省榆林市榆阳区航宇路沙河口农贸市场院内恒生办公区二层
+[2025-11-12 14:48:39] Querying location: 陕西省榆林市榆阳区航宇路沙河口农贸市场院内恒生办公区二层
+[2025-11-12 14:48:39] Querying Gaode API for location: 陕西省榆林市榆阳区航宇路沙河口农贸市场院内恒生办公区二层
+[2025-11-12 14:48:40]   Using district extracted from address (standard): 榆阳区 (API: 榆阳区)
+[2025-11-12 14:48:40] Querying Baidu API for location: 陕西省榆林市榆阳区航宇路沙河口农贸市场院内恒生办公区二层
+[2025-11-12 14:48:40]   Baidu API returned city info: 
+[2025-11-12 14:48:40]   District extracted from address: 榆阳区
+[2025-11-12 14:48:40]   Baidu API returned empty, using Gaode API result: 榆阳区
+[2025-11-12 14:48:40] [186/235] Processing: 江苏省南京市江宁区汤山街道环镇北路8号紫清湖度假酒店，
+[2025-11-12 14:48:40] Querying location: 江苏省南京市江宁区汤山街道环镇北路8号紫清湖度假酒店，
+[2025-11-12 14:48:40] Querying Gaode API for location: 江苏省南京市江宁区汤山街道环镇北路8号紫清湖度假酒店，
+[2025-11-12 14:48:40]   Using district extracted from address (standard): 江宁区 (API: 江宁区)
+[2025-11-12 14:48:40] Querying Baidu API for location: 江苏省南京市江宁区汤山街道环镇北路8号紫清湖度假酒店，
+[2025-11-12 14:48:40]   Baidu API returned city info: 
+[2025-11-12 14:48:40]   District extracted from address: 江宁区
+[2025-11-12 14:48:40]   Baidu API returned empty, using Gaode API result: 江宁区
+[2025-11-12 14:48:41] [187/235] Processing: 江西省上饶市广丰区龙华世纪广场天虹购物中心
+[2025-11-12 14:48:41] Querying location: 江西省上饶市广丰区龙华世纪广场天虹购物中心
+[2025-11-12 14:48:41] Querying Gaode API for location: 江西省上饶市广丰区龙华世纪广场天虹购物中心
+[2025-11-12 14:48:41]   Using district extracted from address (standard): 广丰区 (API: 广丰区)
+[2025-11-12 14:48:41] Querying Baidu API for location: 江西省上饶市广丰区龙华世纪广场天虹购物中心
+[2025-11-12 14:48:41]   Baidu API returned city info: 
+[2025-11-12 14:48:41]   District extracted from address: 广丰区
+[2025-11-12 14:48:41]   Baidu API returned empty, using Gaode API result: 广丰区
+[2025-11-12 14:48:41] [188/235] Processing: 陕西省西安市临潼区斜口街道汇泉路美库科技产业园4号库
+[2025-11-12 14:48:41] Querying location: 陕西省西安市临潼区斜口街道汇泉路美库科技产业园4号库
+[2025-11-12 14:48:41] Querying Gaode API for location: 陕西省西安市临潼区斜口街道汇泉路美库科技产业园4号库
+[2025-11-12 14:48:42]   Using district extracted from address (standard): 临潼区 (API: 临潼区)
+[2025-11-12 14:48:42] Querying Baidu API for location: 陕西省西安市临潼区斜口街道汇泉路美库科技产业园4号库
+[2025-11-12 14:48:42]   Baidu API returned city info: 
+[2025-11-12 14:48:42]   District extracted from address: 临潼区
+[2025-11-12 14:48:42]   Baidu API returned empty, using Gaode API result: 临潼区
+[2025-11-12 14:48:42] [189/235] Processing: 山西省晋中市榆次区S316中储物流园
+[2025-11-12 14:48:42] Querying location: 山西省晋中市榆次区S316中储物流园
+[2025-11-12 14:48:42] Querying Gaode API for location: 山西省晋中市榆次区S316中储物流园
+[2025-11-12 14:48:42]   Using district extracted from address (standard): 榆次区 (API: 榆次区)
+[2025-11-12 14:48:42] Querying Baidu API for location: 山西省晋中市榆次区S316中储物流园
+[2025-11-12 14:48:43]   Baidu API returned city info: 
+[2025-11-12 14:48:43]   District extracted from address: 榆次区
+[2025-11-12 14:48:43]   Baidu API returned empty, using Gaode API result: 榆次区
+[2025-11-12 14:48:43] [190/235] Processing: 浙江省杭州市下沙经济开发区白杨街道11号大街469号和达物流园1号库蜀海物流
+[2025-11-12 14:48:43] Querying location: 浙江省杭州市下沙经济开发区白杨街道11号大街469号和达物流园1号库蜀海物流
+[2025-11-12 14:48:43] Querying Gaode API for location: 浙江省杭州市下沙经济开发区白杨街道11号大街469号和达物流园1号库蜀海物流
+[2025-11-12 14:48:43]   Using API returned district (standard): 钱塘区
+[2025-11-12 14:48:43] Querying Baidu API for location: 浙江省杭州市下沙经济开发区白杨街道11号大街469号和达物流园1号库蜀海物流
+[2025-11-12 14:48:43]   Baidu API returned city info: 
+[2025-11-12 14:48:43]   Baidu API returned empty, using Gaode API result: 钱塘区
+[2025-11-12 14:48:44] [191/235] Processing: 湖北省仙桃市纺织大道33号
+[2025-11-12 14:48:44] Querying location: 湖北省仙桃市纺织大道33号
+[2025-11-12 14:48:44] Querying Gaode API for location: 湖北省仙桃市纺织大道33号
+[2025-11-12 14:48:44]   Using API returned district (standard): 仙桃市
+[2025-11-12 14:48:44] Querying Baidu API for location: 湖北省仙桃市纺织大道33号
+[2025-11-12 14:48:44]   Baidu API returned city info: 
+[2025-11-12 14:48:44]   Baidu API returned empty, using Gaode API result: 仙桃市
+[2025-11-12 14:48:44] [192/235] Processing: 四川省成都市龙泉驿区经济开发区汽车城大道999号（宝湾物流2号库）
+[2025-11-12 14:48:44] Querying location: 四川省成都市龙泉驿区经济开发区汽车城大道999号（宝湾物流2号库）
+[2025-11-12 14:48:44] Querying Gaode API for location: 四川省成都市龙泉驿区经济开发区汽车城大道999号（宝湾物流2号库）
+[2025-11-12 14:48:45]   Using district extracted from address (standard): 龙泉驿区 (API: 龙泉驿区)
+[2025-11-12 14:48:45] Querying Baidu API for location: 四川省成都市龙泉驿区经济开发区汽车城大道999号（宝湾物流2号库）
+[2025-11-12 14:48:45]   Baidu API returned city info: 
+[2025-11-12 14:48:45]   District extracted from address: 龙泉驿区
+[2025-11-12 14:48:45]   Baidu API returned empty, using Gaode API result: 龙泉驿区
+[2025-11-12 14:48:45] [193/235] Processing: 浙江省温州市瓯海区温瑞大道999号（万象城6楼610室）
+[2025-11-12 14:48:45] Querying location: 浙江省温州市瓯海区温瑞大道999号（万象城6楼610室）
+[2025-11-12 14:48:45] Querying Gaode API for location: 浙江省温州市瓯海区温瑞大道999号（万象城6楼610室）
+[2025-11-12 14:48:45]   Using district extracted from address (standard): 瓯海区 (API: 瓯海区)
+[2025-11-12 14:48:45] Querying Baidu API for location: 浙江省温州市瓯海区温瑞大道999号（万象城6楼610室）
+[2025-11-12 14:48:45]   Baidu API returned city info: 
+[2025-11-12 14:48:45]   District extracted from address: 瓯海区
+[2025-11-12 14:48:45]   Baidu API returned empty, using Gaode API result: 瓯海区
+[2025-11-12 14:48:46] [194/235] Processing: 江苏省南京市建邺区江东中路258号F5/15-1商铺
+[2025-11-12 14:48:46] Querying location: 江苏省南京市建邺区江东中路258号F5/15-1商铺
+[2025-11-12 14:48:46] Querying Gaode API for location: 江苏省南京市建邺区江东中路258号F5/15-1商铺
+[2025-11-12 14:48:46]   Using district extracted from address (standard): 建邺区 (API: 建邺区)
+[2025-11-12 14:48:46] Querying Baidu API for location: 江苏省南京市建邺区江东中路258号F5/15-1商铺
+[2025-11-12 14:48:46]   Baidu API returned city info: 
+[2025-11-12 14:48:46]   District extracted from address: 建邺区
+[2025-11-12 14:48:46]   Baidu API returned empty, using Gaode API result: 建邺区
+[2025-11-12 14:48:47] [195/235] Processing: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城10栋
+[2025-11-12 14:48:47] Querying location: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城10栋
+[2025-11-12 14:48:47] Querying Gaode API for location: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城10栋
+[2025-11-12 14:48:47]   Using district extracted from address (standard): 余杭区 (API: 余杭区)
+[2025-11-12 14:48:47] Querying Baidu API for location: 浙江省杭州市余杭区仓前街道余杭塘路2609号EFC欧美金融城10栋
+[2025-11-12 14:48:47]   Baidu API returned city info: 
+[2025-11-12 14:48:47]   District extracted from address: 余杭区
+[2025-11-12 14:48:47]   Baidu API returned empty, using Gaode API result: 余杭区
+[2025-11-12 14:48:47] [196/235] Processing: 上海市上海市山西北路108弄5号上海宝格丽酒店
+[2025-11-12 14:48:47] Querying location: 上海市上海市山西北路108弄5号上海宝格丽酒店
+[2025-11-12 14:48:47] Querying Gaode API for location: 上海市上海市山西北路108弄5号上海宝格丽酒店
+[2025-11-12 14:48:48]   Using API returned district (standard): 静安区
+[2025-11-12 14:48:48] Querying Baidu API for location: 上海市上海市山西北路108弄5号上海宝格丽酒店
+[2025-11-12 14:48:48]   Baidu API returned city info: 
+[2025-11-12 14:48:48]   Baidu API returned empty, using Gaode API result: 静安区
+[2025-11-12 14:48:48] [197/235] Processing: 河南省焦作市河南省焦作市博爱县磨头镇，博农乳业
+[2025-11-12 14:48:48] Querying location: 河南省焦作市河南省焦作市博爱县磨头镇，博农乳业
+[2025-11-12 14:48:48] Querying Gaode API for location: 河南省焦作市河南省焦作市博爱县磨头镇，博农乳业
+[2025-11-12 14:48:48]   Using district extracted from address (standard): 博爱县 (API: 博爱县)
+[2025-11-12 14:48:48] Querying Baidu API for location: 河南省焦作市河南省焦作市博爱县磨头镇，博农乳业
+[2025-11-12 14:48:48]   Baidu API returned city info: 
+[2025-11-12 14:48:48]   District extracted from address: 博爱县
+[2025-11-12 14:48:48]   Baidu API returned empty, using Gaode API result: 博爱县
+[2025-11-12 14:48:49] [198/235] Processing: 河南省济源市河南省济源市梨林镇益和源饮品有限公司
+[2025-11-12 14:48:49] Querying location: 河南省济源市河南省济源市梨林镇益和源饮品有限公司
+[2025-11-12 14:48:49] Querying Gaode API for location: 河南省济源市河南省济源市梨林镇益和源饮品有限公司
+[2025-11-12 14:48:49]   Using API returned district (standard): 济源市
+[2025-11-12 14:48:49] Querying Baidu API for location: 河南省济源市河南省济源市梨林镇益和源饮品有限公司
+[2025-11-12 14:48:49]   Baidu API returned city info: 
+[2025-11-12 14:48:49]   Baidu API returned empty, using Gaode API result: 济源市
+[2025-11-12 14:48:49] [199/235] Processing: 湖北省武汉市黄陂区滠口街环湖路与畅谷二路交叉口北480米-万纬武汉黄陂滠口冷链园区星巴克
+[2025-11-12 14:48:49] Querying location: 湖北省武汉市黄陂区滠口街环湖路与畅谷二路交叉口北480米-万纬武汉黄陂滠口冷链园区星巴克
+[2025-11-12 14:48:49] Querying Gaode API for location: 湖北省武汉市黄陂区滠口街环湖路与畅谷二路交叉口北480米-万纬武汉黄陂滠口冷链园区星巴克
+[2025-11-12 14:48:50]   Using district extracted from address (standard): 黄陂区 (API: 黄陂区)
+[2025-11-12 14:48:50] Querying Baidu API for location: 湖北省武汉市黄陂区滠口街环湖路与畅谷二路交叉口北480米-万纬武汉黄陂滠口冷链园区星巴克
+[2025-11-12 14:48:50]   Baidu API returned city info: 
+[2025-11-12 14:48:50]   District extracted from address: 黄陂区
+[2025-11-12 14:48:50]   Baidu API returned empty, using Gaode API result: 黄陂区
+[2025-11-12 14:48:50] [200/235] Processing: 上海市上海市闵行区泰虹路666号
+[2025-11-12 14:48:50] Querying location: 上海市上海市闵行区泰虹路666号
+[2025-11-12 14:48:50] Querying Gaode API for location: 上海市上海市闵行区泰虹路666号
+[2025-11-12 14:48:51]   Using district extracted from address (standard): 闵行区 (API: 闵行区)
+[2025-11-12 14:48:51] Querying Baidu API for location: 上海市上海市闵行区泰虹路666号
+[2025-11-12 14:48:51]   Baidu API returned city info: 
+[2025-11-12 14:48:51]   District extracted from address: 闵行区
+[2025-11-12 14:48:51]   Baidu API returned empty, using Gaode API result: 闵行区
+[2025-11-12 14:48:51] [201/235] Processing: 河南省洛阳市孟津区平乐镇两牛示范园区310国道北
+[2025-11-12 14:48:51] Querying location: 河南省洛阳市孟津区平乐镇两牛示范园区310国道北
+[2025-11-12 14:48:51] Querying Gaode API for location: 河南省洛阳市孟津区平乐镇两牛示范园区310国道北
+[2025-11-12 14:48:51]   Using district extracted from address (standard): 孟津区 (API: 新安县)
+[2025-11-12 14:48:51] Querying Baidu API for location: 河南省洛阳市孟津区平乐镇两牛示范园区310国道北
+[2025-11-12 14:48:51]   Baidu API returned city info: 
+[2025-11-12 14:48:51]   District extracted from address: 孟津区
+[2025-11-12 14:48:51]   Baidu API returned empty, using Gaode API result: 孟津区
+[2025-11-12 14:48:52] [202/235] Processing: 江苏省常州市武进区西太湖揽月路星河澜月湾6号楼2楼
+[2025-11-12 14:48:52] Querying location: 江苏省常州市武进区西太湖揽月路星河澜月湾6号楼2楼
+[2025-11-12 14:48:52] Querying Gaode API for location: 江苏省常州市武进区西太湖揽月路星河澜月湾6号楼2楼
+[2025-11-12 14:48:52]   Using district extracted from address (standard): 武进区 (API: 武进区)
+[2025-11-12 14:48:52] Querying Baidu API for location: 江苏省常州市武进区西太湖揽月路星河澜月湾6号楼2楼
+[2025-11-12 14:48:52]   Baidu API returned city info: 
+[2025-11-12 14:48:52]   District extracted from address: 武进区
+[2025-11-12 14:48:52]   Baidu API returned empty, using Gaode API result: 武进区
+[2025-11-12 14:48:52] [203/235] Processing: 福建省厦门市海沧区凤美大道象屿智慧供应链产业园南区6号库一楼厦门夏晖
+[2025-11-12 14:48:52] Querying location: 福建省厦门市海沧区凤美大道象屿智慧供应链产业园南区6号库一楼厦门夏晖
+[2025-11-12 14:48:52] Querying Gaode API for location: 福建省厦门市海沧区凤美大道象屿智慧供应链产业园南区6号库一楼厦门夏晖
+[2025-11-12 14:48:53]   Using district extracted from address (standard): 海沧区 (API: 海沧区)
+[2025-11-12 14:48:53] Querying Baidu API for location: 福建省厦门市海沧区凤美大道象屿智慧供应链产业园南区6号库一楼厦门夏晖
+[2025-11-12 14:48:53]   Baidu API returned city info: 
+[2025-11-12 14:48:53]   District extracted from address: 海沧区
+[2025-11-12 14:48:53]   Baidu API returned empty, using Gaode API result: 海沧区
+[2025-11-12 14:48:53] [204/235] Processing: 陕西省西安市灞桥区秦汉大道55号中外运物流西北有限公司
+[2025-11-12 14:48:53] Querying location: 陕西省西安市灞桥区秦汉大道55号中外运物流西北有限公司
+[2025-11-12 14:48:53] Querying Gaode API for location: 陕西省西安市灞桥区秦汉大道55号中外运物流西北有限公司
+[2025-11-12 14:48:54]   Using district extracted from address (standard): 灞桥区 (API: 灞桥区)
+[2025-11-12 14:48:54] Querying Baidu API for location: 陕西省西安市灞桥区秦汉大道55号中外运物流西北有限公司
+[2025-11-12 14:48:54]   Baidu API returned city info: 
+[2025-11-12 14:48:54]   District extracted from address: 灞桥区
+[2025-11-12 14:48:54]   Baidu API returned empty, using Gaode API result: 灞桥区
+[2025-11-12 14:48:54] [205/235] Processing: 上海市上海市嘉定区陈宝公路58号马陆工业城
+[2025-11-12 14:48:54] Querying location: 上海市上海市嘉定区陈宝公路58号马陆工业城
+[2025-11-12 14:48:54] Querying Gaode API for location: 上海市上海市嘉定区陈宝公路58号马陆工业城
+[2025-11-12 14:48:54]   Using district extracted from address (standard): 嘉定区 (API: 嘉定区)
+[2025-11-12 14:48:54] Querying Baidu API for location: 上海市上海市嘉定区陈宝公路58号马陆工业城
+[2025-11-12 14:48:54]   Baidu API returned city info: 
+[2025-11-12 14:48:54]   District extracted from address: 嘉定区
+[2025-11-12 14:48:54]   Baidu API returned empty, using Gaode API result: 嘉定区
+[2025-11-12 14:48:55] [206/235] Processing: 上海市上海市浦东新区浦东大道2288号上海滨江喜来登酒店客房部
+[2025-11-12 14:48:55] Querying location: 上海市上海市浦东新区浦东大道2288号上海滨江喜来登酒店客房部
+[2025-11-12 14:48:55] Querying Gaode API for location: 上海市上海市浦东新区浦东大道2288号上海滨江喜来登酒店客房部
+[2025-11-12 14:48:55]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:48:55] Querying Baidu API for location: 上海市上海市浦东新区浦东大道2288号上海滨江喜来登酒店客房部
+[2025-11-12 14:48:55]   Baidu API returned city info: 
+[2025-11-12 14:48:55]   District extracted from address: 浦东新区
+[2025-11-12 14:48:55]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:48:55] [207/235] Processing: 江苏省苏州市吴中区展业路16号
+[2025-11-12 14:48:55] Querying location: 江苏省苏州市吴中区展业路16号
+[2025-11-12 14:48:55] Querying Gaode API for location: 江苏省苏州市吴中区展业路16号
+[2025-11-12 14:48:56]   Using district extracted from address (standard): 吴中区 (API: 吴中区)
+[2025-11-12 14:48:56] Querying Baidu API for location: 江苏省苏州市吴中区展业路16号
+[2025-11-12 14:48:56]   Baidu API returned city info: 
+[2025-11-12 14:48:56]   District extracted from address: 吴中区
+[2025-11-12 14:48:56]   Baidu API returned empty, using Gaode API result: 吴中区
+[2025-11-12 14:48:56] [208/235] Processing: 福建省厦门市海沧区柯井路18号
+[2025-11-12 14:48:56] Querying location: 福建省厦门市海沧区柯井路18号
+[2025-11-12 14:48:56] Querying Gaode API for location: 福建省厦门市海沧区柯井路18号
+[2025-11-12 14:48:56]   Using district extracted from address (standard): 海沧区 (API: 海沧区)
+[2025-11-12 14:48:56] Querying Baidu API for location: 福建省厦门市海沧区柯井路18号
+[2025-11-12 14:48:57]   Baidu API returned city info: 
+[2025-11-12 14:48:57]   District extracted from address: 海沧区
+[2025-11-12 14:48:57]   Baidu API returned empty, using Gaode API result: 海沧区
+[2025-11-12 14:48:57] [209/235] Processing: 上海市上海市浦东新区中国（上海）自由贸易试验区万安街599号一层0025商铺、0026商铺、二层
+[2025-11-12 14:48:57] Querying location: 上海市上海市浦东新区中国（上海）自由贸易试验区万安街599号一层0025商铺、0026商铺、二层
+[2025-11-12 14:48:57] Querying Gaode API for location: 上海市上海市浦东新区中国（上海）自由贸易试验区万安街599号一层0025商铺、0026商铺、二层
+[2025-11-12 14:48:57]   Using district extracted from address (standard): 浦东新区 (API: 浦东新区)
+[2025-11-12 14:48:57] Querying Baidu API for location: 上海市上海市浦东新区中国（上海）自由贸易试验区万安街599号一层0025商铺、0026商铺、二层
+[2025-11-12 14:48:57]   Baidu API returned city info: 
+[2025-11-12 14:48:57]   District extracted from address: 浦东新区
+[2025-11-12 14:48:57]   Baidu API returned empty, using Gaode API result: 浦东新区
+[2025-11-12 14:48:58] [210/235] Processing: 浙江省舟山市普陀区朱家尖街道假日路1288号负一楼收货平台（采购部）
+[2025-11-12 14:48:58] Querying location: 浙江省舟山市普陀区朱家尖街道假日路1288号负一楼收货平台（采购部）
+[2025-11-12 14:48:58] Querying Gaode API for location: 浙江省舟山市普陀区朱家尖街道假日路1288号负一楼收货平台（采购部）
+[2025-11-12 14:48:58]   Using district extracted from address (standard): 普陀区 (API: 普陀区)
+[2025-11-12 14:48:58] Querying Baidu API for location: 浙江省舟山市普陀区朱家尖街道假日路1288号负一楼收货平台（采购部）
+[2025-11-12 14:48:58]   Baidu API returned city info: 
+[2025-11-12 14:48:58]   District extracted from address: 普陀区
+[2025-11-12 14:48:58]   Baidu API returned empty, using Gaode API result: 普陀区
+[2025-11-12 14:48:58] [211/235] Processing: 湖北省襄阳市襄州区航空路10号民发广场3楼
+[2025-11-12 14:48:58] Querying location: 湖北省襄阳市襄州区航空路10号民发广场3楼
+[2025-11-12 14:48:58] Querying Gaode API for location: 湖北省襄阳市襄州区航空路10号民发广场3楼
+[2025-11-12 14:48:59]   Using district extracted from address (standard): 襄州区 (API: 襄州区)
+[2025-11-12 14:48:59] Querying Baidu API for location: 湖北省襄阳市襄州区航空路10号民发广场3楼
+[2025-11-12 14:48:59]   Baidu API returned city info: 
+[2025-11-12 14:48:59]   District extracted from address: 襄州区
+[2025-11-12 14:48:59]   Baidu API returned empty, using Gaode API result: 襄州区
+[2025-11-12 14:48:59] [212/235] Processing: 内蒙古自治区通辽市科尔沁区平安路与西拉木伦大街交汇处万达广场3层比格比萨
+[2025-11-12 14:48:59] Querying location: 内蒙古自治区通辽市科尔沁区平安路与西拉木伦大街交汇处万达广场3层比格比萨
+[2025-11-12 14:48:59] Querying Gaode API for location: 内蒙古自治区通辽市科尔沁区平安路与西拉木伦大街交汇处万达广场3层比格比萨
+[2025-11-12 14:48:59]   Using district extracted from address (standard): 科尔沁区 (API: 科尔沁区)
+[2025-11-12 14:48:59] Querying Baidu API for location: 内蒙古自治区通辽市科尔沁区平安路与西拉木伦大街交汇处万达广场3层比格比萨
+[2025-11-12 14:49:00]   Baidu API returned city info: 
+[2025-11-12 14:49:00]   District extracted from address: 科尔沁区
+[2025-11-12 14:49:00]   Baidu API returned empty, using Gaode API result: 科尔沁区
+[2025-11-12 14:49:00] [213/235] Processing: 上海市上海市徐汇区新乐路82号墨西哥餐厅1楼
+[2025-11-12 14:49:00] Querying location: 上海市上海市徐汇区新乐路82号墨西哥餐厅1楼
+[2025-11-12 14:49:00] Querying Gaode API for location: 上海市上海市徐汇区新乐路82号墨西哥餐厅1楼
+[2025-11-12 14:49:00]   Using district extracted from address (standard): 徐汇区 (API: 徐汇区)
+[2025-11-12 14:49:00] Querying Baidu API for location: 上海市上海市徐汇区新乐路82号墨西哥餐厅1楼
+[2025-11-12 14:49:00]   Baidu API returned city info: 
+[2025-11-12 14:49:00]   District extracted from address: 徐汇区
+[2025-11-12 14:49:00]   Baidu API returned empty, using Gaode API result: 徐汇区
+[2025-11-12 14:49:01] [214/235] Processing: 辽宁省大连市西岗区海达北街42号
+[2025-11-12 14:49:01] Querying location: 辽宁省大连市西岗区海达北街42号
+[2025-11-12 14:49:01] Querying Gaode API for location: 辽宁省大连市西岗区海达北街42号
+[2025-11-12 14:49:01]   Using district extracted from address (standard): 西岗区 (API: 西岗区)
+[2025-11-12 14:49:01] Querying Baidu API for location: 辽宁省大连市西岗区海达北街42号
+[2025-11-12 14:49:01]   Baidu API returned city info: 
+[2025-11-12 14:49:01]   District extracted from address: 西岗区
+[2025-11-12 14:49:01]   Baidu API returned empty, using Gaode API result: 西岗区
+[2025-11-12 14:49:01] [215/235] Processing: 江苏省苏州市太仓经济开发区宁波路
+[2025-11-12 14:49:01] Querying location: 江苏省苏州市太仓经济开发区宁波路
+[2025-11-12 14:49:01] Querying Gaode API for location: 江苏省苏州市太仓经济开发区宁波路
+[2025-11-12 14:49:02]   Using API returned district (standard): 太仓市
+[2025-11-12 14:49:02] Querying Baidu API for location: 江苏省苏州市太仓经济开发区宁波路
+[2025-11-12 14:49:02]   Baidu API returned city info: 
+[2025-11-12 14:49:02]   Baidu API returned empty, using Gaode API result: 太仓市
+[2025-11-12 14:49:02] [216/235] Processing: 湖北省十堰市丹江口市经济开发区安乐河工业园水都大道008号
+[2025-11-12 14:49:02] Querying location: 湖北省十堰市丹江口市经济开发区安乐河工业园水都大道008号
+[2025-11-12 14:49:02] Querying Gaode API for location: 湖北省十堰市丹江口市经济开发区安乐河工业园水都大道008号
+[2025-11-12 14:49:02]   Using API returned district (standard): 丹江口市
+[2025-11-12 14:49:02] Querying Baidu API for location: 湖北省十堰市丹江口市经济开发区安乐河工业园水都大道008号
+[2025-11-12 14:49:02]   Baidu API returned city info: 
+[2025-11-12 14:49:02]   Baidu API returned empty, using Gaode API result: 丹江口市
+[2025-11-12 14:49:03] [217/235] Processing: 河南省郑州市金水区杨槐新佳苑2期安置区污水处理厂南50米
+[2025-11-12 14:49:03] Querying location: 河南省郑州市金水区杨槐新佳苑2期安置区污水处理厂南50米
+[2025-11-12 14:49:03] Querying Gaode API for location: 河南省郑州市金水区杨槐新佳苑2期安置区污水处理厂南50米
+[2025-11-12 14:49:03]   Using district extracted from address (standard): 金水区 (API: 金水区)
+[2025-11-12 14:49:03] Querying Baidu API for location: 河南省郑州市金水区杨槐新佳苑2期安置区污水处理厂南50米
+[2025-11-12 14:49:03]   Baidu API returned city info: 
+[2025-11-12 14:49:03]   District extracted from address: 金水区
+[2025-11-12 14:49:03]   Baidu API returned empty, using Gaode API result: 金水区
+[2025-11-12 14:49:03] [218/235] Processing: 浙江省金华市义乌市福田路188号三鼎万豪酒店
+[2025-11-12 14:49:03] Querying location: 浙江省金华市义乌市福田路188号三鼎万豪酒店
+[2025-11-12 14:49:03] Querying Gaode API for location: 浙江省金华市义乌市福田路188号三鼎万豪酒店
+[2025-11-12 14:49:04]   Using API returned district (standard): 义乌市
+[2025-11-12 14:49:04] Querying Baidu API for location: 浙江省金华市义乌市福田路188号三鼎万豪酒店
+[2025-11-12 14:49:04]   Baidu API returned city info: 
+[2025-11-12 14:49:04]   Baidu API returned empty, using Gaode API result: 义乌市
+[2025-11-12 14:49:04] [219/235] Processing: 江苏省苏州市张家港市后胜街道晨港路与金田路交叉口东180米
+[2025-11-12 14:49:04] Querying location: 江苏省苏州市张家港市后胜街道晨港路与金田路交叉口东180米
+[2025-11-12 14:49:04] Querying Gaode API for location: 江苏省苏州市张家港市后胜街道晨港路与金田路交叉口东180米
+[2025-11-12 14:49:05]   Using API returned district (standard): 张家港市
+[2025-11-12 14:49:05] Querying Baidu API for location: 江苏省苏州市张家港市后胜街道晨港路与金田路交叉口东180米
+[2025-11-12 14:49:05]   Baidu API returned city info: 
+[2025-11-12 14:49:05]   Baidu API returned empty, using Gaode API result: 张家港市
+[2025-11-12 14:49:05] [220/235] Processing: 吉林省四平市四平市双辽市辽西街工业园区经济开发区
+[2025-11-12 14:49:05] Querying location: 吉林省四平市四平市双辽市辽西街工业园区经济开发区
+[2025-11-12 14:49:05] Querying Gaode API for location: 吉林省四平市四平市双辽市辽西街工业园区经济开发区
+[2025-11-12 14:49:05]   Using API returned district (standard): 双辽市
+[2025-11-12 14:49:05] Querying Baidu API for location: 吉林省四平市四平市双辽市辽西街工业园区经济开发区
+[2025-11-12 14:49:05]   Baidu API returned city info: 
+[2025-11-12 14:49:05]   Baidu API returned empty, using Gaode API result: 双辽市
+[2025-11-12 14:49:06] [221/235] Processing: 上海市上海市福州路528号1楼
+[2025-11-12 14:49:06] Querying location: 上海市上海市福州路528号1楼
+[2025-11-12 14:49:06] Querying Gaode API for location: 上海市上海市福州路528号1楼
+[2025-11-12 14:49:06]   Using API returned district (standard): 黄浦区
+[2025-11-12 14:49:06] Querying Baidu API for location: 上海市上海市福州路528号1楼
+[2025-11-12 14:49:06]   Baidu API returned city info: 
+[2025-11-12 14:49:06]   Baidu API returned empty, using Gaode API result: 黄浦区
+[2025-11-12 14:49:06] [222/235] Processing: 上海市上海市金山区枫泾镇枫美路1199号
+[2025-11-12 14:49:06] Querying location: 上海市上海市金山区枫泾镇枫美路1199号
+[2025-11-12 14:49:06] Querying Gaode API for location: 上海市上海市金山区枫泾镇枫美路1199号
+[2025-11-12 14:49:07]   Using district extracted from address (standard): 金山区 (API: 金山区)
+[2025-11-12 14:49:07] Querying Baidu API for location: 上海市上海市金山区枫泾镇枫美路1199号
+[2025-11-12 14:49:07]   Baidu API returned city info: 
+[2025-11-12 14:49:07]   District extracted from address: 金山区
+[2025-11-12 14:49:07]   Baidu API returned empty, using Gaode API result: 金山区
+[2025-11-12 14:49:07] [223/235] Processing: 新疆维吾尔自治区乌鲁木齐市头屯河区乌昌公路2702号
+[2025-11-12 14:49:07] Querying location: 新疆维吾尔自治区乌鲁木齐市头屯河区乌昌公路2702号
+[2025-11-12 14:49:07] Querying Gaode API for location: 新疆维吾尔自治区乌鲁木齐市头屯河区乌昌公路2702号
+[2025-11-12 14:49:08]   Using district extracted from address (standard): 头屯河区 (API: 头屯河区)
+[2025-11-12 14:49:08] Querying Baidu API for location: 新疆维吾尔自治区乌鲁木齐市头屯河区乌昌公路2702号
+[2025-11-12 14:49:08]   Baidu API returned city info: 
+[2025-11-12 14:49:08]   District extracted from address: 头屯河区
+[2025-11-12 14:49:08]   Baidu API returned empty, using Gaode API result: 头屯河区
+[2025-11-12 14:49:08] [224/235] Processing: 浙江省杭州市临平区崇贤街道拱康路889号杭州夏晖
+[2025-11-12 14:49:08] Querying location: 浙江省杭州市临平区崇贤街道拱康路889号杭州夏晖
+[2025-11-12 14:49:08] Querying Gaode API for location: 浙江省杭州市临平区崇贤街道拱康路889号杭州夏晖
+[2025-11-12 14:49:08]   Using district extracted from address (standard): 临平区 (API: 临平区)
+[2025-11-12 14:49:08] Querying Baidu API for location: 浙江省杭州市临平区崇贤街道拱康路889号杭州夏晖
+[2025-11-12 14:49:08]   Baidu API returned city info: 
+[2025-11-12 14:49:08]   District extracted from address: 临平区
+[2025-11-12 14:49:08]   Baidu API returned empty, using Gaode API result: 临平区
+[2025-11-12 14:49:09] [225/235] Processing: 河南省郑州市金水区金水东路与东风南路交叉口西南角郑东万象城L647号商铺
+[2025-11-12 14:49:09] Querying location: 河南省郑州市金水区金水东路与东风南路交叉口西南角郑东万象城L647号商铺
+[2025-11-12 14:49:09] Querying Gaode API for location: 河南省郑州市金水区金水东路与东风南路交叉口西南角郑东万象城L647号商铺
+[2025-11-12 14:49:09]   Using district extracted from address (standard): 金水区 (API: 金水区)
+[2025-11-12 14:49:09] Querying Baidu API for location: 河南省郑州市金水区金水东路与东风南路交叉口西南角郑东万象城L647号商铺
+[2025-11-12 14:49:09]   Baidu API returned city info: 
+[2025-11-12 14:49:09]   District extracted from address: 金水区
+[2025-11-12 14:49:09]   Baidu API returned empty, using Gaode API result: 金水区
+[2025-11-12 14:49:09] [226/235] Processing: 江苏省无锡市新街巷后西溪1号(三阳广场地铁站27号口步行190米)
+[2025-11-12 14:49:09] Querying location: 江苏省无锡市新街巷后西溪1号(三阳广场地铁站27号口步行190米)
+[2025-11-12 14:49:09] Querying Gaode API for location: 江苏省无锡市新街巷后西溪1号(三阳广场地铁站27号口步行190米)
+[2025-11-12 14:49:10]   Using API returned district (standard): 梁溪区
+[2025-11-12 14:49:10] Querying Baidu API for location: 江苏省无锡市新街巷后西溪1号(三阳广场地铁站27号口步行190米)
+[2025-11-12 14:49:10]   Baidu API returned city info: 
+[2025-11-12 14:49:10]   Baidu API returned empty, using Gaode API result: 梁溪区
+[2025-11-12 14:49:10] [227/235] Processing: 江苏省南通市海门市常乐镇农业开发园区
+[2025-11-12 14:49:10] Querying location: 江苏省南通市海门市常乐镇农业开发园区
+[2025-11-12 14:49:10] Querying Gaode API for location: 江苏省南通市海门市常乐镇农业开发园区
+[2025-11-12 14:49:11]   Using API returned district (standard): 海门区
+[2025-11-12 14:49:11] Querying Baidu API for location: 江苏省南通市海门市常乐镇农业开发园区
+[2025-11-12 14:49:11]   Baidu API returned city info: 
+[2025-11-12 14:49:11]   Baidu API returned empty, using Gaode API result: 海门区
+[2025-11-12 14:49:11] [228/235] Processing: 安徽省滁州市来安县经济开发区中央大道33号FP2工厂
+[2025-11-12 14:49:11] Querying location: 安徽省滁州市来安县经济开发区中央大道33号FP2工厂
+[2025-11-12 14:49:11] Querying Gaode API for location: 安徽省滁州市来安县经济开发区中央大道33号FP2工厂
+[2025-11-12 14:49:11]   Using district extracted from address (standard): 来安县 (API: 来安县)
+[2025-11-12 14:49:11] Querying Baidu API for location: 安徽省滁州市来安县经济开发区中央大道33号FP2工厂
+[2025-11-12 14:49:11]   Baidu API returned city info: 
+[2025-11-12 14:49:11]   District extracted from address: 来安县
+[2025-11-12 14:49:11]   Baidu API returned empty, using Gaode API result: 来安县
+[2025-11-12 14:49:12] [229/235] Processing: 福建省莆田市涵江区三江口雪津西大道一号百威英博雪津啤酒有限公司包装部
+[2025-11-12 14:49:12] Querying location: 福建省莆田市涵江区三江口雪津西大道一号百威英博雪津啤酒有限公司包装部
+[2025-11-12 14:49:12] Querying Gaode API for location: 福建省莆田市涵江区三江口雪津西大道一号百威英博雪津啤酒有限公司包装部
+[2025-11-12 14:49:12]   Using district extracted from address (standard): 涵江区 (API: 涵江区)
+[2025-11-12 14:49:12] Querying Baidu API for location: 福建省莆田市涵江区三江口雪津西大道一号百威英博雪津啤酒有限公司包装部
+[2025-11-12 14:49:12]   Baidu API returned city info: 
+[2025-11-12 14:49:12]   District extracted from address: 涵江区
+[2025-11-12 14:49:12]   Baidu API returned empty, using Gaode API result: 涵江区
+[2025-11-12 14:49:12] [230/235] Processing: 四川省成都市武侯区益州大道中段722号复城国际盒马鲜生
+[2025-11-12 14:49:12] Querying location: 四川省成都市武侯区益州大道中段722号复城国际盒马鲜生
+[2025-11-12 14:49:12] Querying Gaode API for location: 四川省成都市武侯区益州大道中段722号复城国际盒马鲜生
+[2025-11-12 14:49:13]   Using district extracted from address (standard): 武侯区 (API: 武侯区)
+[2025-11-12 14:49:13] Querying Baidu API for location: 四川省成都市武侯区益州大道中段722号复城国际盒马鲜生
+[2025-11-12 14:49:13]   Baidu API returned city info: 
+[2025-11-12 14:49:13]   District extracted from address: 武侯区
+[2025-11-12 14:49:13]   Baidu API returned empty, using Gaode API result: 武侯区
+[2025-11-12 14:49:13] [231/235] Processing: 辽宁省沈阳市辽宁省沈阳市浑南区深井子街道闽商一号路中国北方大健康产业园2A-23号
+[2025-11-12 14:49:13] Querying location: 辽宁省沈阳市辽宁省沈阳市浑南区深井子街道闽商一号路中国北方大健康产业园2A-23号
+[2025-11-12 14:49:13] Querying Gaode API for location: 辽宁省沈阳市辽宁省沈阳市浑南区深井子街道闽商一号路中国北方大健康产业园2A-23号
+[2025-11-12 14:49:13]   Using district extracted from address (standard): 浑南区 (API: 浑南区)
+[2025-11-12 14:49:13] Querying Baidu API for location: 辽宁省沈阳市辽宁省沈阳市浑南区深井子街道闽商一号路中国北方大健康产业园2A-23号
+[2025-11-12 14:49:14]   Baidu API returned city info: 
+[2025-11-12 14:49:14]   District extracted from address: 浑南区
+[2025-11-12 14:49:14]   Baidu API returned empty, using Gaode API result: 浑南区
+[2025-11-12 14:49:14] [232/235] Processing: 辽宁省沈阳市苏家屯区机场路1066号(沈阳桃李面包有限公司)
+[2025-11-12 14:49:14] Querying location: 辽宁省沈阳市苏家屯区机场路1066号(沈阳桃李面包有限公司)
+[2025-11-12 14:49:14] Querying Gaode API for location: 辽宁省沈阳市苏家屯区机场路1066号(沈阳桃李面包有限公司)
+[2025-11-12 14:49:14]   Using district extracted from address (standard): 苏家屯区 (API: 苏家屯区)
+[2025-11-12 14:49:14] Querying Baidu API for location: 辽宁省沈阳市苏家屯区机场路1066号(沈阳桃李面包有限公司)
+[2025-11-12 14:49:14]   Baidu API returned city info: 
+[2025-11-12 14:49:14]   District extracted from address: 苏家屯区
+[2025-11-12 14:49:14]   Baidu API returned empty, using Gaode API result: 苏家屯区
+[2025-11-12 14:49:15] [233/235] Processing: 浙江省嘉兴市桐乡市凤鸣街道高新西一路928号2幢一层（桐乡华宸洗涤公司）
+[2025-11-12 14:49:15] Querying location: 浙江省嘉兴市桐乡市凤鸣街道高新西一路928号2幢一层（桐乡华宸洗涤公司）
+[2025-11-12 14:49:15] Querying Gaode API for location: 浙江省嘉兴市桐乡市凤鸣街道高新西一路928号2幢一层（桐乡华宸洗涤公司）
+[2025-11-12 14:49:15]   Using API returned district (standard): 桐乡市
+[2025-11-12 14:49:15] Querying Baidu API for location: 浙江省嘉兴市桐乡市凤鸣街道高新西一路928号2幢一层（桐乡华宸洗涤公司）
+[2025-11-12 14:49:15]   Baidu API returned city info: 
+[2025-11-12 14:49:15]   Baidu API returned empty, using Gaode API result: 桐乡市
+[2025-11-12 14:49:15] [234/235] Processing: 辽宁省沈阳市辽中区杨士岗镇泵阀南二路9号
+[2025-11-12 14:49:15] Querying location: 辽宁省沈阳市辽中区杨士岗镇泵阀南二路9号
+[2025-11-12 14:49:15] Querying Gaode API for location: 辽宁省沈阳市辽中区杨士岗镇泵阀南二路9号
+[2025-11-12 14:49:16]   Using district extracted from address (standard): 辽中区 (API: 辽中区)
+[2025-11-12 14:49:16] Querying Baidu API for location: 辽宁省沈阳市辽中区杨士岗镇泵阀南二路9号
+[2025-11-12 14:49:16]   Baidu API returned city info: 
+[2025-11-12 14:49:16]   District extracted from address: 辽中区
+[2025-11-12 14:49:16]   Baidu API returned empty, using Gaode API result: 辽中区
+[2025-11-12 14:49:16] [235/235] Processing: 江苏省南京市江宁经济技术开发区空港工业园区新生路
+[2025-11-12 14:49:16] Querying location: 江苏省南京市江宁经济技术开发区空港工业园区新生路
+[2025-11-12 14:49:16] Querying Gaode API for location: 江苏省南京市江宁经济技术开发区空港工业园区新生路
+[2025-11-12 14:49:16]   Using API returned district (standard): 江宁区
+[2025-11-12 14:49:16] Querying Baidu API for location: 江苏省南京市江宁经济技术开发区空港工业园区新生路
+[2025-11-12 14:49:16]   Baidu API returned city info: 
+[2025-11-12 14:49:16]   Baidu API returned empty, using Gaode API result: 江宁区
+[2025-11-12 14:49:17] 
+Processing completed!
+[2025-11-12 14:49:17] Successful queries: 235 items
+[2025-11-12 14:49:17] Failed queries: 0 items
+[2025-11-12 14:49:17] Results saved to: D:\Qoder\city\输出文件.xlsx
+[2025-11-12 14:49:17] Total rows: 454
+[2025-11-12 14:49:17] Log file: 运行日志_20251112_144622.log

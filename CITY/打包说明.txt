@@ -1,0 +1,24 @@
+艺康生成区县.exe 打包说明
+========================
+
+打包步骤：
+1. 确保已安装PyInstaller: pip install pyinstaller
+2. 在CITY目录下执行以下命令：
+   pyinstaller --onefile --name "艺康生成区县" --add-data "原始表格.xlsx;." "艺康生成区县.py"
+
+或者使用Python模块方式：
+   python -m PyInstaller --onefile --name "艺康生成区县" --add-data "原始表格.xlsx;." "艺康生成区县.py"
+
+注意事项：
+- 打包生成的exe文件位于项目根目录的dist文件夹中
+- 需要将exe文件移回CITY目录才能正常使用
+- 原始表格.xlsx文件必须与exe文件在同一目录下才能正常运行
+
+生成文件：
+- 艺康生成区县.exe (主程序)
+- 原始表格.xlsx (数据文件，需与exe文件在同一目录)
+
+使用方法：
+1. 将艺康生成区县.exe和原始表格.xlsx放在同一目录下
+2. 双击运行艺康生成区县.exe
+3. 程序会自动生成输出文件.xlsx
