@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['D:\\project\\CITY\\main.py'],
+    ['D:\\project\\CITY\\艺康生成区县.py'],
     pathex=[],
     binaries=[],
-    datas=[('D:\\project\\CITY\\原始表格.xlsx', '.')],
+    datas=[],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},

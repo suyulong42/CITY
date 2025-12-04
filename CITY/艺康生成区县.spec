@@ -5,7 +5,7 @@ a = Analysis(
     ['艺康生成区县.py'],
     pathex=[],
     binaries=[],
-    datas=[('原始表格.xlsx', '.')],
+    datas=[('原始表格.xlsx', '.'), ('测试案例.xlsx', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},

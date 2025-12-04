@@ -262,6 +262,8 @@ def get_zone(location, log_file=None):
     elif gaode_success:
         # 只有高德地图成功
         gaode_district = gaode_result[2] if len(gaode_result) > 2 else ""
+        # 当只有高德API成功时，优先使用高德API的结果
+        # 只有在高德API返回空值或无效值时才考虑地址中提取的信息
         if (not gaode_district or gaode_district == "[]") and extracted_district:
             # 高德API返回空值或无效值，但地址中有区县信息
             write_log(log_file, f"  Gaode API returned empty/invalid, using district extracted from address: {extracted_district}")
@@ -275,6 +277,8 @@ def get_zone(location, log_file=None):
             result[2] = extracted_district
             return tuple(result), True
         else:
+            # 优先使用高德API的结果，即使存在冲突也不改变
+            write_log(log_file, f"  Using Gaode API result (even with conflict)")
             return gaode_result, True
     elif baidu_success:
         # 只有百度地图成功
@@ -432,12 +436,12 @@ try:
     write_log(log_file, "Program started")
     
     # 1. 查找输入文件
-    # 首先尝试测试案例文件，如果不存在则使用原始表格
-    input_filename = '测试案例.xlsx'
+    # 优先使用原始表格文件，如果不存在则使用测试案例文件
+    input_filename = '原始表格.xlsx'
     input_path = find_input_file(input_filename)
     
     if not input_path or not os.path.exists(input_path):
-        input_filename = '原始表格.xlsx'
+        input_filename = '测试案例.xlsx'
         input_path = find_input_file(input_filename)
 
     if not input_path or not os.path.exists(input_path):
@@ -534,7 +538,30 @@ try:
 
     # 7. 输出结果
     output_path = os.path.join(os.getcwd(), '输出文件.xlsx')
-    ori_df.to_excel(output_path, index=False, engine='openpyxl')
+    
+    # 尝试在当前目录保存文件，如果失败则尝试用户桌面
+    try:
+        ori_df.to_excel(output_path, index=False, engine='openpyxl')
+    except PermissionError:
+        # 如果当前目录没有写入权限，尝试保存到用户桌面
+        try:
+            desktop_path = os.path.join(os.path.expanduser("~"), "Desktop", "输出文件.xlsx")
+            ori_df.to_excel(desktop_path, index=False, engine='openpyxl')
+            write_log(log_file, f"Warning: Could not write to current directory, saved to desktop instead")
+            output_path = desktop_path
+        except Exception as e:
+            # 如果桌面也无法写入，尝试临时目录
+            try:
+                temp_path = os.path.join(os.getenv('TEMP', '.'), '输出文件.xlsx')
+                ori_df.to_excel(temp_path, index=False, engine='openpyxl')
+                write_log(log_file, f"Warning: Could not write to desktop, saved to temp directory instead")
+                output_path = temp_path
+            except Exception as e2:
+                write_log(log_file, f"Error: Could not save output file to any location: {str(e2)}")
+                raise e2
+    except Exception as e:
+        write_log(log_file, f"Error saving output file: {str(e)}")
+        raise e
 
     write_log(log_file, "\nProcessing completed!")
     write_log(log_file, f"Successful queries: {success_count} items")
