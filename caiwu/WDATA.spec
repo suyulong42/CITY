@@ -1,32 +1,28 @@
 # -*- mode: python ; coding: utf-8 -*-
 
-block_cipher = None
 
 a = Analysis(
-    ['艺康生成区县.py'],
+    ['data_matching_format_preserve.py'],
     pathex=[],
     binaries=[],
-    datas=[('原始表格.xlsx', '.'), ('测试案例.xlsx', '.')],
+    datas=[],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
     excludes=[],
-    win_no_prefer_redirects=False,
-    win_private_assemblies=False,
-    cipher=block_cipher,
     noarchive=False,
+    optimize=0,
 )
-pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
+pyz = PYZ(a.pure)
 
 exe = EXE(
     pyz,
     a.scripts,
     a.binaries,
-    a.zipfiles,
     a.datas,
     [],
-    name='艺康生成区县',
+    name='WDATA',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

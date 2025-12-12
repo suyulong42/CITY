@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['艺康生成区县.py'],
+    ['提取PP单号.py'],
     pathex=[],
     binaries=[],
-    datas=[('原始表格.xlsx', '.'), ('测试案例.xlsx', '.')],
+    datas=[],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='艺康生成区县',
+    name='提取PP单号',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

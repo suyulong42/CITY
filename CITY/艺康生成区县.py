@@ -191,6 +191,11 @@ def get_zone(location, log_file=None):
             return tuple(result), True
         # 如果不符合特定条件，继续正常流程
     
+    # 特殊处理：针对包含"山姆会员店"的地址，直接返回"蜀山区"
+    # 解决API返回"肥西县"但实际应为"蜀山区"的问题
+    if "山姆会员店" in location and "合肥市" in location:
+        write_log(log_file, f"  Special case handling: Sam's Club address detected, using Shushan District directly")
+        return ("安徽省", "合肥市", "蜀山区"), True    
     # 首先使用高德地图API
     gaode_result, gaode_success = get_gaode_zone(location, log_file)
     
